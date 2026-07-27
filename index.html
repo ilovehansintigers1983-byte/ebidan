@@ -92,6 +92,13 @@
   .n-date { color: var(--pink); font-weight: bold; font-size: 12.5px; font-family: Consolas, monospace; white-space: nowrap; }
   .n-src { font-size: 11px; color: var(--muted); white-space: nowrap; }
   .n-title { flex: 1; }
+  .n-tag {
+    display: inline-block; vertical-align: 1px;
+    background: var(--pink); color: #fff;
+    font-size: 10px; font-weight: bold; line-height: 1.5;
+    padding: 1px 7px; border-radius: 4px; margin-right: 7px;
+    white-space: nowrap;
+  }
   .news-note { font-size: 11px; color: var(--muted); margin-top: 10px; text-align: right; }
 
   /* ===== Group nav ===== */
@@ -149,7 +156,23 @@
   .songs { list-style: none; }
   .songs li { display: flex; align-items: center; gap: 10px; padding: 7px 2px; border-bottom: 1px dashed var(--line); font-size: 13.5px; }
   .songs .s-year { font-size: 11.5px; color: var(--muted); font-family: Consolas, monospace; white-space: nowrap; }
-  .songs .s-title { flex: 1; font-weight: bold; }
+  .songs .s-title { flex: 1; font-weight: bold; min-width: 0; }
+  .songs .s-kind { font-size: 10.5px; color: var(--muted); white-space: nowrap; }
+  .songs li.s-hidden { display: none; }
+  .s-more {
+    margin-top: 10px; width: 100%;
+    background: var(--page); border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px; font-size: 12.5px; font-weight: bold; color: var(--bg);
+    cursor: pointer; font-family: inherit;
+  }
+  .s-more:hover { background: var(--bg); color: #fff; border-color: var(--bg); }
+  .songs .s-new {
+    display: inline-block; vertical-align: 1px;
+    background: var(--accent); color: #23180a;
+    font-size: 9.5px; font-weight: bold; line-height: 1.5;
+    padding: 1px 6px; border-radius: 4px; margin-right: 6px;
+    letter-spacing: .06em;
+  }
   .songs .s-links { display: flex; gap: 6px; white-space: nowrap; }
   .songs .s-links a {
     font-size: 10.5px; text-decoration: none; border-radius: 4px; padding: 3px 8px;
@@ -264,7 +287,7 @@
   歌詞は権利者の許諾のもと運営されている歌詞サイトへリンクしています。<span id="updated"></span>
 </footer>
 
-<script src="data.js?v=20260727b"></script>
+<script src="data.js?v=20260727c"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 
@@ -301,21 +324,44 @@ function newsHTML(items) {
   if (!items || !items.length) return `<li class="empty-note">ニュースを読み込めませんでした</li>`;
   return items.map(n => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener">
     <span class="n-date">${jpDate(n.date)}</span><span class="n-src">${esc(n.source || "")}</span>
-    <span class="n-title">${esc(n.title)}</span></a></li>`).join("");
+    <span class="n-title">${isMediaNews(n) ? `<span class="n-tag">出演</span>` : ""}${esc(n.title)}</span></a></li>`).join("");
 }
 
 /* ---------- Groups ---------- */
+// 発売日を「2026/05/13」の形に。日が分からないものは「2026/05」まで
+function songDate(d) {
+  const s = String(d || "");
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s.replace(/-/g, "/");
+  if (/^\d{4}-\d{2}$/.test(s)) return s.replace("-", "/");
+  return s || "";
+}
+
+const SONGS_SHOWN = 10;   // 最初に見せる曲数。残りはボタンで開く
+
+function songRow(s, g, i) {
+  const lyr = s.utanet || g.utanet;
+  const links = [];
+  if (lyr) links.push(`<a href="${esc(lyr)}" target="_blank" rel="noopener">歌詞</a>`);
+  const yt = s.youtube || g.youtube;
+  if (yt) links.push(`<a href="${esc(yt)}" target="_blank" rel="noopener">MV</a>`);
+  return `<li${i >= SONGS_SHOWN ? ' class="s-hidden"' : ""}>
+    <span class="s-year">${esc(songDate(s.date) || s.year || "")}</span>
+    <span class="s-title">${i === 0 ? `<span class="s-new">NEW</span>` : ""}${esc(s.title)}</span>
+    ${s.kind ? `<span class="s-kind">${esc(s.kind)}</span>` : ""}
+    <span class="s-links">${links.join("")}</span></li>`;
+}
+
 function songsHTML(g) {
   if (!g.songs || !g.songs.length) return `<div class="empty-note">楽曲データがありません</div>`;
-  return `<ul class="songs">` + g.songs.map(s => {
-    const lyr = s.utanet || g.utanet;
-    const links = [];
-    if (lyr) links.push(`<a href="${esc(lyr)}" target="_blank" rel="noopener">歌詞</a>`);
-    const yt = s.youtube || g.youtube;
-    if (yt) links.push(`<a href="${esc(yt)}" target="_blank" rel="noopener">MV</a>`);
-    return `<li><span class="s-year">${esc(s.year || "")}</span><span class="s-title">${esc(s.title)}</span>
-      <span class="s-links">${links.join("")}</span></li>`;
-  }).join("") + `</ul>`;
+  const rest = g.songs.length - SONGS_SHOWN;
+  return `<ul class="songs" id="songs-${g.key}">` +
+    g.songs.map((s, i) => songRow(s, g, i)).join("") + `</ul>` +
+    (rest > 0 ? `<button class="s-more" onclick="expandSongs('${g.key}', this)">ほかの${rest}曲を見る ＋</button>` : "");
+}
+
+function expandSongs(key, btn) {
+  $("songs-" + key).querySelectorAll(".s-hidden").forEach(li => li.classList.remove("s-hidden"));
+  btn.remove();
 }
 
 function groupHTML(g) {
@@ -349,7 +395,7 @@ function groupHTML(g) {
       <div class="g-cols">
         <div class="g-news">
           <div class="panel-title">NEWS ／ ${esc(g.name)}の最新ニュース</div>
-          <ul class="news-list" id="news-${g.key}">${newsHTML(g.news)}</ul>
+          <ul class="news-list" id="news-${g.key}">${newsHTML(mediaFirst(g.news))}</ul>
           <div class="news-note" id="newsnote-${g.key}"></div>
         </div>
         <div class="g-songs">
@@ -464,6 +510,31 @@ function splitTitle(raw) {
 }
 const sortByDate = list => list.sort((a, b) => String(b.date).localeCompare(String(a.date)));
 
+/* ファンが一番知りたいのは「いつ・どの番組に出るか」なので、
+   テレビ・ラジオ・雑誌・映画・舞台などの出演情報を上に持ってくる。 */
+const MEDIA_WORDS = [
+  "出演", "生出演", "初出演", "レギュラー", "ゲスト", "MC", "パーソナリティ", "ナビゲーター",
+  "放送", "オンエア", "生放送", "配信決定", "番組", "特番", "密着",
+  "ドラマ", "映画", "舞台", "朗読劇", "アニメ", "声優", "主演", "W主演", "キャスト",
+  "ラジオ", "テレビ", "TV", "Mステ", "ミュージックステーション", "CDTV", "バズリズム",
+  "紅白", "音楽祭", "フェス出演", "イベント出演", "登壇", "公開収録",
+  "表紙", "誌面", "掲載", "連載", "グラビア", "CM", "広告", "アンバサダー", "大使",
+];
+// 「出演を見合わせ」など、出るのをやめる知らせは出演情報として扱わない
+const NOT_MEDIA_WORDS = ["見合わせ", "欠席", "休演", "中止", "延期", "活動休止", "出演辞退", "不参加", "取りやめ"];
+const isMediaNews = it => {
+  const t = String(it.title);
+  if (NOT_MEDIA_WORDS.some(w => t.includes(w))) return false;
+  return MEDIA_WORDS.some(w => t.includes(w));
+};
+
+/* 出演情報を先に、それ以外を後に。どちらの中でも新しい順を保つ。 */
+function mediaFirst(list) {
+  const media = [], rest = [];
+  for (const it of list) (isMediaNews(it) ? media : rest).push(it);
+  return [...sortByDate(media), ...sortByDate(rest)];
+}
+
 // 同じ内容が複数の媒体から配信されることがあるので、見出しで重複を除く
 function dedupe(list) {
   const seen = new Set();
@@ -528,7 +599,7 @@ async function loadInto(query, listId, noteId, limit) {
   if (!list) return null;
   try {
     const items = await fetchNews(query);
-    list.innerHTML = newsHTML(dedupe(items).slice(0, limit));
+    list.innerHTML = newsHTML(mediaFirst(dedupe(items)).slice(0, limit));
     note.textContent = `Googleニュースより自動取得（${todayLabel()} 更新）`;
     return items;
   } catch (e) {
@@ -545,7 +616,7 @@ function pickForGroup(items, key) {
 }
 
 function showGroupNews(key, hits) {
-  $("news-" + key).innerHTML = newsHTML(dedupe(hits).slice(0, 5));
+  $("news-" + key).innerHTML = newsHTML(mediaFirst(dedupe(hits)).slice(0, 5));
   $("newsnote-" + key).textContent = `Googleニュースより自動取得（${todayLabel()} 更新）`;
 }
 function keepBundled(key) {
