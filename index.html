@@ -434,15 +434,21 @@ const ALIASES = {
   sakurashimeji: ["Sakurashimeji", "さくらしめじ"],
 };
 
-/* 取得APIは「短時間に多くの種類のフィードを変換する」ことを制限している。
-   そこでグループごとに1本ずつ投げず、報道量の近いグループをまとめた
-   4本の検索にして、結果を見出しの名前でグループへ配る。 */
-const GROUP_FEEDS = [
-  { q: '"M!LK" (佐野勇斗 OR 吉田仁人 OR EBiDAN)', groups: ["milk"] },
-  { q: '"超特急" OR "BUDDiiS" OR "原因は自分にある。"', groups: ["bullettrain", "buddiis", "genin"] },
-  { q: '"SUPER★DRAGON" OR "ONE N\' ONLY" OR "Lienel"', groups: ["superdragon", "onenonly", "lienel"] },
-  { q: '"ICEx" OR "さくらしめじ" OR "Sakurashimeji"', groups: ["icex", "sakurashimeji"] },
-];
+/* グループごとの検索語。
+   取得APIは「初めて見る検索URL」の変換だけを強く制限し、
+   一度変換された検索URLはキャッシュされて軽く返る。
+   そのため検索語は変えずに固定しておくことが大事。 */
+const NEWS_QUERY = {
+  bullettrain: '"超特急" (EBiDAN OR スターダスト OR リョウガ OR タカシ)',
+  milk: '"M!LK" (佐野勇斗 OR 吉田仁人 OR EBiDAN)',
+  superdragon: '"SUPER★DRAGON" OR スパドラ',
+  onenonly: '"ONE N\' ONLY" OR ワンエンオンリー',
+  genin: '"原因は自分にある。" OR げんじぶ',
+  buddiis: '"BUDDiiS"',
+  icex: '"ICEx" (EBiDAN OR スターダスト OR 志賀李玖)',
+  lienel: '"Lienel" (EBiDAN OR スターダスト OR 芳賀柊斗)',
+  sakurashimeji: '"Sakurashimeji" OR "さくらしめじ"',
+};
 
 function rssUrl(query) {
   return "https://news.google.com/rss/search?q=" + encodeURIComponent(query) + "&hl=ja&gl=JP&ceid=JP:ja";
@@ -508,13 +514,15 @@ function todayLabel() {
 
 async function loadInto(query, listId, noteId, limit) {
   const list = $(listId), note = $(noteId);
-  if (!list) return;
+  if (!list) return null;
   try {
     const items = await fetchNews(query);
     list.innerHTML = newsHTML(items.slice(0, limit));
     note.textContent = `Googleニュースより自動取得（${todayLabel()} 更新）`;
+    return items;
   } catch (e) {
     note.textContent = `各社報道より（${EBIDAN.updated}時点）`;
+    return null;
   }
 }
 
@@ -533,24 +541,26 @@ function keepBundled(key) {
   $("newsnote-" + key).textContent = `各社報道より（${EBIDAN.updated}時点）`;
 }
 
-async function refreshGroupNews() {
-  for (let i = 0; i < GROUP_FEEDS.length; i++) {
-    const feed = GROUP_FEEDS[i];
-    let items = null;
-    try { items = await fetchNews(feed.q); } catch (e) { /* この検索は諦める */ }
-    for (const key of feed.groups) {
-      const hits = items ? pickForGroup(items, key) : [];
-      if (hits.length) showGroupNews(key, hits);
-      else keepBundled(key);   // 取れなければ同梱の記事を残す
-    }
-    if (i < GROUP_FEEDS.length - 1) await sleep(1500);
+/* グループごとに検索し直す。取得できなかったグループは、
+   すでに取得済みのEBiDAN全体ニュースから該当記事を拾って補い、
+   それでも無ければ data.js に用意した記事をそのまま残す。 */
+async function refreshGroupNews(ebidanItems) {
+  for (let i = 0; i < GROUPS.length; i++) {
+    const key = GROUPS[i].key;
+    let hits = [];
+    try { hits = await fetchNews(NEWS_QUERY[key]); } catch (e) { /* 下で補う */ }
+    if (!hits.length && ebidanItems) hits = pickForGroup(ebidanItems, key);
+    if (hits.length) showGroupNews(key, hits);
+    else keepBundled(key);
+    if (i < GROUPS.length - 1) await sleep(900);
   }
 }
 
 renderHero();
 renderGroups();
-// まず全体ニュースを表示し、そのあとグループ別を振り分ける
-loadInto(EBIDAN_QUERY, "ebidanNews", "ebidanNewsNote", 8).then(() => sleep(1500)).then(refreshGroupNews);
+// まず全体ニュースを表示し、その結果も使いながらグループ別を更新する
+loadInto(EBIDAN_QUERY, "ebidanNews", "ebidanNewsNote", 8)
+  .then(items => sleep(1200).then(() => refreshGroupNews(items)));
 </script>
 </body>
 </html>
