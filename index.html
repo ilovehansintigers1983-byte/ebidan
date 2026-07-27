@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#12071f">
+<title>EBiDAN エビダン 特設サイト</title>
+<style>
+  :root {
+    --bg: #12071f;
+    --bg2: #1c0d31;
+    --panel: #ffffff;
+    --page: #f6f4fb;
+    --accent: #c9a227;
+    --accent2: #ffd75e;
+    --pink: #e8467c;
+    --text: #1d1630;
+    --muted: #8a83a0;
+    --line: #e6e2f0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: var(--page);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  img { max-width: 100%; }
+  a { color: inherit; }
+
+  /* ===== Hero ===== */
+  .hero {
+    background:
+      radial-gradient(ellipse at 20% 10%, rgba(232,70,124,.35), transparent 55%),
+      radial-gradient(ellipse at 85% 30%, rgba(201,162,39,.30), transparent 55%),
+      linear-gradient(160deg, var(--bg) 0%, var(--bg2) 100%);
+    color: #fff;
+    padding: 54px 20px 44px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+    background: linear-gradient(90deg, var(--pink), var(--accent2), var(--pink));
+  }
+  .hero-inner { max-width: 1080px; margin: 0 auto; position: relative; }
+  .logo {
+    font-size: clamp(38px, 9vw, 76px);
+    font-weight: 900;
+    letter-spacing: .06em;
+    line-height: 1;
+    background: linear-gradient(180deg, #fff 30%, var(--accent2) 100%);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .logo-sub { font-size: 13px; letter-spacing: .42em; color: var(--accent2); margin-top: 10px; }
+  .hero p.about {
+    margin: 20px auto 0; max-width: 720px;
+    font-size: 14.5px; line-height: 2; color: #ddd6ea;
+    text-align: left;
+  }
+  .hero-stats { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .stat {
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 999px; padding: 7px 18px; font-size: 13px;
+  }
+  .stat b { color: var(--accent2); font-size: 17px; margin-right: 5px; }
+  .hero-links { margin-top: 18px; display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+  .hero-links a {
+    font-size: 12.5px; color: #fff; text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,.4); padding-bottom: 2px;
+  }
+  .hero-links a:hover { color: var(--accent2); border-color: var(--accent2); }
+
+  /* ===== Common section title ===== */
+  .sec-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 14px; }
+  .sec-head .en { font-size: 22px; font-weight: 900; letter-spacing: .05em; }
+  .sec-head .jp { font-size: 13px; color: var(--muted); }
+  .sec-head::after { content: ""; flex: 1; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--accent), transparent); }
+
+  /* ===== EBiDAN news ===== */
+  .ebidan-news { background: #fff; border-bottom: 1px solid var(--line); }
+  .ebidan-news .inner { max-width: 1080px; margin: 0 auto; padding: 26px 18px 30px; }
+  .news-list { list-style: none; }
+  .news-list li { border-bottom: 1px dashed var(--line); }
+  .news-list a { display: flex; gap: 14px; align-items: baseline; padding: 10px 2px; text-decoration: none; font-size: 14px; }
+  .news-list a:hover .n-title { color: var(--pink); text-decoration: underline; }
+  .n-date { color: var(--pink); font-weight: bold; font-size: 12.5px; font-family: Consolas, monospace; white-space: nowrap; }
+  .n-src { font-size: 11px; color: var(--muted); white-space: nowrap; }
+  .n-title { flex: 1; }
+  .news-note { font-size: 11px; color: var(--muted); margin-top: 10px; text-align: right; }
+
+  /* ===== Group nav ===== */
+  .gnav { position: sticky; top: 0; z-index: 60; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .gnav-inner { max-width: 1080px; margin: 0 auto; padding: 9px 14px; display: flex; gap: 7px; overflow-x: auto; scrollbar-width: none; }
+  .gnav-inner::-webkit-scrollbar { display: none; }
+  .gnav a {
+    white-space: nowrap; text-decoration: none;
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 6px 14px; font-size: 13px; font-weight: bold;
+    transition: all .15s;
+  }
+  .gnav a:hover, .gnav a.active { background: var(--bg); color: #fff; border-color: var(--bg); }
+
+  /* ===== Group section ===== */
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 10px 18px 70px; }
+  .group { margin-top: 40px; scroll-margin-top: 60px; }
+  .g-head {
+    display: flex; gap: 20px; align-items: flex-end;
+    background: linear-gradient(120deg, var(--bg), var(--bg2));
+    border-radius: 14px 14px 0 0;
+    padding: 20px 22px;
+    color: #fff;
+    position: relative; overflow: hidden;
+  }
+  .g-head .g-photo {
+    width: 190px; flex-shrink: 0; border-radius: 10px; overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,.4); line-height: 0;
+  }
+  .g-head .g-photo img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+  .g-photo.strip { display: flex; aspect-ratio: 16/10; }
+  .g-photo.strip img { flex: 1; height: 100%; aspect-ratio: auto; object-position: top; }
+  .g-meta { flex: 1; min-width: 0; }
+  .g-name { font-size: clamp(22px, 4vw, 32px); font-weight: 900; letter-spacing: .02em; }
+  .g-tagline { font-size: 12.5px; color: var(--accent2); margin-top: 4px; }
+  .g-desc { font-size: 13px; color: #d8d2e6; margin-top: 10px; line-height: 1.9; }
+  .g-facts { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+  .g-facts span {
+    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2);
+    border-radius: 999px; padding: 4px 12px; font-size: 11.5px;
+  }
+  .g-sns { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+  .g-sns a {
+    font-size: 11.5px; text-decoration: none; color: #fff;
+    background: rgba(255,255,255,.14); border-radius: 6px; padding: 4px 11px;
+  }
+  .g-sns a:hover { background: var(--accent); color: #23180a; }
+
+  .g-body { background: #fff; border-radius: 0 0 14px 14px; padding: 22px; box-shadow: 0 2px 10px rgba(29,22,48,.07); }
+  .panel-title { font-size: 13px; font-weight: bold; letter-spacing: .1em; color: var(--bg); display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .panel-title::before { content: ""; width: 4px; height: 15px; background: var(--accent); border-radius: 2px; }
+
+  .g-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-bottom: 22px; }
+  .g-news .news-list a { padding: 8px 2px; font-size: 13px; }
+  .songs { list-style: none; }
+  .songs li { display: flex; align-items: center; gap: 10px; padding: 7px 2px; border-bottom: 1px dashed var(--line); font-size: 13.5px; }
+  .songs .s-year { font-size: 11.5px; color: var(--muted); font-family: Consolas, monospace; white-space: nowrap; }
+  .songs .s-title { flex: 1; font-weight: bold; }
+  .songs .s-links { display: flex; gap: 6px; white-space: nowrap; }
+  .songs .s-links a {
+    font-size: 10.5px; text-decoration: none; border-radius: 4px; padding: 3px 8px;
+    border: 1px solid var(--line); color: var(--muted);
+  }
+  .songs .s-links a:hover { background: var(--pink); color: #fff; border-color: var(--pink); }
+  .more-link { display: inline-block; margin-top: 10px; font-size: 12px; color: var(--pink); text-decoration: none; font-weight: bold; }
+  .more-link:hover { text-decoration: underline; }
+  .empty-note { font-size: 12.5px; color: var(--muted); padding: 8px 2px; }
+
+  /* ===== Member grid ===== */
+  .m-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(146px, 1fr)); gap: 12px; }
+  .m-card {
+    border-radius: 11px; overflow: hidden; cursor: pointer; background: #fff;
+    box-shadow: 0 1px 5px rgba(29,22,48,.12); transition: transform .15s, box-shadow .15s;
+    position: relative; text-align: left;
+    border: none; font: inherit; color: inherit; padding: 0; width: 100%;
+  }
+  .m-card:hover { transform: translateY(-4px); box-shadow: 0 10px 22px rgba(29,22,48,.2); }
+  .m-card:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
+  .m-card img { width: 100%; aspect-ratio: 3/3.5; object-fit: cover; object-position: top; display: block; background: #e8e4f0; }
+  .m-card .m-info { padding: 9px 11px 11px; }
+  .m-card .m-nm { font-size: 14.5px; font-weight: bold; line-height: 1.3; }
+  .m-card .m-age { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+  .m-card .m-role {
+    position: absolute; top: 7px; left: 7px;
+    background: rgba(18,7,31,.82); color: #fff;
+    font-size: 10px; padding: 3px 7px; border-radius: 4px;
+    max-width: calc(100% - 14px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+
+  /* ===== Modal ===== */
+  .overlay { position: fixed; inset: 0; background: rgba(12,6,22,.78); display: none; align-items: center; justify-content: center; z-index: 200; padding: 18px; }
+  .overlay.show { display: flex; }
+  .modal-shell { position: relative; max-width: 760px; width: 100%; }
+  .modal { background: #fff; border-radius: 16px; max-height: 88vh; overflow-y: auto; display: flex; }
+  .modal .mm-photo { width: 40%; flex-shrink: 0; }
+  .modal .mm-photo img { width: 100%; height: 100%; min-height: 330px; object-fit: cover; object-position: top; display: block; }
+  .modal .mm-body { flex: 1; padding: 26px 26px 30px; min-width: 0; }
+  .mm-group { display: inline-block; background: var(--bg); color: #fff; font-size: 11.5px; font-weight: bold; padding: 4px 12px; border-radius: 5px; }
+  .mm-name { font-size: 27px; font-weight: 900; margin-top: 12px; line-height: 1.25; }
+  .mm-en { font-size: 11.5px; color: var(--muted); letter-spacing: .1em; margin-top: 3px; text-transform: uppercase; }
+  .mm-facts { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+  .mm-facts span { background: var(--page); border-radius: 999px; padding: 4px 12px; font-size: 12px; }
+  .mm-bio-title { font-size: 12px; font-weight: bold; letter-spacing: .12em; color: var(--accent); margin-top: 20px; }
+  .mm-bio { font-size: 14px; line-height: 2; margin-top: 7px; white-space: pre-wrap; }
+  .mm-close { position: absolute; top: 12px; right: 16px; width: 36px; height: 36px; border-radius: 50%; border: none; background: rgba(255,255,255,.94); font-size: 17px; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
+
+  footer { background: var(--bg); color: #a79fbd; text-align: center; padding: 28px 18px; font-size: 12px; line-height: 2; }
+  footer a { color: var(--accent2); }
+
+  @media (max-width: 800px) {
+    .g-cols { grid-template-columns: 1fr; gap: 18px; }
+    .g-head { flex-direction: column; align-items: stretch; gap: 14px; }
+    .g-head .g-photo { width: 100%; }
+    .g-head .g-photo img { aspect-ratio: 16/9; }
+  }
+  @media (max-width: 620px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero p.about { font-size: 13.5px; line-height: 1.95; }
+    .wrap { padding: 6px 12px 50px; }
+    .g-body { padding: 16px 14px; }
+    .m-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .modal { flex-direction: column; }
+    .modal .mm-photo { width: 100%; }
+    .modal .mm-photo img { min-height: 0; max-height: 320px; }
+    .modal .mm-body { padding: 20px 18px 26px; }
+    .mm-name { font-size: 23px; }
+    .news-list a, .g-news .news-list a { flex-wrap: wrap; gap: 3px 10px; }
+    .n-title { flex: 1 1 100%; order: 3; }
+    .songs li { flex-wrap: wrap; gap: 5px 10px; }
+    .songs .s-title { flex: 1 1 100%; order: 3; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="logo">EBiDAN</div>
+    <div class="logo-sub">恵比寿学園男子部</div>
+    <p class="about" id="aboutText"></p>
+    <div class="hero-stats" id="heroStats"></div>
+    <div class="hero-links" id="heroLinks"></div>
+  </div>
+</header>
+
+<section class="ebidan-news">
+  <div class="inner">
+    <div class="sec-head"><span class="en">EBiDAN NEWS</span><span class="jp">エビダン全体の最新ニュース</span></div>
+    <ul class="news-list" id="ebidanNews"><li class="empty-note">読み込み中…</li></ul>
+    <div class="news-note" id="ebidanNewsNote"></div>
+  </div>
+</section>
+
+<nav class="gnav"><div class="gnav-inner" id="gnav"></div></nav>
+
+<main class="wrap" id="groups"></main>
+
+<div class="overlay" id="overlay">
+  <div class="modal-shell">
+    <button class="mm-close" id="modalClose" aria-label="閉じる">✕</button>
+    <div class="modal" id="modal"></div>
+  </div>
+</div>
+
+<footer>
+  ファンによる非公式の特設サイトです。メンバー情報・写真の出典：
+  <a href="https://stardustrecords.jp/artist/ebidan/" target="_blank" rel="noopener">STARDUST RECORDS</a> ／
+  <a href="https://ebidan.jp/" target="_blank" rel="noopener">EBiDAN公式サイト</a><br>
+  歌詞は権利者の許諾のもと運営されている歌詞サイトへリンクしています。<span id="updated"></span>
+</footer>
+
+<script src="data.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+
+function age(birth) {
+  if (!birth) return null;
+  const b = new Date(birth);
+  if (isNaN(b)) return null;
+  const now = new Date();
+  let a = now.getFullYear() - b.getFullYear();
+  const md = now.getMonth() - b.getMonth();
+  if (md < 0 || (md === 0 && now.getDate() < b.getDate())) a--;
+  return a;
+}
+function jpDate(d) { return d ? d.slice(5).replace("-", "/") : ""; }
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+/* ---------- Hero ---------- */
+function renderHero() {
+  $("aboutText").textContent = EBIDAN.about;
+  const memberTotal = GROUPS.reduce((n, g) => n + g.members.length, 0);
+  $("heroStats").innerHTML =
+    `<div class="stat"><b>${GROUPS.length}</b>グループ</div>` +
+    `<div class="stat"><b>${memberTotal}</b>人</div>` +
+    (EBIDAN.founded ? `<div class="stat"><b>${EBIDAN.founded}</b>発足</div>` : "");
+  const links = [
+    ["公式サイト", EBIDAN.official], ["X (Twitter)", EBIDAN.x], ["YouTube", EBIDAN.youtube],
+  ].filter(l => l[1]);
+  $("heroLinks").innerHTML = links.map(l => `<a href="${esc(l[1])}" target="_blank" rel="noopener">${l[0]}</a>`).join("");
+  $("updated").textContent = "／データ更新日：" + EBIDAN.updated;
+}
+
+/* ---------- News ---------- */
+function newsHTML(items) {
+  if (!items || !items.length) return `<li class="empty-note">ニュースを読み込めませんでした</li>`;
+  return items.map(n => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener">
+    <span class="n-date">${jpDate(n.date)}</span><span class="n-src">${esc(n.source || "")}</span>
+    <span class="n-title">${esc(n.title)}</span></a></li>`).join("");
+}
+
+/* ---------- Groups ---------- */
+function songsHTML(g) {
+  if (!g.songs || !g.songs.length) return `<div class="empty-note">楽曲データがありません</div>`;
+  return `<ul class="songs">` + g.songs.map(s => {
+    const lyr = s.utanet || g.utanet;
+    const links = [];
+    if (lyr) links.push(`<a href="${esc(lyr)}" target="_blank" rel="noopener">歌詞</a>`);
+    const yt = s.youtube || g.youtube;
+    if (yt) links.push(`<a href="${esc(yt)}" target="_blank" rel="noopener">MV</a>`);
+    return `<li><span class="s-year">${esc(s.year || "")}</span><span class="s-title">${esc(s.title)}</span>
+      <span class="s-links">${links.join("")}</span></li>`;
+  }).join("") + `</ul>`;
+}
+
+function groupHTML(g) {
+  const sns = [["公式サイト", g.official], ["X", g.x], ["Instagram", g.instagram], ["YouTube", g.youtube]]
+    .filter(s => s[1])
+    .map(s => `<a href="${esc(s[1])}" target="_blank" rel="noopener">${s[0]}</a>`).join("");
+  const facts = [];
+  if (g.formed) facts.push(`結成 ${g.formed}`);
+  if (g.fanName) facts.push(`ファンの呼称 ${g.fanName}`);
+  facts.push(`${g.members.length}人`);
+
+  // 集合写真がないグループはメンバー写真を横に並べて代用する
+  const photo = g.hasPhoto === false
+    ? `<div class="g-photo strip">${g.members.map(m =>
+        `<img src="photos/${esc(m.id)}.jpg" alt="${esc(m.name)}" loading="lazy">`).join("")}</div>`
+    : `<div class="g-photo"><img src="groupphotos/${g.key}.jpg" alt="${esc(g.name)}" loading="lazy"></div>`;
+
+  return `
+  <section class="group" id="g-${g.key}">
+    <div class="g-head">
+      ${photo}
+      <div class="g-meta">
+        <div class="g-name">${esc(g.name)}</div>
+        ${g.tagline ? `<div class="g-tagline">${esc(g.tagline)}</div>` : ""}
+        ${g.concept ? `<div class="g-desc">${esc(g.concept)}</div>` : ""}
+        <div class="g-facts">${facts.map(f => `<span>${esc(f)}</span>`).join("")}</div>
+        <div class="g-sns">${sns}</div>
+      </div>
+    </div>
+    <div class="g-body">
+      <div class="g-cols">
+        <div class="g-news">
+          <div class="panel-title">NEWS ／ ${esc(g.name)}の最新ニュース</div>
+          <ul class="news-list">${newsHTML(g.news)}</ul>
+        </div>
+        <div class="g-songs">
+          <div class="panel-title">MUSIC ／ 代表曲と歌詞</div>
+          ${songsHTML(g)}
+          ${g.utanet ? `<a class="more-link" href="${esc(g.utanet)}" target="_blank" rel="noopener">歌ネットで全曲の歌詞を見る →</a>` : ""}
+        </div>
+      </div>
+      <div class="panel-title">MEMBER ／ メンバー（クリックで経歴）</div>
+      <div class="m-grid">
+        ${g.members.map(m => {
+          const a = age(m.birth);
+          return `<button class="m-card" onclick="openModal('${g.key}','${esc(m.id)}')">
+            ${m.role ? `<span class="m-role">${esc(m.role)}</span>` : ""}
+            <img src="photos/${esc(m.id)}.jpg" alt="${esc(m.name)}" loading="lazy">
+            <span class="m-info">
+              <span class="m-nm">${esc(m.name)}</span>
+              <span class="m-age">${a != null ? a + "歳" : ""}${m.from ? " ／ " + esc(m.from) : ""}</span>
+            </span>
+          </button>`;
+        }).join("")}
+      </div>
+    </div>
+  </section>`;
+}
+
+function renderGroups() {
+  $("gnav").innerHTML = GROUPS.map(g => `<a href="#g-${g.key}">${esc(g.name)}</a>`).join("");
+  $("groups").innerHTML = GROUPS.map(groupHTML).join("");
+}
+
+/* ---------- Modal ---------- */
+function openModal(gkey, mid) {
+  const g = GROUPS.find(x => x.key === gkey);
+  const m = g && g.members.find(x => x.id === mid);
+  if (!m) return;
+  const a = age(m.birth);
+  const facts = [];
+  if (m.birth) facts.push(`${m.birth.replace(/-/g, "/")}生まれ${a != null ? `（${a}歳）` : ""}`);
+  if (m.from) facts.push(`${m.from}出身`);
+  if (m.role) facts.push(m.role);
+  $("modal").innerHTML = `
+    <div class="mm-photo"><img src="photos/${esc(m.id)}.jpg" alt="${esc(m.name)}"></div>
+    <div class="mm-body">
+      <span class="mm-group">${esc(g.name)}</span>
+      <div class="mm-name">${esc(m.name)}</div>
+      ${m.en || m.kana ? `<div class="mm-en">${esc(m.en || m.kana)}</div>` : ""}
+      <div class="mm-facts">${facts.map(f => `<span>${esc(f)}</span>`).join("")}</div>
+      <div class="mm-bio-title">BIOGRAPHY ／ 経歴</div>
+      <div class="mm-bio">${esc(m.bio || "経歴データは準備中です。")}</div>
+    </div>`;
+  $("overlay").classList.add("show");
+  document.body.style.overflow = "hidden";
+}
+function closeModal() {
+  $("overlay").classList.remove("show");
+  document.body.style.overflow = "";
+}
+$("modalClose").onclick = closeModal;
+$("overlay").onclick = e => { if (e.target.id === "overlay") closeModal(); };
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+
+/* ---------- Live EBiDAN news ---------- */
+const NEWS_RSS = "https://news.google.com/rss/search?q=EBiDAN+OR+%E3%82%A8%E3%83%93%E3%83%80%E3%83%B3&hl=ja&gl=JP&ceid=JP:ja";
+async function loadEbidanNews() {
+  try {
+    const res = await fetch("https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(NEWS_RSS), { signal: AbortSignal.timeout(8000) });
+    const data = await res.json();
+    if (data.status !== "ok" || !data.items || !data.items.length) throw new Error("bad");
+    const items = data.items.map(it => {
+      let title = it.title || "", source = "";
+      const i = title.lastIndexOf(" - ");
+      if (i > 0) { source = title.slice(i + 3); title = title.slice(0, i); }
+      return { title, source, url: it.link, date: (it.pubDate || "").slice(0, 10) };
+    }).sort((a, b) => b.date.localeCompare(a.date));
+    $("ebidanNews").innerHTML = newsHTML(items.slice(0, 8));
+    $("ebidanNewsNote").innerHTML = 'Googleニュース「EBiDAN」検索より自動取得';
+  } catch (e) {
+    $("ebidanNews").innerHTML = newsHTML(EBIDAN.news);
+    $("ebidanNewsNote").innerHTML = '各社報道より（' + EBIDAN.updated + '時点）';
+  }
+}
+
+renderHero();
+renderGroups();
+loadEbidanNews();
+</script>
+</body>
+</html>
