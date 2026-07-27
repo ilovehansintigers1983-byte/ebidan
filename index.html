@@ -464,6 +464,17 @@ function splitTitle(raw) {
 }
 const sortByDate = list => list.sort((a, b) => String(b.date).localeCompare(String(a.date)));
 
+// 同じ内容が複数の媒体から配信されることがあるので、見出しで重複を除く
+function dedupe(list) {
+  const seen = new Set();
+  return list.filter(it => {
+    const key = String(it.title).replace(/[\s　"'”“…\-―ー]/g, "").slice(0, 26);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
 // 経路1: rss2json（JSONで返るので軽い）
 async function viaRss2json(query, timeout) {
   const api = "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(rssUrl(query));
@@ -517,7 +528,7 @@ async function loadInto(query, listId, noteId, limit) {
   if (!list) return null;
   try {
     const items = await fetchNews(query);
-    list.innerHTML = newsHTML(items.slice(0, limit));
+    list.innerHTML = newsHTML(dedupe(items).slice(0, limit));
     note.textContent = `Googleニュースより自動取得（${todayLabel()} 更新）`;
     return items;
   } catch (e) {
@@ -534,7 +545,7 @@ function pickForGroup(items, key) {
 }
 
 function showGroupNews(key, hits) {
-  $("news-" + key).innerHTML = newsHTML(hits.slice(0, 5));
+  $("news-" + key).innerHTML = newsHTML(dedupe(hits).slice(0, 5));
   $("newsnote-" + key).textContent = `Googleニュースより自動取得（${todayLabel()} 更新）`;
 }
 function keepBundled(key) {
