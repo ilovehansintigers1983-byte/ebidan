@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#12071f">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <title>EBiDAN エビダン 特設サイト</title>
 <style>
   :root {
@@ -171,8 +172,9 @@
   .m-card:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
   .m-card img { width: 100%; aspect-ratio: 3/3.5; object-fit: cover; object-position: top; display: block; background: #e8e4f0; }
   .m-card .m-info { padding: 9px 11px 11px; }
+  .m-card .m-info { display: flex; flex-direction: column; }
   .m-card .m-nm { font-size: 14.5px; font-weight: bold; line-height: 1.3; }
-  .m-card .m-age { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+  .m-card .m-age { font-size: 11.5px; color: var(--muted); margin-top: 3px; white-space: nowrap; }
   .m-card .m-role {
     position: absolute; top: 7px; left: 7px;
     background: rgba(18,7,31,.82); color: #fff;
@@ -262,7 +264,7 @@
   歌詞は権利者の許諾のもと運営されている歌詞サイトへリンクしています。<span id="updated"></span>
 </footer>
 
-<script src="data.js"></script>
+<script src="data.js?v=20260727b"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 
@@ -276,7 +278,7 @@ function age(birth) {
   if (md < 0 || (md === 0 && now.getDate() < b.getDate())) a--;
   return a;
 }
-function jpDate(d) { return d ? d.slice(5).replace("-", "/") : ""; }
+function jpDate(d) { return d ? d.replace(/-/g, "/") : ""; }
 function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 
 /* ---------- Hero ---------- */
@@ -347,7 +349,8 @@ function groupHTML(g) {
       <div class="g-cols">
         <div class="g-news">
           <div class="panel-title">NEWS ／ ${esc(g.name)}の最新ニュース</div>
-          <ul class="news-list">${newsHTML(g.news)}</ul>
+          <ul class="news-list" id="news-${g.key}">${newsHTML(g.news)}</ul>
+          <div class="news-note" id="newsnote-${g.key}"></div>
         </div>
         <div class="g-songs">
           <div class="panel-title">MUSIC ／ 代表曲と歌詞</div>
@@ -364,7 +367,7 @@ function groupHTML(g) {
             <img src="photos/${esc(m.id)}.jpg" alt="${esc(m.name)}" loading="lazy">
             <span class="m-info">
               <span class="m-nm">${esc(m.name)}</span>
-              <span class="m-age">${a != null ? a + "歳" : ""}${m.from ? " ／ " + esc(m.from) : ""}</span>
+              <span class="m-age">${a != null ? a + "歳" : ""}${a != null && m.from ? " ／ " : ""}${esc(m.from)}</span>
             </span>
           </button>`;
         }).join("")}
@@ -409,30 +412,145 @@ $("modalClose").onclick = closeModal;
 $("overlay").onclick = e => { if (e.target.id === "overlay") closeModal(); };
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
 
-/* ---------- Live EBiDAN news ---------- */
-const NEWS_RSS = "https://news.google.com/rss/search?q=EBiDAN+OR+%E3%82%A8%E3%83%93%E3%83%80%E3%83%B3&hl=ja&gl=JP&ceid=JP:ja";
-async function loadEbidanNews() {
+/* ---------- ニュースの自動更新 ----------
+   ページを開くたびにGoogleニュースから最新記事を取り直す。
+   取得できなかったグループだけ、data.js に同梱した記事を表示したままにする。 */
+
+/* ニュース取得のクエリ。
+   取得APIには短時間の回数制限があるため、グループごとに投げず
+   まとめて1回で取得し、記事見出しに含まれる名前でグループへ振り分ける。 */
+const EBIDAN_QUERY = 'EBiDAN OR エビダン';
+
+// 見出しからグループを判定するための表記ゆれ一覧
+const ALIASES = {
+  bullettrain: ["超特急"],
+  milk: ["M!LK"],
+  superdragon: ["SUPER★DRAGON", "SUPER DRAGON", "スパドラ"],
+  onenonly: ["ONE N' ONLY", "ONE N'ONLY", "ONE N’ ONLY", "ワンエンオンリー"],
+  genin: ["原因は自分にある", "げんじぶ"],
+  buddiis: ["BUDDiiS"],
+  icex: ["ICEx"],
+  lienel: ["Lienel", "リエネル"],
+  sakurashimeji: ["Sakurashimeji", "さくらしめじ"],
+};
+
+/* 取得APIは「短時間に多くの種類のフィードを変換する」ことを制限している。
+   そこでグループごとに1本ずつ投げず、報道量の近いグループをまとめた
+   4本の検索にして、結果を見出しの名前でグループへ配る。 */
+const GROUP_FEEDS = [
+  { q: '"M!LK" (佐野勇斗 OR 吉田仁人 OR EBiDAN)', groups: ["milk"] },
+  { q: '"超特急" OR "BUDDiiS" OR "原因は自分にある。"', groups: ["bullettrain", "buddiis", "genin"] },
+  { q: '"SUPER★DRAGON" OR "ONE N\' ONLY" OR "Lienel"', groups: ["superdragon", "onenonly", "lienel"] },
+  { q: '"ICEx" OR "さくらしめじ" OR "Sakurashimeji"', groups: ["icex", "sakurashimeji"] },
+];
+
+function rssUrl(query) {
+  return "https://news.google.com/rss/search?q=" + encodeURIComponent(query) + "&hl=ja&gl=JP&ceid=JP:ja";
+}
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+function splitTitle(raw) {
+  let title = raw || "", source = "";
+  const i = title.lastIndexOf(" - ");
+  if (i > 0) { source = title.slice(i + 3); title = title.slice(0, i); }
+  return { title, source };
+}
+const sortByDate = list => list.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+
+// 経路1: rss2json（JSONで返るので軽い）
+async function viaRss2json(query, timeout) {
+  const api = "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(rssUrl(query));
+  const res = await fetch(api, { cache: "no-store", signal: AbortSignal.timeout(timeout) });
+  const data = await res.json();
+  if (data.status !== "ok" || !data.items || !data.items.length) throw new Error("rss2json: no items");
+  return sortByDate(data.items.map(it => {
+    const t = splitTitle(it.title);
+    return { ...t, url: it.link, date: (it.pubDate || "").slice(0, 10) };
+  }));
+}
+
+// 経路2: allorigins（RSSのXMLをそのまま取得して解析）
+async function viaAllOrigins(query, timeout) {
+  const api = "https://api.allorigins.win/raw?url=" + encodeURIComponent(rssUrl(query));
+  const res = await fetch(api, { cache: "no-store", signal: AbortSignal.timeout(timeout) });
+  const xml = new DOMParser().parseFromString(await res.text(), "text/xml");
+  const items = [...xml.querySelectorAll("item")].map(el => {
+    const get = tag => (el.querySelector(tag) || {}).textContent || "";
+    const t = splitTitle(get("title"));
+    const d = new Date(get("pubDate"));
+    return { ...t, url: get("link"), date: isNaN(d) ? "" : d.toISOString().slice(0, 10) };
+  });
+  if (!items.length) throw new Error("allorigins: no items");
+  return sortByDate(items);
+}
+
+/* 取得APIは短時間に連続で叩くと弾かれるため、
+   失敗したら間を置いて再試行し、それでも駄目なら別経路を試す */
+async function fetchNews(query) {
+  const routes = [
+    { run: () => viaRss2json(query, 10000), waitAfter: 2500 },
+    { run: () => viaRss2json(query, 10000), waitAfter: 4000 },
+    { run: () => viaAllOrigins(query, 12000), waitAfter: 0 },
+  ];
+  let lastErr;
+  for (const r of routes) {
+    try { return await r.run(); }
+    catch (e) { lastErr = e; if (r.waitAfter) await sleep(r.waitAfter); }
+  }
+  throw lastErr;
+}
+
+function todayLabel() {
+  const d = new Date();
+  return `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日`;
+}
+
+async function loadInto(query, listId, noteId, limit) {
+  const list = $(listId), note = $(noteId);
+  if (!list) return;
   try {
-    const res = await fetch("https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(NEWS_RSS), { signal: AbortSignal.timeout(8000) });
-    const data = await res.json();
-    if (data.status !== "ok" || !data.items || !data.items.length) throw new Error("bad");
-    const items = data.items.map(it => {
-      let title = it.title || "", source = "";
-      const i = title.lastIndexOf(" - ");
-      if (i > 0) { source = title.slice(i + 3); title = title.slice(0, i); }
-      return { title, source, url: it.link, date: (it.pubDate || "").slice(0, 10) };
-    }).sort((a, b) => b.date.localeCompare(a.date));
-    $("ebidanNews").innerHTML = newsHTML(items.slice(0, 8));
-    $("ebidanNewsNote").innerHTML = 'Googleニュース「EBiDAN」検索より自動取得';
+    const items = await fetchNews(query);
+    list.innerHTML = newsHTML(items.slice(0, limit));
+    note.textContent = `Googleニュースより自動取得（${todayLabel()} 更新）`;
   } catch (e) {
-    $("ebidanNews").innerHTML = newsHTML(EBIDAN.news);
-    $("ebidanNewsNote").innerHTML = '各社報道より（' + EBIDAN.updated + '時点）';
+    note.textContent = `各社報道より（${EBIDAN.updated}時点）`;
+  }
+}
+
+// 記事の見出しに含まれる名前で、どのグループの記事かを判定する
+function pickForGroup(items, key) {
+  const names = ALIASES[key].map(n => n.toLowerCase());
+  return sortByDate(items.filter(it =>
+    names.some(n => (it.title + " " + it.source).toLowerCase().includes(n))));
+}
+
+function showGroupNews(key, hits) {
+  $("news-" + key).innerHTML = newsHTML(hits.slice(0, 5));
+  $("newsnote-" + key).textContent = `Googleニュースより自動取得（${todayLabel()} 更新）`;
+}
+function keepBundled(key) {
+  $("newsnote-" + key).textContent = `各社報道より（${EBIDAN.updated}時点）`;
+}
+
+async function refreshGroupNews() {
+  for (let i = 0; i < GROUP_FEEDS.length; i++) {
+    const feed = GROUP_FEEDS[i];
+    let items = null;
+    try { items = await fetchNews(feed.q); } catch (e) { /* この検索は諦める */ }
+    for (const key of feed.groups) {
+      const hits = items ? pickForGroup(items, key) : [];
+      if (hits.length) showGroupNews(key, hits);
+      else keepBundled(key);   // 取れなければ同梱の記事を残す
+    }
+    if (i < GROUP_FEEDS.length - 1) await sleep(1500);
   }
 }
 
 renderHero();
 renderGroups();
-loadEbidanNews();
+// まず全体ニュースを表示し、そのあとグループ別を振り分ける
+loadInto(EBIDAN_QUERY, "ebidanNews", "ebidanNewsNote", 8).then(() => sleep(1500)).then(refreshGroupNews);
 </script>
 </body>
 </html>

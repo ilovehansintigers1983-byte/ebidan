@@ -108,34 +108,9 @@ const GROUPS = [
   ],
   "songs": [
    {
-    "title": "TRAIN",
-    "year": "2012",
-    "utanet": "https://www.uta-net.com/song/195883/"
-   },
-   {
-    "title": "POLICEMEN",
-    "year": "2013",
-    "utanet": "https://www.uta-net.com/song/195886/"
-   },
-   {
-    "title": "Bloody Night",
-    "year": "2013",
-    "utanet": "https://www.uta-net.com/song/165352/"
-   },
-   {
-    "title": "スターダスト LOVE TRAIN",
-    "year": "2015",
-    "utanet": "https://www.uta-net.com/song/188508/"
-   },
-   {
-    "title": "超ネバギバDANCE",
-    "year": "2017",
-    "utanet": "https://www.uta-net.com/song/228271/"
-   },
-   {
-    "title": "AwA AwA",
-    "year": "2024",
-    "utanet": "https://www.uta-net.com/song/363207/"
+    "title": "ガチ夢中！",
+    "year": "2026",
+    "utanet": "https://www.uta-net.com/song/392775/"
    },
    {
     "title": "NINE LIVES",
@@ -143,9 +118,34 @@ const GROUPS = [
     "utanet": "https://www.uta-net.com/song/380320/"
    },
    {
-    "title": "ガチ夢中！",
-    "year": "2026",
-    "utanet": "https://www.uta-net.com/song/392775/"
+    "title": "AwA AwA",
+    "year": "2024",
+    "utanet": "https://www.uta-net.com/song/363207/"
+   },
+   {
+    "title": "超ネバギバDANCE",
+    "year": "2017",
+    "utanet": "https://www.uta-net.com/song/228271/"
+   },
+   {
+    "title": "スターダスト LOVE TRAIN",
+    "year": "2015",
+    "utanet": "https://www.uta-net.com/song/188508/"
+   },
+   {
+    "title": "Bloody Night",
+    "year": "2013",
+    "utanet": "https://www.uta-net.com/song/165352/"
+   },
+   {
+    "title": "POLICEMEN",
+    "year": "2013",
+    "utanet": "https://www.uta-net.com/song/195886/"
+   },
+   {
+    "title": "TRAIN",
+    "year": "2012",
+    "utanet": "https://www.uta-net.com/song/195883/"
    }
   ],
   "members": [
@@ -156,7 +156,7 @@ const GROUPS = [
     "kana": "",
     "role": "2号車/MAIN DANCER/神秘担当",
     "birth": "1994-09-27",
-    "from": "神奈川",
+    "from": "神奈川県",
     "bio": "本名・小笠原海、神奈川県出身。2009年8月、中学3年生でスターダストプロモーションと契約し『ピチレモン』のメンズモデルとして活動を開始、2010年にEBiDANへ加入し、2011年12月の結成時から2号車・メインダンサーとして在籍する。イメージカラーは青、担当は「神秘担当」で、由来はボキャブラリーが豊富で頭の回転が速すぎてメンバーから「何を言っているかよくわからない」と言われることから。映画『東京喰種トーキョーグール』の永近英良役、ドラマ『アンナチュラル』、舞台『聖剣伝説3 TRIALS of MANA THE STAGE』のデュラン役など俳優としても幅広く、2019年には自身のファッションブランド「KEEN AND INTENSE」を立ち上げた。"
    },
    {
@@ -166,7 +166,7 @@ const GROUPS = [
     "kana": "",
     "role": "3号車/MAIN DANCER/ガリガリ担当",
     "birth": "1994-10-23",
-    "from": "神奈川",
+    "from": "神奈川県",
     "bio": "本名・船津稜雅、神奈川県出身。親が知らないうちに履歴書を送り、小学6年生で事務所と契約したという経歴の持ち主で、結成時から3号車・メインダンサーを務める。2013年8月に2代目リーダーへ就任し、自らを「リーダーらしくないリーダー」と評して後ろから見守るスタイルを貫く。担当は「ガリガリ担当」、イメージカラーは紫。アニメ・ゲーム好きとしても知られ2018年にYouTube「ガリゲーch」を開設、EBiDAN内でも「最古参」として語られる存在。2026年7月17日、疲労の蓄積とかねてより抱えるヘルニアの症状悪化のため、一定期間の活動休止を発表した。"
    },
    {
@@ -176,7 +176,7 @@ const GROUPS = [
     "kana": "",
     "role": "4号車/MAIN DANCER/筋肉担当",
     "birth": "1994-11-24",
-    "from": "東京",
+    "from": "東京都",
     "bio": "本名・草川拓弥、東京都出身。中学1年のときサッカー部のユニフォーム姿でスカウトされ、2012年3月に高校2年生で超特急へ加入した4号車・メインダンサー。加入時はダンス未経験で、同級生でもあるカイから放課後に教わったと語っている。担当は「筋肉担当」、イメージカラーは緑で、特技はサッカー。2008年『貧乏男子 ボンビーメン』でドラマデビューし、『ウルトラマンギンガ』シリーズ、『同期のサクラ』、初主演作『みなと商事コインランドリー』など俳優業でも実績を重ねている。"
    },
    {
@@ -186,7 +186,7 @@ const GROUPS = [
     "kana": "",
     "role": "5号車/MAIN DANCER/ドジっ子担当",
     "birth": "1995-01-02",
-    "from": "徳島",
+    "from": "徳島県",
     "bio": "本名・村田祐基、徳島県阿南市出身。中学1年生で事務所と契約し、2010年にEBiDAN加入を経て、2011年12月の結成時から5号車として参加。結成から2013年8月まで初代リーダーを務め、現在も「ダンスリーダー」として振付提供まで手がける。担当は「ドジっ子担当」、イメージカラーは赤で、日常ではドジが日常茶飯事な一方、ステージでは「憑依型」と評されるほどのギャップが持ち味。映画『サイドライン』やドラマ『超特急、地球を救え。』で主演を務め、2023年からはEBiDAN THE LIVEの演出プロデュースも担当している。"
    },
    {
@@ -196,7 +196,7 @@ const GROUPS = [
     "kana": "",
     "role": "7号車/BACK VOCAL/末っ子担当",
     "birth": "1996-09-23",
-    "from": "大阪",
+    "from": "大阪府",
     "bio": "本名・松尾太陽、大阪府出身。小学6年生のときに大阪・梅田でスカウトされ、2011年1月にEBiDAN加入、同年12月の結成時から7号車のバックボーカルを担当する。イメージカラーは純白で担当は「末っ子」、チャームポイントは八重歯。2020年6月から本名の「松尾太陽」名義でソロアーティスト活動を開始し、ミニアルバム『うたうたい』やアルバム『ものがたり』をリリースしている。大の動物好き・愛猫家で趣味は動物園巡りとシルバニアファミリー収集、2025年3月にはアクセサリー＆ネイルブランド「Freecus」の立ち上げも発表した。"
    },
    {
@@ -206,7 +206,7 @@ const GROUPS = [
     "kana": "",
     "role": "11号車/BACK VOCAL/チャラチャラ担当",
     "birth": "1995-03-25",
-    "from": "埼玉",
+    "from": "埼玉県",
     "bio": "志村秀哉（本名・志村卓哉）、埼玉県川口市出身。2022年8月8日の新メンバーオーディションに合格して11号車として加入し、バックボーカル兼メインダンサーを務める。加入前は本名でボーカルユニット「7匹のライオン」「dino」に在籍し、2016年に自らプロデュースした「WhiteA」ではメインボーカルとして2020年3月の活動休止まで活動していた。オーディションへの応募は本田康祐（OWV）に強く勧められたことがきっかけだったという。ハイトーンボイスを武器とする「チャラチャラ担当」でイメージカラーはチャコール、決めポーズは「ぷぅい」。2025年11月にはマサヒロとYouTubeチャンネル「超チャーはん」を開設した。"
    },
    {
@@ -216,7 +216,7 @@ const GROUPS = [
     "kana": "",
     "role": "12号車/MAIN DANCER/ごはん担当",
     "birth": "1998-09-15",
-    "from": "山口",
+    "from": "山口県",
     "bio": "本名・森次政裕、山口県出身。高校卒業後にダンスの専門学校へ進学し、卒業後はさまざまなアーティストのバックダンサーとして活動、2020年には超特急のファンクラブツアーにバックダンサーとして参加した。2022年8月8日の新メンバーオーディションに合格し、12号車・メインダンサーとして加入。担当は「ごはん担当」、イメージカラーはブラウン。ドラマ『超特急、地球を救え。』や舞台『同姓同名』（主演）など俳優としても活動し、野球・水泳などスポーツ全般が得意で2025年には1級小型船舶操縦士免許を取得、趣味は釣り・ファッション・グルメ。"
    },
    {
@@ -226,7 +226,7 @@ const GROUPS = [
     "kana": "",
     "role": "13号車/MAIN DANCER/真っ直ぐ担当",
     "birth": "2000-10-26",
-    "from": "神奈川",
+    "from": "神奈川県",
     "bio": "本名・髙松アロハ勇人、神奈川県出身。小学生の頃から「超特急に加入すること」が夢で、2018年にスターダストプロモーションのオーディションに合格後は主にDAN⇄JYOで活動、2022年8月8日の新メンバーオーディションに合格して念願の13号車・メインダンサー兼バックボーカルとなった。担当は「真っ直ぐ担当」、イメージカラーはターコイズ。ダンスとアクロバットを特技とするグループ随一の運動能力の持ち主で、趣味はスケートボード、スキー、テニス、サウナ。ドラマ『4月の東京は…』で主演、2026年2月公開の映画『純愛上等!』でも主演を務めた。"
    },
    {
@@ -236,7 +236,7 @@ const GROUPS = [
     "kana": "",
     "role": "14号車/MAIN DANCER/怪獣担当",
     "birth": "2005-03-31",
-    "from": "熊本",
+    "from": "熊本県",
     "bio": "本名・柏木悠、熊本県出身。2018年に原宿でスカウトされ、EBiDANの研修生プロジェクト「BATTLE BOYS」、M!DANCERS from EBiDAN NEXT（後のTEAM M!）を経て、2022年8月8日に高校3年生で加入したグループ最年少メンバー。14号車で「怪獣担当」、イメージカラーはオレンジ、メインダンサー兼バックボーカルを務める。ドラマ『君には届かない。』で前田拳太郎とダブル主演、『ゴーストヤンキー』で単独初主演を果たすなど俳優業も本格化している。特技はダンスとサッカー、趣味は風景写真の撮影・ゲーム・ギター演奏で、座右の銘は「他力本願」。"
    }
   ]
@@ -288,34 +288,9 @@ const GROUPS = [
   ],
   "songs": [
    {
-    "title": "コーヒーが飲めません",
-    "year": "2015",
-    "utanet": "https://www.uta-net.com/song/240106/"
-   },
-   {
-    "title": "Ribbon",
-    "year": "2021",
-    "utanet": "https://www.uta-net.com/song/311065/"
-   },
-   {
-    "title": "奇跡が空に恋を響かせた",
-    "year": "2022",
-    "utanet": "https://www.uta-net.com/song/320997/"
-   },
-   {
-    "title": "イイじゃん",
-    "year": "2025",
-    "utanet": "https://www.uta-net.com/song/368538/"
-   },
-   {
-    "title": "チラチLOVE",
-    "year": "2025",
-    "utanet": "https://www.uta-net.com/song/376015/"
-   },
-   {
-    "title": "好きすぎて滅！",
-    "year": "2025",
-    "utanet": "https://www.uta-net.com/song/382208/"
+    "title": "アイドルパワー",
+    "year": "2026",
+    "utanet": "https://www.uta-net.com/song/392208/"
    },
    {
     "title": "爆裂愛してる",
@@ -323,9 +298,34 @@ const GROUPS = [
     "utanet": "https://www.uta-net.com/song/387849/"
    },
    {
-    "title": "アイドルパワー",
-    "year": "2026",
-    "utanet": "https://www.uta-net.com/song/392208/"
+    "title": "好きすぎて滅！",
+    "year": "2025",
+    "utanet": "https://www.uta-net.com/song/382208/"
+   },
+   {
+    "title": "チラチLOVE",
+    "year": "2025",
+    "utanet": "https://www.uta-net.com/song/376015/"
+   },
+   {
+    "title": "イイじゃん",
+    "year": "2025",
+    "utanet": "https://www.uta-net.com/song/368538/"
+   },
+   {
+    "title": "奇跡が空に恋を響かせた",
+    "year": "2022",
+    "utanet": "https://www.uta-net.com/song/320997/"
+   },
+   {
+    "title": "Ribbon",
+    "year": "2021",
+    "utanet": "https://www.uta-net.com/song/311065/"
+   },
+   {
+    "title": "コーヒーが飲めません",
+    "year": "2015",
+    "utanet": "https://www.uta-net.com/song/240106/"
    }
   ],
   "members": [
@@ -428,34 +428,9 @@ const GROUPS = [
   ],
   "songs": [
    {
-    "title": "Pendulum Beat!",
-    "year": "2016",
-    "utanet": "https://www.uta-net.com/song/218844/"
-   },
-   {
-    "title": "SWEET DEVIL",
-    "year": "2018",
-    "utanet": "https://www.uta-net.com/song/253301/"
-   },
-   {
-    "title": "New Rise",
-    "year": "2024",
-    "utanet": "https://www.uta-net.com/song/350146/"
-   },
-   {
-    "title": "Downforce",
-    "year": "2024",
-    "utanet": "https://www.uta-net.com/song/360145/"
-   },
-   {
-    "title": "Dreamland",
-    "year": "2025",
-    "utanet": "https://www.uta-net.com/song/368759/"
-   },
-   {
-    "title": "Concealer",
-    "year": "2025",
-    "utanet": "https://www.uta-net.com/song/382422/"
+    "title": "NUMBER",
+    "year": "2026",
+    "utanet": "https://www.uta-net.com/song/390534/"
    },
    {
     "title": "Break off",
@@ -463,9 +438,34 @@ const GROUPS = [
     "utanet": "https://www.uta-net.com/song/385823/"
    },
    {
-    "title": "NUMBER",
-    "year": "2026",
-    "utanet": "https://www.uta-net.com/song/390534/"
+    "title": "Concealer",
+    "year": "2025",
+    "utanet": "https://www.uta-net.com/song/382422/"
+   },
+   {
+    "title": "Dreamland",
+    "year": "2025",
+    "utanet": "https://www.uta-net.com/song/368759/"
+   },
+   {
+    "title": "Downforce",
+    "year": "2024",
+    "utanet": "https://www.uta-net.com/song/360145/"
+   },
+   {
+    "title": "New Rise",
+    "year": "2024",
+    "utanet": "https://www.uta-net.com/song/350146/"
+   },
+   {
+    "title": "SWEET DEVIL",
+    "year": "2018",
+    "utanet": "https://www.uta-net.com/song/253301/"
+   },
+   {
+    "title": "Pendulum Beat!",
+    "year": "2016",
+    "utanet": "https://www.uta-net.com/song/218844/"
    }
   ],
   "members": [
@@ -608,34 +608,9 @@ const GROUPS = [
   ],
   "songs": [
    {
-    "title": "I'M SWAG",
-    "year": "2018",
-    "utanet": "https://www.uta-net.com/song/259039/"
-   },
-   {
-    "title": "Dark Knight",
-    "year": "2019",
-    "utanet": "https://www.uta-net.com/song/267167/"
-   },
-   {
-    "title": "My Love",
-    "year": "2019",
-    "utanet": "https://www.uta-net.com/song/275618/"
-   },
-   {
-    "title": "L.O.C.A",
-    "year": "2021",
-    "utanet": "https://www.uta-net.com/song/296875/"
-   },
-   {
-    "title": "YOUNG BLOOD",
-    "year": "2022",
-    "utanet": "https://www.uta-net.com/song/314459/"
-   },
-   {
-    "title": "Fiesta",
-    "year": "2024",
-    "utanet": "https://www.uta-net.com/song/361201/"
+    "title": "WARAiNA",
+    "year": "2026",
+    "utanet": "https://www.uta-net.com/song/391049/"
    },
    {
     "title": "BLAST",
@@ -643,9 +618,34 @@ const GROUPS = [
     "utanet": "https://www.uta-net.com/song/375137/"
    },
    {
-    "title": "WARAiNA",
-    "year": "2026",
-    "utanet": "https://www.uta-net.com/song/391049/"
+    "title": "Fiesta",
+    "year": "2024",
+    "utanet": "https://www.uta-net.com/song/361201/"
+   },
+   {
+    "title": "YOUNG BLOOD",
+    "year": "2022",
+    "utanet": "https://www.uta-net.com/song/314459/"
+   },
+   {
+    "title": "L.O.C.A",
+    "year": "2021",
+    "utanet": "https://www.uta-net.com/song/296875/"
+   },
+   {
+    "title": "My Love",
+    "year": "2019",
+    "utanet": "https://www.uta-net.com/song/275618/"
+   },
+   {
+    "title": "Dark Knight",
+    "year": "2019",
+    "utanet": "https://www.uta-net.com/song/267167/"
+   },
+   {
+    "title": "I'M SWAG",
+    "year": "2018",
+    "utanet": "https://www.uta-net.com/song/259039/"
    }
   ],
   "members": [
@@ -656,7 +656,7 @@ const GROUPS = [
     "kana": "",
     "role": "Vocalists",
     "birth": "1997-11-24",
-    "from": "",
+    "from": "神奈川県",
     "bio": "本名は関哲汰、神奈川県出身のボーカル担当。高校2年生のときにフードコートでスカウトされてEBiDAN研修生となり、2016年4月にEBiSSHを結成、2018年4月のONE N' ONLY発足に参加した。明るく天真爛漫な性格で、持ち前のサービス精神で周囲を盛り上げるムードメーカー。特技は絵を描くこと、ヘアスタイリング、ものまね、ゲーム『太鼓の達人』などで、カラオケ好きが高じてDAMのVIP会員にもなっている。俳優としては映画『バトルキング!!』でメンバーとともに主演を務めたほか、2024年9月公開の『100秒の拳王 -ケンカバトルロワイアル-』で映画単独初主演を果たした。"
    },
    {
@@ -666,7 +666,7 @@ const GROUPS = [
     "kana": "",
     "role": "Vocalists",
     "birth": "1997-01-02",
-    "from": "",
+    "from": "静岡県",
     "bio": "本名は沢村玲、静岡県出身のボーカル担当で、グループ最年長。高校時代にSNSで見たダンス動画に感化されて地元のダンススクールへ通い始め、上京後に東京のダンススクールへ向かう途中でスカウトされた。2016年4月にEBiSSHを結成し、2018年からONE N' ONLYとして活動。俳優としては2024年のフジテレビ『ハッピー・オブ・ジ・エンド』でドラマ初主演を務め、TBS日曜劇場『アンチヒーロー』や『御上先生』などにも出演している。無類の車好きとして知られ、知識量はマニアックで専門家級。マツダのファンイベントで同社デザイン本部長と対談したこともある。"
    },
    {
@@ -676,7 +676,7 @@ const GROUPS = [
     "kana": "",
     "role": "Vocalists",
     "birth": "1999-12-19",
-    "from": "",
+    "from": "山梨県",
     "bio": "本名は山下永玖、山梨県出身のボーカル担当。2015年にスターダストプロモーションへ所属し、同年7月に「さとり少年団」を結成、2018年からONE N' ONLYで活動している。ハスキーで伸びやかな歌声が武器で、ドラム・ギター・ベースなど楽器演奏全般をこなし、即興での弾き語りも可能。小学生の頃から作詞作曲にも取り組んでいる。俳優としては映画『バトルキング!! -We'll rise again-』や『山田くんとLv999の恋をする』、ドラマ『FAKE MOTION』などに出演。明るく“天然”と評される一方、音楽に向き合う姿勢は真摯でプロ意識が高い。"
    },
    {
@@ -686,7 +686,7 @@ const GROUPS = [
     "kana": "",
     "role": "Rap&Dancer",
     "birth": "1999-09-17",
-    "from": "",
+    "from": "静岡県",
     "bio": "本名は高尾颯斗、静岡県出身。ラップ＆ダンサー担当で、グループのリーダーを務める。さとり少年団を経て2018年のONE N' ONLY発足メンバーとなった。7歳からダンスを始めた実力派で、日本テレビのダンスコンテスト番組『THE DANCE DAY』では応募967チームの中から一次予選を通過した経験を持ち、グループ楽曲の振付を自ら手がけることも多い。「ALL OUT」などでは作詞にも参加している。メンバー想いで観察力が鋭く、自分にも他人にもストイックな努力家で、“頼れる兄貴分”としてグループのまとめ役を担っている。"
    },
    {
@@ -696,7 +696,7 @@ const GROUPS = [
     "kana": "",
     "role": "Rap&Dancer",
     "birth": "1998-04-06",
-    "from": "",
+    "from": "東京都",
     "bio": "本名は草川直弥、東京都出身のラップ＆ダンサー担当。EBiDANの「Monochrome Rainbow」を経てEBiSSHへ移籍し、2018年のONE N' ONLY発足に参加した。歌・ラップ・ダンス・演技をこなす“グループ随一の万能エンターテイナー”と評される。俳優としては2019年の『his〜恋するつもりなんてなかった〜』でドラマ初主演を果たし、映画『バトルキング!! -We'll rise again-』や舞台『FAKE MOTION -THE SUPER STAGE-』にも出演。幼少期から11年間続けたサッカーが特技で身体能力が高く、跳び箱や指先だけの腕立て伏せも得意。落ち着いた性格と強い責任感から、グループ内では“お母さん的存在”と呼ばれている。"
    }
   ]
@@ -748,34 +748,9 @@ const GROUPS = [
   ],
   "songs": [
    {
-    "title": "原因は自分にある。",
-    "year": "2019",
-    "utanet": "https://www.uta-net.com/song/275325/"
-   },
-   {
-    "title": "嗜好に関する世論調査",
-    "year": "2020",
-    "utanet": "https://www.uta-net.com/song/279966/"
-   },
-   {
-    "title": "Foxy Grape",
-    "year": "2023",
-    "utanet": ""
-   },
-   {
-    "title": "LLL",
-    "year": "2025",
-    "utanet": "https://www.uta-net.com/song/369645/"
-   },
-   {
-    "title": "パラノイドランデブー",
-    "year": "2025",
-    "utanet": "https://www.uta-net.com/song/381177/"
-   },
-   {
-    "title": "トレモロ",
-    "year": "2025",
-    "utanet": "https://www.uta-net.com/song/383003/"
+    "title": "火宴",
+    "year": "2026",
+    "utanet": "https://www.uta-net.com/song/395811/"
    },
    {
     "title": "ニヒリズムプリズム",
@@ -783,9 +758,34 @@ const GROUPS = [
     "utanet": "https://www.uta-net.com/song/388869/"
    },
    {
-    "title": "火宴",
-    "year": "2026",
-    "utanet": "https://www.uta-net.com/song/395811/"
+    "title": "トレモロ",
+    "year": "2025",
+    "utanet": "https://www.uta-net.com/song/383003/"
+   },
+   {
+    "title": "パラノイドランデブー",
+    "year": "2025",
+    "utanet": "https://www.uta-net.com/song/381177/"
+   },
+   {
+    "title": "LLL",
+    "year": "2025",
+    "utanet": "https://www.uta-net.com/song/369645/"
+   },
+   {
+    "title": "Foxy Grape",
+    "year": "2023",
+    "utanet": ""
+   },
+   {
+    "title": "嗜好に関する世論調査",
+    "year": "2020",
+    "utanet": "https://www.uta-net.com/song/279966/"
+   },
+   {
+    "title": "原因は自分にある。",
+    "year": "2019",
+    "utanet": "https://www.uta-net.com/song/275325/"
    }
   ],
   "members": [
@@ -908,34 +908,9 @@ const GROUPS = [
   ],
   "songs": [
    {
-    "title": "CLICK ME",
-    "year": "2021",
-    "utanet": "https://www.uta-net.com/song/302417/"
-   },
-   {
-    "title": "To The Top",
-    "year": "2021",
-    "utanet": "https://www.uta-net.com/song/310011/"
-   },
-   {
-    "title": "SM:)LE",
-    "year": "2022",
-    "utanet": "https://www.uta-net.com/song/322856/"
-   },
-   {
-    "title": "Magic",
-    "year": "2023",
-    "utanet": "https://www.uta-net.com/song/337335/"
-   },
-   {
-    "title": "JUBiiLEE",
-    "year": "2024",
-    "utanet": "https://www.uta-net.com/song/351467/"
-   },
-   {
-    "title": "Utopia",
-    "year": "2024",
-    "utanet": "https://www.uta-net.com/song/360269/"
+    "title": "キミは都市伝説",
+    "year": "2026",
+    "utanet": "https://www.uta-net.com/song/395177/"
    },
    {
     "title": "Iris",
@@ -943,9 +918,34 @@ const GROUPS = [
     "utanet": "https://www.uta-net.com/song/367740/"
    },
    {
-    "title": "キミは都市伝説",
-    "year": "2026",
-    "utanet": "https://www.uta-net.com/song/395177/"
+    "title": "Utopia",
+    "year": "2024",
+    "utanet": "https://www.uta-net.com/song/360269/"
+   },
+   {
+    "title": "JUBiiLEE",
+    "year": "2024",
+    "utanet": "https://www.uta-net.com/song/351467/"
+   },
+   {
+    "title": "Magic",
+    "year": "2023",
+    "utanet": "https://www.uta-net.com/song/337335/"
+   },
+   {
+    "title": "SM:)LE",
+    "year": "2022",
+    "utanet": "https://www.uta-net.com/song/322856/"
+   },
+   {
+    "title": "To The Top",
+    "year": "2021",
+    "utanet": "https://www.uta-net.com/song/310011/"
+   },
+   {
+    "title": "CLICK ME",
+    "year": "2021",
+    "utanet": "https://www.uta-net.com/song/302417/"
    }
   ],
   "members": [
@@ -956,7 +956,7 @@ const GROUPS = [
     "kana": "",
     "role": "Rap / Dance",
     "birth": "1994-11-21",
-    "from": "",
+    "from": "埼玉県",
     "bio": "本名は小川史記、埼玉県出身。2020年3月に解散したEBiDANの先輩グループPRIZMAXを経て、2020年9月のBUDDiiS結成時から参加しているグループのリーダー。公式ポジションはRap／Danceで、FUMIYAとともにグループ楽曲の振付を数多く手がけ、DIYコンセプトの「ダンス」面を支えている。ソロでは俳優としても活動し、2026年放送のドラマ「しもべの王子様」に瀬戸利樹とともに主演、同作のオープニング主題歌はBUDDiiSが担当した。メンバー最年長ながらベビーフェイスで、愛嬌とコミュニケーション能力でグループをまとめる存在。"
    },
    {
@@ -966,7 +966,7 @@ const GROUPS = [
     "kana": "",
     "role": "Vocal",
     "birth": "1997-07-12",
-    "from": "",
+    "from": "神奈川県",
     "bio": "神奈川県横浜市出身。PRIZMAX解散を経て2020年のBUDDiiS結成時から参加するメインボーカルで、公式ポジションはVocal。「OZ」「Brighter」をはじめグループ楽曲の作詞・作曲を数多く担当し、メジャー1stアルバム『THIS IS BUDDiiS』のリード曲「#KISSYOU」も制作するなど、DIYコンセプトの音楽面の中心を担う。EBiDAN外のアーティストへの楽曲提供も行っている。ソロではSNSでの弾き語り動画投稿やソロライブなど、シンガーソングライターとしての活動も展開している。"
    },
    {
@@ -976,7 +976,7 @@ const GROUPS = [
     "kana": "",
     "role": "Vocal",
     "birth": "1999-11-20",
-    "from": "",
+    "from": "東京都",
     "bio": "本名は森英寿、東京都出身。同じくメンバーのSHOOT（森愁斗）は実の弟。PRIZMAXを経て2020年のBUDDiiS結成時から参加するメインボーカル（公式ポジションはVocal）で、メンバーのヘアセットも担当している。弟SHOOTとのユニット「もーりーしゅーと」としてのSNS発信でも人気を集める。モデルとしてTGCやGirls Awardなど大型ファッションイベントにも出演している。"
    },
    {
@@ -986,7 +986,7 @@ const GROUPS = [
     "kana": "",
     "role": "Rap / Dance",
     "birth": "2000-12-20",
-    "from": "",
+    "from": "東京都",
     "bio": "2020年のBUDDiiS結成時から在籍し、公式ポジションはRap／Dance。DIYコンセプトのもとグッズの原案・デザイン監修を担当し、そのセンスがグループの物販を支えている。ストイックで向上心が強い努力家として知られ、映画『BATTLE KING!!』出演時にはラップバトルのシーンのためにフリースタイル動画を繰り返し研究したというエピソードがある。ライブではラップパートを担う。"
    },
    {
@@ -996,7 +996,7 @@ const GROUPS = [
     "kana": "",
     "role": "Dance",
     "birth": "2001-06-25",
-    "from": "",
+    "from": "神奈川県",
     "bio": "神奈川県横浜市出身。2020年のBUDDiiS結成時から在籍し、公式ポジションはDance。口数が少なくミステリアスな雰囲気と端正なビジュアルが持ち味で、グループのパフォーマンス面を支えている。調理師免許を持ち、料理を得意とすることでも知られる。俳優としても活動しており、2024年末のさいたまスーパーアリーナ公演ではパートチェンジ企画で歌声も披露した。"
    },
    {
@@ -1006,7 +1006,7 @@ const GROUPS = [
     "kana": "",
     "role": "Vocal / Dance",
     "birth": "2003-01-01",
-    "from": "",
+    "from": "東京都",
     "bio": "本名は西田祥、東京都出身。2020年のBUDDiiS結成時から在籍し、公式ポジションはVocal／Dance。メンバーから「唯一無二の歌声」と評される伸びやかなボーカルが持ち味で、アクロバットやコンテンポラリー、ジャズダンスも得意とする。自他ともに認める食いしん坊でマイペースな性格で、ステージ上と日常のギャップが大きいことでも知られる。"
    },
    {
@@ -1016,7 +1016,7 @@ const GROUPS = [
     "kana": "",
     "role": "Dance",
     "birth": "2003-03-05",
-    "from": "",
+    "from": "東京都",
     "bio": "2020年のBUDDiiS結成時から在籍し、公式ポジションはDance。整ったビジュアルとは裏腹の型破りな一面から、公式に「BUDDiiSの変人」という肩書きを与えられている。幼少期から体操に親しみ、その身体能力を活かしてTBS「SASUKE」に2大会連続で出場した。MARVEL映画に非常に詳しいことでも知られる。"
    },
    {
@@ -1026,7 +1026,7 @@ const GROUPS = [
     "kana": "",
     "role": "Rap / Dance",
     "birth": "2004-10-03",
-    "from": "",
+    "from": "静岡県",
     "bio": "本名は高尾楓弥、静岡県三島市出身。EBiDANの先輩グループONE N' ONLYのHAYATO（高尾颯斗）は実の兄。2020年のBUDDiiS結成時から在籍する現在のグループ最年少メンバーで、公式ポジションはRap／Dance。FUMINORIとともにグループ楽曲の振付を手がけ、迫力あるダンスとラップで存在感を放つ。俳優としても活動し、ドラマ「民王R」「#だってヒロインじゃない!?」や映画『BATTLE KING!!』などに出演している。"
    },
    {
@@ -1036,7 +1036,7 @@ const GROUPS = [
     "kana": "",
     "role": "Vocal / Dance",
     "birth": "2002-09-18",
-    "from": "",
+    "from": "東京都",
     "bio": "本名は森愁斗、東京都出身。メンバーのMORRIE（森英寿）は実の兄。2020年のBUDDiiS結成時から在籍し、公式ポジションはVocal／Dance。2022年のドラマ「君の花になる」に出演し、劇中グループ8LOOMのメンバーとしても活動して大きな注目を集めた。俳優活動が活発で、TBS日曜劇場「御上先生」への出演を経て、2026年公開の映画「ウォーターガーディアンズ」では6kg増量して役作りに臨み主演を務めた。"
    }
   ]
@@ -1088,34 +1088,9 @@ const GROUPS = [
   ],
   "songs": [
    {
-    "title": "CANDY",
-    "year": "2023",
-    "utanet": "https://www.uta-net.com/song/342017/"
-   },
-   {
-    "title": "シブヤ 午後6時",
-    "year": "2023",
-    "utanet": "https://www.uta-net.com/song/347410/"
-   },
-   {
-    "title": "ビリミ",
-    "year": "2024",
-    "utanet": "https://www.uta-net.com/song/353724/"
-   },
-   {
-    "title": "GIFT",
-    "year": "2024",
-    "utanet": "https://www.uta-net.com/song/365884/"
-   },
-   {
-    "title": "理想郷",
-    "year": "2025",
-    "utanet": "https://www.uta-net.com/song/366936/"
-   },
-   {
-    "title": "インストール",
-    "year": "2025",
-    "utanet": "https://www.uta-net.com/song/376875/"
+    "title": "プン☆ジェラ",
+    "year": "2026",
+    "utanet": "https://www.uta-net.com/song/394076/"
    },
    {
     "title": "Da-Da-Da",
@@ -1123,9 +1098,34 @@ const GROUPS = [
     "utanet": "https://www.uta-net.com/song/382041/"
    },
    {
-    "title": "プン☆ジェラ",
-    "year": "2026",
-    "utanet": "https://www.uta-net.com/song/394076/"
+    "title": "インストール",
+    "year": "2025",
+    "utanet": "https://www.uta-net.com/song/376875/"
+   },
+   {
+    "title": "理想郷",
+    "year": "2025",
+    "utanet": "https://www.uta-net.com/song/366936/"
+   },
+   {
+    "title": "GIFT",
+    "year": "2024",
+    "utanet": "https://www.uta-net.com/song/365884/"
+   },
+   {
+    "title": "ビリミ",
+    "year": "2024",
+    "utanet": "https://www.uta-net.com/song/353724/"
+   },
+   {
+    "title": "シブヤ 午後6時",
+    "year": "2023",
+    "utanet": "https://www.uta-net.com/song/347410/"
+   },
+   {
+    "title": "CANDY",
+    "year": "2023",
+    "utanet": "https://www.uta-net.com/song/342017/"
    }
   ],
   "members": [
@@ -1258,34 +1258,9 @@ const GROUPS = [
   ],
   "songs": [
    {
-    "title": "LOVE Communication",
-    "year": "2023",
-    "utanet": ""
-   },
-   {
-    "title": "Love Me Madly",
-    "year": "2023",
-    "utanet": "https://www.uta-net.com/song/341125/"
-   },
-   {
-    "title": "kimito",
-    "year": "2023",
-    "utanet": "https://www.uta-net.com/song/345549/"
-   },
-   {
-    "title": "Melty flowers",
-    "year": "2024",
-    "utanet": "https://www.uta-net.com/song/353516/"
-   },
-   {
-    "title": "Curry on love",
-    "year": "2024",
-    "utanet": "https://www.uta-net.com/song/356886/"
-   },
-   {
-    "title": "超絶SUMMERでバカになれ",
-    "year": "2025",
-    "utanet": "https://www.uta-net.com/song/376075/"
+    "title": "メロ・コレクション",
+    "year": "2026",
+    "utanet": "https://www.uta-net.com/song/394043/"
    },
    {
     "title": "Daisy",
@@ -1293,9 +1268,34 @@ const GROUPS = [
     "utanet": "https://www.uta-net.com/song/381705/"
    },
    {
-    "title": "メロ・コレクション",
-    "year": "2026",
-    "utanet": "https://www.uta-net.com/song/394043/"
+    "title": "超絶SUMMERでバカになれ",
+    "year": "2025",
+    "utanet": "https://www.uta-net.com/song/376075/"
+   },
+   {
+    "title": "Curry on love",
+    "year": "2024",
+    "utanet": "https://www.uta-net.com/song/356886/"
+   },
+   {
+    "title": "Melty flowers",
+    "year": "2024",
+    "utanet": "https://www.uta-net.com/song/353516/"
+   },
+   {
+    "title": "kimito",
+    "year": "2023",
+    "utanet": "https://www.uta-net.com/song/345549/"
+   },
+   {
+    "title": "Love Me Madly",
+    "year": "2023",
+    "utanet": "https://www.uta-net.com/song/341125/"
+   },
+   {
+    "title": "LOVE Communication",
+    "year": "2023",
+    "utanet": ""
    }
   ],
   "members": [
@@ -1408,34 +1408,9 @@ const GROUPS = [
   ],
   "songs": [
    {
-    "title": "ひだりむね",
-    "year": "2016",
-    "utanet": "https://www.uta-net.com/song/212996/"
-   },
-   {
-    "title": "あやまリズム",
-    "year": "2017",
-    "utanet": "https://www.uta-net.com/song/234830/"
-   },
-   {
-    "title": "My Sunshine",
-    "year": "2018",
-    "utanet": "https://www.uta-net.com/song/259235/"
-   },
-   {
-    "title": "合言葉",
-    "year": "2020",
-    "utanet": "https://www.uta-net.com/song/282439/"
-   },
-   {
-    "title": "simple",
-    "year": "2022",
-    "utanet": "https://www.uta-net.com/song/325865/"
-   },
-   {
-    "title": "明日を",
-    "year": "2024",
-    "utanet": "https://www.uta-net.com/song/359010/"
+    "title": "恋春日和",
+    "year": "2026",
+    "utanet": "https://www.uta-net.com/song/386142/"
    },
    {
     "title": "normal",
@@ -1443,9 +1418,34 @@ const GROUPS = [
     "utanet": "https://www.uta-net.com/song/382032/"
    },
    {
-    "title": "恋春日和",
-    "year": "2026",
-    "utanet": "https://www.uta-net.com/song/386142/"
+    "title": "明日を",
+    "year": "2024",
+    "utanet": "https://www.uta-net.com/song/359010/"
+   },
+   {
+    "title": "simple",
+    "year": "2022",
+    "utanet": "https://www.uta-net.com/song/325865/"
+   },
+   {
+    "title": "合言葉",
+    "year": "2020",
+    "utanet": "https://www.uta-net.com/song/282439/"
+   },
+   {
+    "title": "My Sunshine",
+    "year": "2018",
+    "utanet": "https://www.uta-net.com/song/259235/"
+   },
+   {
+    "title": "あやまリズム",
+    "year": "2017",
+    "utanet": "https://www.uta-net.com/song/234830/"
+   },
+   {
+    "title": "ひだりむね",
+    "year": "2016",
+    "utanet": "https://www.uta-net.com/song/212996/"
    }
   ],
   "members": [
@@ -1456,7 +1456,7 @@ const GROUPS = [
     "kana": "たなか がく",
     "role": "",
     "birth": "2002-01-24",
-    "from": "",
+    "from": "東京都",
     "bio": "東京都出身。EBiDAN内で髙田彪我と出会い2014年にデュオを結成、2015年3月にインディーズデビューを果たした。デュオでは歌とギターを担当し、ギターは小学5年生から始め、クリープハイプを愛聴してきた。2020年12月にはチャット型小説サービス「プリ小説 byGMO」でデビュー作『302の音』を連載して小説家デビューし、その後も『AI』『ヒミツをどうぞ』などを発表している。ドラマ『家族ノカタチ』『FAKE MOTION -卓球の王将-』などに出演、趣味は将棋・映画鑑賞・人間観察・歴史（特に戦国時代）で、人との距離の近さから「距離感おばけ」と呼ばれることも。"
    },
    {
@@ -1466,7 +1466,7 @@ const GROUPS = [
     "kana": "たかだ ひょうが",
     "role": "",
     "birth": "2001-10-23",
-    "from": "",
+    "from": "東京都",
     "bio": "東京都出身。2014年に田中雅功とデュオを結成し、グループではリーダーを務める。歌とギターに加え、タンバリン、エッグシェイカー、アコーディオンなども担当し、ギターは小学6年生から始めた。2015年のフジテレビ月9ドラマ『5→9〜私に恋したお坊さん〜』に“女装男子”里中由希役で出演して話題となり、2021年にはNHK連続テレビ小説『おかえりモネ』で早坂悠人役を演じた。卵かけご飯好きが高じて「てぃーけーじー」という楽曲が生まれており、2026年の配信シングル「スタンプ」では作詞作曲も手がけている。"
    }
   ]
