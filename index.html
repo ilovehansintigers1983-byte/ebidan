@@ -409,8 +409,9 @@ function groupHTML(g) {
           <div class="news-note" id="newsnote-${g.key}"></div>
         </div>
         <div class="g-songs">
-          <div class="panel-title">MUSIC ／ 代表曲と歌詞</div>
-          ${songsHTML(g)}
+          <div class="panel-title">MUSIC ／ 楽曲と歌詞</div>
+          <div id="songswrap-${g.key}">${songsHTML(g)}</div>
+          <div class="news-note" id="songsnote-${g.key}"></div>
           ${g.utanet ? `<a class="more-link" href="${esc(g.utanet)}" target="_blank" rel="noopener">歌ネットで全曲の歌詞を見る →</a>` : ""}
         </div>
       </div>
@@ -648,8 +649,92 @@ async function refreshGroupNews(ebidanItems) {
   }
 }
 
+/* ---------- 楽曲の自動更新 ----------
+   Apple Music（iTunes）の配信情報を毎回読み込み、
+   サイトに未登録の曲があれば足して並べ直す。これで新曲が出れば自動で載る。
+   もともと登録してある曲は、確認済みの歌詞・MVリンクをそのまま使う。 */
+const ITUNES_ARTIST = {
+  bullettrain: 847400135,
+  milk: 1356706755,
+  superdragon: 1111440450,
+  onenonly: 1442049224,
+  genin: 1479492327,
+  buddiis: 1564679733,
+  icex: 1698258405,
+  lienel: 1681220592,
+  sakurashimeji: 988303344,
+};
+const SONGS_FROM = "2023-01-01";                 // これより古い曲は自動では足さない
+// ライブ音源・カラオケ・再録などは新曲ではないので除く
+const NOT_A_NEW_SONG = /\(live|live ver|ライブ|カラオケ|off vocal|instrumental|インスト|remix|リミックス|acoustic ver|classics ver|re-ver|-live-/i;
+
+// 曲名の突き合わせ用。記号や feat. 表記の揺れを吸収する
+function songKey(t) {
+  return String(t || "")
+    .replace(/\(feat\..*?\)/gi, "")
+    .replace(/[（(][^)）]*[)）]/g, "")
+    .replace(/[\s　]/g, "")
+    .replace(/[！!]/g, "!").replace(/[？?]/g, "?")
+    .replace(/[’'‘ʼ]/g, "'").replace(/[～〜~]/g, "~")
+    .toLowerCase();
+}
+// 「Yes! 東京 (feat. …)」のような長い共演表記は畳んで読みやすくする
+const tidyTitle = t => String(t).replace(/\s*\(feat\..*?\)\s*/gi, "").trim() || String(t);
+
+async function fetchItunesSongs(key) {
+  const id = ITUNES_ARTIST[key];
+  if (!id) return [];
+  const url = `https://itunes.apple.com/lookup?id=${id}&entity=song&limit=200&country=JP`;
+  const res = await fetch(url, { cache: "no-store", signal: AbortSignal.timeout(12000) });
+  const data = await res.json();
+  const seen = new Set();
+  const out = [];
+  for (const t of data.results || []) {
+    if (t.wrapperType !== "track" || !t.trackName) continue;
+    const date = String(t.releaseDate || "").slice(0, 10);
+    if (!date || date < SONGS_FROM) continue;
+    if (NOT_A_NEW_SONG.test(t.trackName)) continue;
+    const k = songKey(t.trackName);
+    if (!k || seen.has(k)) continue;
+    seen.add(k);
+    out.push({ title: tidyTitle(t.trackName), date, kind: /- Single$/.test(t.collectionName || "") ? "配信シングル" : "収録曲" });
+  }
+  return out;
+}
+
+// 未登録の曲には、曲名で歌詞サイトとYouTubeを引けるリンクを付ける
+function autoSong(s, g) {
+  return {
+    ...s,
+    auto: true,
+    utanet: `https://www.uta-net.com/search/?Aselect=2&Keyword=${encodeURIComponent(s.title)}`,
+    youtube: "",
+  };
+}
+
+async function refreshSongs() {
+  for (let i = 0; i < GROUPS.length; i++) {
+    const g = GROUPS[i];
+    let fetched = null;
+    try { fetched = await fetchItunesSongs(g.key); } catch (e) { /* この回は諦める */ }
+    const note = $("songsnote-" + g.key);
+    if (!fetched || !fetched.length) {
+      if (note) note.textContent = `楽曲データは${EBIDAN.updated}時点の調査による`;
+    } else {
+      const have = new Set(g.songs.map(s => songKey(s.title)));
+      const added = fetched.filter(s => !have.has(songKey(s.title))).map(s => autoSong(s, g));
+      g.songs = [...g.songs, ...added].sort((a, b) =>
+        String(b.date).localeCompare(String(a.date)));
+      $("songswrap-" + g.key).innerHTML = songsHTML(g);
+      if (note) note.textContent = `Apple Musicの配信情報より自動更新（${todayLabel()} 更新）`;
+    }
+    if (i < GROUPS.length - 1) await sleep(800);   // 呼び出し制限に配慮
+  }
+}
+
 renderHero();
 renderGroups();
+refreshSongs();
 // まず全体ニュースを表示し、その結果も使いながらグループ別を更新する
 loadInto(EBIDAN_QUERY, "ebidanNews", "ebidanNewsNote", 8)
   .then(items => sleep(1200).then(() => refreshGroupNews(items)));
