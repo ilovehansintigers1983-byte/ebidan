@@ -113,6 +113,14 @@ const GROUPS = [
     "year": "2026",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/392775/",
+    "youtube": "https://www.youtube.com/watch?v=0beWrfj7AvE"
+   },
+   {
+    "title": "C'est la vie",
+    "date": "2026-04-08",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "",
     "youtube": ""
    },
    {
@@ -137,7 +145,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/380320/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=EtGVe9gU988"
    },
    {
     "title": "EVE",
@@ -153,7 +161,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "EP",
     "utanet": "https://www.uta-net.com/song/372518/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=Qn64gXn46Iw"
    },
    {
     "title": "踊ライナー",
@@ -161,7 +169,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "EP",
     "utanet": "",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=cjAz9zTUpJ4"
    },
    {
     "title": "Velvet Venom",
@@ -193,7 +201,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/363207/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=AP1QYUzulkY"
    },
    {
     "title": "Steal a Kiss",
@@ -201,7 +209,23 @@ const GROUPS = [
     "year": "2024",
     "kind": "EP",
     "utanet": "https://www.uta-net.com/song/353200/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=1maL_bJe5u8"
+   },
+   {
+    "title": "MEMORIAる",
+    "date": "2024-04-17",
+    "year": "2024",
+    "kind": "EP",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=unhu4ekXNwY"
+   },
+   {
+    "title": "ジュブナイラー",
+    "date": "2024-04-03",
+    "year": "2024",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=KFevLleMZW4"
    },
    {
     "title": "Lesson II",
@@ -209,7 +233,7 @@ const GROUPS = [
     "year": "2023",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/344086/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=cj4xzX10htY"
    },
    {
     "title": "Call My Name",
@@ -217,7 +241,7 @@ const GROUPS = [
     "year": "2023",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/337908/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=pYGcxhArwL4"
    },
    {
     "title": "MORA MORA",
@@ -225,7 +249,15 @@ const GROUPS = [
     "year": "2023",
     "kind": "アルバム",
     "utanet": "https://www.uta-net.com/song/334562/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=n5akiTYEi8g"
+   },
+   {
+    "title": "シャンディ",
+    "date": "2023-03-03",
+    "year": "2023",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=4pc_SWIWLww"
    },
    {
     "title": "宇宙ドライブ",
@@ -233,7 +265,7 @@ const GROUPS = [
     "year": "2022",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/326132/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=lKmHB-kBkbY"
    },
    {
     "title": "超ネバギバDANCE",
@@ -241,7 +273,7 @@ const GROUPS = [
     "year": "2017",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/228271/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=5sX7EcUSJIk"
    },
    {
     "title": "スターダスト LOVE TRAIN",
@@ -249,7 +281,7 @@ const GROUPS = [
     "year": "2015",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/188508/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=HmTW-E_I_lc"
    },
    {
     "title": "Star Gear",
@@ -257,7 +289,7 @@ const GROUPS = [
     "year": "2014",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/176504/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=RVOZF6WqSgI"
    }
   ],
   "members": [
@@ -405,7 +437,15 @@ const GROUPS = [
     "year": "2026",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/396299/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=3C0EOqt7sqA"
+   },
+   {
+    "title": "真・運命 (曽野舜太&山中柔太朗)",
+    "date": "2026-06-17",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=dEEd9HHEQE0"
    },
    {
     "title": "アイドルパワー",
@@ -413,7 +453,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/392208/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=e4M8z1xGTw0"
    },
    {
     "title": "爆裂愛してる",
@@ -421,7 +461,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/387849/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=tpFDnOnOdSQ"
    },
    {
     "title": "まちあわせ",
@@ -429,7 +469,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/384414/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=ho9wjMrrmdQ"
    },
    {
     "title": "Love Drive",
@@ -445,7 +485,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/382208/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=ZVUxJsPfoX8"
    },
    {
     "title": "アオノオト",
@@ -453,7 +493,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/376016/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=JyypMgU68e0"
    },
    {
     "title": "wan",
@@ -461,7 +501,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/374963/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=8lCcqIL8B20"
    },
    {
     "title": "イイじゃん",
@@ -469,7 +509,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/368538/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=GW-XMhRQDFI"
    },
    {
     "title": "I CAN DRINK",
@@ -485,7 +525,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/361489/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=tfMPr2mIJXg"
    },
    {
     "title": "ブルーシャワー",
@@ -493,7 +533,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/353721/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=OJLOqmz5IKE"
    },
    {
     "title": "Kiss Plan",
@@ -501,7 +541,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/349037/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=SzwpFnpK7ZI"
    },
    {
     "title": "ハピダン",
@@ -509,7 +549,7 @@ const GROUPS = [
     "year": "2023",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/346583/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=cmIkXDf1dvQ"
    },
    {
     "title": "Aiシャンデリア",
@@ -520,12 +560,20 @@ const GROUPS = [
     "youtube": ""
    },
    {
+    "title": "topaz",
+    "date": "2023-05-08",
+    "year": "2023",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=85cS9zf7qdM"
+   },
+   {
     "title": "奇跡が空に恋を響かせた",
     "date": "2022-08-10",
     "year": "2022",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/320997/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=F0GOgkECNO8"
    },
    {
     "title": "Ribbon",
@@ -533,7 +581,7 @@ const GROUPS = [
     "year": "2021",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/311065/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=S3ptFcm1wXE"
    },
    {
     "title": "かすかに、君だった。",
@@ -541,7 +589,7 @@ const GROUPS = [
     "year": "2019",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/270681/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=kscenMf1JCg"
    }
   ],
   "members": [
@@ -649,7 +697,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/393964/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=v6B2QK6H_N4"
    },
    {
     "title": "NUMBER",
@@ -657,7 +705,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/390534/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=m-ja4Ri3fNM"
    },
    {
     "title": "Break off",
@@ -665,7 +713,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/385823/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=szTRoNp3cAg"
    },
    {
     "title": "Concealer",
@@ -673,7 +721,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/382422/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=s4stec1zNSc"
    },
    {
     "title": "笑い話",
@@ -681,7 +729,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/380655/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=hmGxAiTZ9so"
    },
    {
     "title": "Dark Heroes",
@@ -689,7 +737,31 @@ const GROUPS = [
     "year": "2025",
     "kind": "アルバム",
     "utanet": "https://www.uta-net.com/song/372732/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=Xj-vdsEkN4w"
+   },
+   {
+    "title": "NPC",
+    "date": "2025-06-11",
+    "year": "2025",
+    "kind": "アルバム",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=wHhQenDTMiE"
+   },
+   {
+    "title": "Athena（サンダードラゴン）",
+    "date": "2025-06-11",
+    "year": "2025",
+    "kind": "アルバム",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=eyoqBgeJ43g"
+   },
+   {
+    "title": "Good Times & Tan Lines（ファイヤードラゴン）",
+    "date": "2025-06-11",
+    "year": "2025",
+    "kind": "アルバム",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=IVf53G9VCE0"
    },
    {
     "title": "Dreamland",
@@ -697,7 +769,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/368759/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=K_JsST_qgc0"
    },
    {
     "title": "リトル・ラヴァーズ",
@@ -713,7 +785,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/360145/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=T_Ca8-tXcik"
    },
    {
     "title": "Sweets",
@@ -721,7 +793,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/357771/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=mbaTE4s_ZN4"
    },
    {
     "title": "New Rise",
@@ -729,7 +801,23 @@ const GROUPS = [
     "year": "2024",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/350146/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=4bxF9EMhfhM"
+   },
+   {
+    "title": "Bad Bitter Honey（サンダードラゴン）",
+    "date": "2023-09-27",
+    "year": "2023",
+    "kind": "EP",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=7N0S7_bpLJM"
+   },
+   {
+    "title": "Aim So High（ファイヤードラゴン）",
+    "date": "2023-09-27",
+    "year": "2023",
+    "kind": "EP",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=aCtA1WlqMOg"
    },
    {
     "title": "Reach the sky",
@@ -737,7 +825,7 @@ const GROUPS = [
     "year": "2023",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/339791/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=tQGfqVKdcCc"
    },
    {
     "title": "mirror",
@@ -748,12 +836,28 @@ const GROUPS = [
     "youtube": ""
    },
    {
+    "title": "Revolution",
+    "date": "2023-03-01",
+    "year": "2023",
+    "kind": "アルバム",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=JATITSKJy_0"
+   },
+   {
+    "title": "Popstar",
+    "date": "2023-03-01",
+    "year": "2023",
+    "kind": "アルバム",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=VKhI_UANcCo"
+   },
+   {
     "title": "Hey, girl",
     "date": "2022-12-14",
     "year": "2022",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/329666/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=eKECgp6LCtQ"
    },
    {
     "title": "Pendulum Beat!",
@@ -761,7 +865,7 @@ const GROUPS = [
     "year": "2016",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/218844/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=nKwUdV8H_pw"
    }
   ],
   "members": [
@@ -917,7 +1021,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/391049/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=t6gNRKRZHKM"
    },
    {
     "title": "RIDE",
@@ -925,7 +1029,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "アルバム",
     "utanet": "https://www.uta-net.com/song/384131/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=hcJEQXJIALo"
    },
    {
     "title": "Gooey",
@@ -933,7 +1037,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/381892/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=v8idT5RIVRM"
    },
    {
     "title": "BLAST",
@@ -941,7 +1045,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/375137/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=TPbzQrg7LGI"
    },
    {
     "title": "BOOM BASH",
@@ -949,7 +1053,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/371934/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=QYUgdBvXA3E"
    },
    {
     "title": "Map of The Mind",
@@ -957,7 +1061,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/368463/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=rRMH6qtJ7-s"
    },
    {
     "title": "Ring The Bells",
@@ -965,7 +1069,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/365593/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=fP6WXARAEg8"
    },
    {
     "title": "SAVIOR",
@@ -973,7 +1077,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/362941/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=7GXtwVefkHU"
    },
    {
     "title": "Fiesta",
@@ -981,7 +1085,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "EP",
     "utanet": "https://www.uta-net.com/song/361201/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=XEzi7m6eQvs"
    },
    {
     "title": "Fight or Die",
@@ -1005,7 +1109,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/352765/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=rW0ElexMqRw"
    },
    {
     "title": "TALKIN'",
@@ -1013,7 +1117,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/351096/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=qwUL9snEJQ8"
    },
    {
     "title": "You are",
@@ -1021,7 +1125,15 @@ const GROUPS = [
     "year": "2023",
     "kind": "EP",
     "utanet": "https://www.uta-net.com/song/347037/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=nHjvyNcZI9E"
+   },
+   {
+    "title": "Hook Up",
+    "date": "2023-12-06",
+    "year": "2023",
+    "kind": "EP",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=t7K7WQbxwEE"
    },
    {
     "title": "Freaking Happy",
@@ -1029,7 +1141,7 @@ const GROUPS = [
     "year": "2023",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/346301/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=g9dZPT8Wdxc"
    },
    {
     "title": "EVOL",
@@ -1037,7 +1149,23 @@ const GROUPS = [
     "year": "2023",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/342013/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=RdwMYAsbAlg"
+   },
+   {
+    "title": "Departure",
+    "date": "2023-05-17",
+    "year": "2023",
+    "kind": "アルバム",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=0iws2GNhAxs"
+   },
+   {
+    "title": "LUCKY",
+    "date": "2023-05-17",
+    "year": "2023",
+    "kind": "アルバム",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=lf-PAS3qXEY"
    },
    {
     "title": "OPEN",
@@ -1048,11 +1176,27 @@ const GROUPS = [
     "youtube": ""
    },
    {
+    "title": "Reflection",
+    "date": "2023-04-26",
+    "year": "2023",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=f-d9GqEI-24"
+   },
+   {
     "title": "We'll rise again",
     "date": "2023-03-08",
     "year": "2023",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/333760/",
+    "youtube": "https://www.youtube.com/watch?v=bfidD8XIotE"
+   },
+   {
+    "title": "YOU???",
+    "date": "2023-01-18",
+    "year": "2023",
+    "kind": "配信シングル",
+    "utanet": "",
     "youtube": ""
    },
    {
@@ -1169,7 +1313,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/395811/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=REA6cv8IZqc"
    },
    {
     "title": "ニヒリズムプリズム",
@@ -1177,7 +1321,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "EP",
     "utanet": "https://www.uta-net.com/song/388869/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=zUMKlxFPUyU"
    },
    {
     "title": "疾走",
@@ -1209,6 +1353,30 @@ const GROUPS = [
     "year": "2025",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/381177/",
+    "youtube": "https://www.youtube.com/watch?v=N3E6f_cLdI0"
+   },
+   {
+    "title": "ビネットネット",
+    "date": "2025-10-15",
+    "year": "2025",
+    "kind": "シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=3h8iVVPlc9A"
+   },
+   {
+    "title": "因果応報アンチノミー",
+    "date": "2025-04-23",
+    "year": "2025",
+    "kind": "アルバム",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=6LoJ4GVvNDM"
+   },
+   {
+    "title": "貴方らしく",
+    "date": "2025-04-23",
+    "year": "2025",
+    "kind": "アルバム",
+    "utanet": "",
     "youtube": ""
    },
    {
@@ -1217,6 +1385,14 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/369645/",
+    "youtube": "https://www.youtube.com/watch?v=k_P491N-_Sk"
+   },
+   {
+    "title": "アビスと清らな銀世界",
+    "date": "2024-12-18",
+    "year": "2024",
+    "kind": "配信シングル",
+    "utanet": "",
     "youtube": ""
    },
    {
@@ -1225,7 +1401,47 @@ const GROUPS = [
     "year": "2024",
     "kind": "EP",
     "utanet": "https://www.uta-net.com/song/364907/",
+    "youtube": "https://www.youtube.com/watch?v=LNwcs8Vc-wI"
+   },
+   {
+    "title": "遊戯的反逆ノススメ",
+    "date": "2024-12-04",
+    "year": "2024",
+    "kind": "EP",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=-kSjzzc-IkQ"
+   },
+   {
+    "title": "小説ならば",
+    "date": "2024-12-04",
+    "year": "2024",
+    "kind": "EP",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=p2RhRskf73E"
+   },
+   {
+    "title": "夢之相 - イメノアイ",
+    "date": "2024-11-11",
+    "year": "2024",
+    "kind": "配信シングル",
+    "utanet": "",
     "youtube": ""
+   },
+   {
+    "title": "P-P-P-PERO",
+    "date": "2024-07-05",
+    "year": "2024",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=KVw0gdH_wPI"
+   },
+   {
+    "title": "Mania",
+    "date": "2024-05-03",
+    "year": "2024",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=_kbBYjpHKvw"
    },
    {
     "title": "マルチバース・アドベンチャー",
@@ -1233,6 +1449,46 @@ const GROUPS = [
     "year": "2024",
     "kind": "EP",
     "utanet": "https://www.uta-net.com/song/350098/",
+    "youtube": "https://www.youtube.com/watch?v=lrE3HUI-PpY"
+   },
+   {
+    "title": "ケイカクドヲリ",
+    "date": "2024-03-13",
+    "year": "2024",
+    "kind": "EP",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=-G6Tpub-LZE"
+   },
+   {
+    "title": "ダイヤモンドリリー",
+    "date": "2024-01-10",
+    "year": "2024",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=o51I-_MrasQ"
+   },
+   {
+    "title": "Museum:0",
+    "date": "2023-11-03",
+    "year": "2023",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=-X9NzZNVGsk"
+   },
+   {
+    "title": "蝋燭",
+    "date": "2023-08-30",
+    "year": "2023",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=SMmFp6c7l1w"
+   },
+   {
+    "title": "鳴らして、シンバル",
+    "date": "2023-08-10",
+    "year": "2023",
+    "kind": "配信シングル",
+    "utanet": "",
     "youtube": ""
    },
    {
@@ -1241,7 +1497,31 @@ const GROUPS = [
     "year": "2023",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/338626/",
+    "youtube": "https://www.youtube.com/watch?v=Sv8s19VXzAI"
+   },
+   {
+    "title": "放課後ギュッと",
+    "date": "2023-04-03",
+    "year": "2023",
+    "kind": "配信シングル",
+    "utanet": "",
     "youtube": ""
+   },
+   {
+    "title": "Mr. Android（feat. izki）",
+    "date": "2023-03-15",
+    "year": "2023",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=kMQq49UB8Vg"
+   },
+   {
+    "title": "魔法をかけて",
+    "date": "2023-01-07",
+    "year": "2023",
+    "kind": "配信シングル",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=ErNj6BgfXvc"
    },
    {
     "title": "嗜好に関する世論調査",
@@ -1249,7 +1529,7 @@ const GROUPS = [
     "year": "2020",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/279966/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=hUO_t7h9sKA"
    },
    {
     "title": "原因は自分にある。",
@@ -1257,7 +1537,7 @@ const GROUPS = [
     "year": "2019",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/275325/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=-9lpqo83-AA"
    }
   ],
   "members": [
@@ -1693,7 +1973,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/394076/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=41_G1B3al-k"
    },
    {
     "title": "Glory Days",
@@ -1701,7 +1981,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/389324/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=Z4frdWdfaF4"
    },
    {
     "title": "Our Story",
@@ -1709,7 +1989,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/387994/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=C-fRN1AUOmg"
    },
    {
     "title": "Give Me!",
@@ -1717,7 +1997,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/387993/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=UbaIjC8H52s"
    },
    {
     "title": "Da-Da-Da",
@@ -1725,7 +2005,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/382041/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=y4S07lmsK5g"
    },
    {
     "title": "インストール",
@@ -1733,7 +2013,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/376875/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=3rt-I2PnVLg"
    },
    {
     "title": "青と白",
@@ -1741,7 +2021,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/372868/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=JL9ojja1e7Y"
    },
    {
     "title": "8COUNT",
@@ -1749,7 +2029,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/370611/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=JWAt4-xr320"
    },
    {
     "title": "理想郷",
@@ -1757,7 +2037,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/366936/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=y3zMFV3NT2E"
    },
    {
     "title": "GIFT",
@@ -1765,7 +2045,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/365884/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=wsOU3RWMcTk"
    },
    {
     "title": "Hollywood",
@@ -1773,7 +2053,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "アルバム",
     "utanet": "https://www.uta-net.com/song/360824/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=H5Hr0kSGpCE"
    },
    {
     "title": "ビリミ",
@@ -1781,7 +2061,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/353724/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=PC7lzRs_sio"
    },
    {
     "title": "シブヤ 午後6時",
@@ -1789,7 +2069,7 @@ const GROUPS = [
     "year": "2023",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/347410/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=dE2luj5X6tE"
    },
    {
     "title": "CANDY",
@@ -1797,7 +2077,7 @@ const GROUPS = [
     "year": "2023",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/342017/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=YsQI_8YnFbQ"
    }
   ],
   "members": [
@@ -1935,7 +2215,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/394043/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=FYtxm8GA5ok"
    },
    {
     "title": "羅武が如く～恋の風林火山～",
@@ -1943,7 +2223,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "EP",
     "utanet": "https://www.uta-net.com/song/389763/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=_i71hiEeDi8"
    },
    {
     "title": "ままならない愛",
@@ -1959,7 +2239,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/385908/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=izRSBFgE59A"
    },
    {
     "title": "Daisy",
@@ -1967,7 +2247,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/381705/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=GSA10hvn1M8"
    },
    {
     "title": "超絶SUMMERでバカになれ",
@@ -1975,7 +2255,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/376075/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=3IpaIOCn8eI"
    },
    {
     "title": "罪と罰",
@@ -1983,7 +2263,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "アルバム",
     "utanet": "https://www.uta-net.com/song/369408/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=dWMIC-14llA"
    },
    {
     "title": "Go Around The World",
@@ -1991,7 +2271,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/366874/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=0PVYktBGGtE"
    },
    {
     "title": "Curry on love",
@@ -1999,6 +2279,14 @@ const GROUPS = [
     "year": "2024",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/356886/",
+    "youtube": "https://www.youtube.com/watch?v=skTLkHFWqaA"
+   },
+   {
+    "title": "ギラサマ",
+    "date": "2024-08-21",
+    "year": "2024",
+    "kind": "シングル",
+    "utanet": "",
     "youtube": ""
    },
    {
@@ -2007,6 +2295,14 @@ const GROUPS = [
     "year": "2024",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/353516/",
+    "youtube": "https://www.youtube.com/watch?v=mDkwCyJvN5g"
+   },
+   {
+    "title": "親指☆Evolution!",
+    "date": "2023-12-20",
+    "year": "2023",
+    "kind": "配信シングル",
+    "utanet": "",
     "youtube": ""
    },
    {
@@ -2015,7 +2311,7 @@ const GROUPS = [
     "year": "2023",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/345549/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=qVgvXmp2Mq8"
    },
    {
     "title": "Love Me Madly",
@@ -2023,7 +2319,7 @@ const GROUPS = [
     "year": "2023",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/341125/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=i43GUWCq9c4"
    },
    {
     "title": "LOVE Communication",
@@ -2031,7 +2327,7 @@ const GROUPS = [
     "year": "2023",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/336816/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=VgnIgEiudLA"
    }
   ],
   "members": [
@@ -2157,7 +2453,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "配信シングル",
     "utanet": "",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=N8Z7Oa9vqdU"
    },
    {
     "title": "恋春日和",
@@ -2165,7 +2461,7 @@ const GROUPS = [
     "year": "2026",
     "kind": "配信シングル",
     "utanet": "",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=Qi1gRf_e6uE"
    },
    {
     "title": "ガラクタ",
@@ -2173,7 +2469,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/381256/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=h3Mx4nTLhCU"
    },
    {
     "title": "春が鳴った",
@@ -2181,7 +2477,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=d53Kp63Be38"
    },
    {
     "title": "ランドリー",
@@ -2189,7 +2485,7 @@ const GROUPS = [
     "year": "2025",
     "kind": "配信シングル",
     "utanet": "",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=WGD91TcKoG4"
    },
    {
     "title": "いつかサヨナラ",
@@ -2197,7 +2493,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/364454/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=OW6r04cfsl4"
    },
    {
     "title": "明日を",
@@ -2205,7 +2501,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/359010/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=T_R9OqWTBXo"
    },
    {
     "title": "大好きだったあの子を嫌いになって",
@@ -2213,7 +2509,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/354340/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=TIRw0eRWIK8"
    },
    {
     "title": "生きるよ",
@@ -2221,7 +2517,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/353654/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=4Q-2Qp6NZyg"
    },
    {
     "title": "ただ君が",
@@ -2229,7 +2525,7 @@ const GROUPS = [
     "year": "2024",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/350373/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=DnwqfQk9RH4"
    },
    {
     "title": "エンディング",
@@ -2237,7 +2533,7 @@ const GROUPS = [
     "year": "2023",
     "kind": "配信シングル",
     "utanet": "https://www.uta-net.com/song/343702/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=HUniGQrREp8"
    },
    {
     "title": "なるため",
@@ -2261,7 +2557,7 @@ const GROUPS = [
     "year": "2017",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/234830/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=_MDItCfU1AU"
    },
    {
     "title": "ひだりむね",
@@ -2269,7 +2565,7 @@ const GROUPS = [
     "year": "2016",
     "kind": "シングル",
     "utanet": "https://www.uta-net.com/song/212996/",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/watch?v=lUtofclMW90"
    }
   ],
   "members": [
