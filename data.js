@@ -112,105 +112,152 @@ const GROUPS = [
     "date": "2026-05-13",
     "year": "2026",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/392775/"
+    "utanet": "https://www.uta-net.com/song/392775/",
+    "youtube": ""
    },
    {
     "title": "POKER FACE",
     "date": "2026-02-25",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/388733/"
+    "utanet": "https://www.uta-net.com/song/388733/",
+    "youtube": ""
    },
    {
     "title": "REAL",
     "date": "2025-11-24",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/383992/"
+    "utanet": "https://www.uta-net.com/song/383992/",
+    "youtube": ""
    },
    {
     "title": "NINE LIVES",
     "date": "2025-09-24",
     "year": "2025",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/380320/"
+    "utanet": "https://www.uta-net.com/song/380320/",
+    "youtube": ""
    },
    {
     "title": "EVE",
     "date": "2025-08-08",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/377939/"
+    "utanet": "https://www.uta-net.com/song/377939/",
+    "youtube": ""
    },
    {
     "title": "キャラメルハート",
     "date": "2025-05-07",
     "year": "2025",
     "kind": "EP",
-    "utanet": "https://www.uta-net.com/song/372518/"
+    "utanet": "https://www.uta-net.com/song/372518/",
+    "youtube": ""
+   },
+   {
+    "title": "踊ライナー",
+    "date": "2025-05-07",
+    "year": "2025",
+    "kind": "EP",
+    "utanet": "",
+    "youtube": ""
+   },
+   {
+    "title": "Velvet Venom",
+    "date": "2025-05-07",
+    "year": "2025",
+    "kind": "EP",
+    "utanet": "",
+    "youtube": ""
+   },
+   {
+    "title": "Big Ta-Da!",
+    "date": "2025-05-07",
+    "year": "2025",
+    "kind": "EP",
+    "utanet": "",
+    "youtube": ""
+   },
+   {
+    "title": "メタルなかよし",
+    "date": "2025-04-07",
+    "year": "2025",
+    "kind": "EP",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=5-oTVGdslf0"
    },
    {
     "title": "AwA AwA",
     "date": "2024-11-06",
     "year": "2024",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/363207/"
+    "utanet": "https://www.uta-net.com/song/363207/",
+    "youtube": ""
    },
    {
     "title": "Steal a Kiss",
     "date": "2024-04-17",
     "year": "2024",
     "kind": "EP",
-    "utanet": "https://www.uta-net.com/song/353200/"
+    "utanet": "https://www.uta-net.com/song/353200/",
+    "youtube": ""
    },
    {
     "title": "Lesson II",
     "date": "2023-09-29",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/344086/"
+    "utanet": "https://www.uta-net.com/song/344086/",
+    "youtube": ""
    },
    {
     "title": "Call My Name",
     "date": "2023-05-24",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/337908/"
+    "utanet": "https://www.uta-net.com/song/337908/",
+    "youtube": ""
    },
    {
     "title": "MORA MORA",
     "date": "2023-03-22",
     "year": "2023",
     "kind": "アルバム",
-    "utanet": "https://www.uta-net.com/song/334562/"
+    "utanet": "https://www.uta-net.com/song/334562/",
+    "youtube": ""
    },
    {
     "title": "宇宙ドライブ",
     "date": "2022-10-12",
     "year": "2022",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/326132/"
+    "utanet": "https://www.uta-net.com/song/326132/",
+    "youtube": ""
    },
    {
     "title": "超ネバギバDANCE",
     "date": "2017-04-26",
     "year": "2017",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/228271/"
+    "utanet": "https://www.uta-net.com/song/228271/",
+    "youtube": ""
    },
    {
     "title": "スターダスト LOVE TRAIN",
     "date": "2015-06-10",
     "year": "2015",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/188508/"
+    "utanet": "https://www.uta-net.com/song/188508/",
+    "youtube": ""
    },
    {
     "title": "Star Gear",
     "date": "2014-11-12",
     "year": "2014",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/176504/"
+    "utanet": "https://www.uta-net.com/song/176504/",
+    "youtube": ""
    }
   ],
   "members": [
@@ -357,126 +404,144 @@ const GROUPS = [
     "date": "2026-07-17",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/396299/"
+    "utanet": "https://www.uta-net.com/song/396299/",
+    "youtube": ""
    },
    {
     "title": "アイドルパワー",
     "date": "2026-04-27",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/392208/"
+    "utanet": "https://www.uta-net.com/song/392208/",
+    "youtube": ""
    },
    {
     "title": "爆裂愛してる",
     "date": "2026-02-18",
     "year": "2026",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/387849/"
+    "utanet": "https://www.uta-net.com/song/387849/",
+    "youtube": ""
    },
    {
     "title": "まちあわせ",
     "date": "2025-12-01",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/384414/"
+    "utanet": "https://www.uta-net.com/song/384414/",
+    "youtube": ""
    },
    {
     "title": "Love Drive",
     "date": "2025-12-01",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/384413/"
+    "utanet": "https://www.uta-net.com/song/384413/",
+    "youtube": ""
    },
    {
     "title": "好きすぎて滅！",
     "date": "2025-10-27",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/382208/"
+    "utanet": "https://www.uta-net.com/song/382208/",
+    "youtube": ""
    },
    {
     "title": "アオノオト",
     "date": "2025-07-09",
     "year": "2025",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/376016/"
+    "utanet": "https://www.uta-net.com/song/376016/",
+    "youtube": ""
    },
    {
     "title": "wan",
     "date": "2025-06-18",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/374963/"
+    "utanet": "https://www.uta-net.com/song/374963/",
+    "youtube": ""
    },
    {
     "title": "イイじゃん",
     "date": "2025-02-17",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/368538/"
+    "utanet": "https://www.uta-net.com/song/368538/",
+    "youtube": ""
    },
    {
     "title": "I CAN DRINK",
     "date": "2024-11-24",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/364025/"
+    "utanet": "https://www.uta-net.com/song/364025/",
+    "youtube": ""
    },
    {
     "title": "エビバディグッジョブ！",
     "date": "2024-10-23",
     "year": "2024",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/361489/"
+    "utanet": "https://www.uta-net.com/song/361489/",
+    "youtube": ""
    },
    {
     "title": "ブルーシャワー",
     "date": "2024-05-22",
     "year": "2024",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/353721/"
+    "utanet": "https://www.uta-net.com/song/353721/",
+    "youtube": ""
    },
    {
     "title": "Kiss Plan",
     "date": "2024-01-24",
     "year": "2024",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/349037/"
+    "utanet": "https://www.uta-net.com/song/349037/",
+    "youtube": ""
    },
    {
     "title": "ハピダン",
     "date": "2023-11-24",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/346583/"
+    "utanet": "https://www.uta-net.com/song/346583/",
+    "youtube": ""
    },
    {
     "title": "Aiシャンデリア",
     "date": "2023-06-14",
     "year": "2023",
     "kind": "アルバム",
-    "utanet": "https://www.uta-net.com/song/338740/"
+    "utanet": "https://www.uta-net.com/song/338740/",
+    "youtube": ""
    },
    {
     "title": "奇跡が空に恋を響かせた",
     "date": "2022-08-10",
     "year": "2022",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/320997/"
+    "utanet": "https://www.uta-net.com/song/320997/",
+    "youtube": ""
    },
    {
     "title": "Ribbon",
     "date": "2021-11-24",
     "year": "2021",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/311065/"
+    "utanet": "https://www.uta-net.com/song/311065/",
+    "youtube": ""
    },
    {
     "title": "かすかに、君だった。",
     "date": "2019-07-17",
     "year": "2019",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/270681/"
+    "utanet": "https://www.uta-net.com/song/270681/",
+    "youtube": ""
    }
   ],
   "members": [
@@ -583,105 +648,120 @@ const GROUPS = [
     "date": "2026-07-15",
     "year": "2026",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/393964/"
+    "utanet": "https://www.uta-net.com/song/393964/",
+    "youtube": ""
    },
    {
     "title": "NUMBER",
     "date": "2026-04-05",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/390534/"
+    "utanet": "https://www.uta-net.com/song/390534/",
+    "youtube": ""
    },
    {
     "title": "Break off",
     "date": "2026-03-04",
     "year": "2026",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/385823/"
+    "utanet": "https://www.uta-net.com/song/385823/",
+    "youtube": ""
    },
    {
     "title": "Concealer",
     "date": "2025-12-03",
     "year": "2025",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/382422/"
+    "utanet": "https://www.uta-net.com/song/382422/",
+    "youtube": ""
    },
    {
     "title": "笑い話",
     "date": "2025-09-28",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/380655/"
+    "utanet": "https://www.uta-net.com/song/380655/",
+    "youtube": ""
    },
    {
     "title": "Dark Heroes",
     "date": "2025-06-11",
     "year": "2025",
     "kind": "アルバム",
-    "utanet": "https://www.uta-net.com/song/372732/"
+    "utanet": "https://www.uta-net.com/song/372732/",
+    "youtube": ""
    },
    {
     "title": "Dreamland",
     "date": "2025-03-26",
     "year": "2025",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/368759/"
+    "utanet": "https://www.uta-net.com/song/368759/",
+    "youtube": ""
    },
    {
     "title": "リトル・ラヴァーズ",
     "date": "2024-10-11",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/361587/"
+    "utanet": "https://www.uta-net.com/song/361587/",
+    "youtube": ""
    },
    {
     "title": "Downforce",
     "date": "2024-09-11",
     "year": "2024",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/360145/"
+    "utanet": "https://www.uta-net.com/song/360145/",
+    "youtube": ""
    },
    {
     "title": "Sweets",
     "date": "2024-07-30",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/357771/"
+    "utanet": "https://www.uta-net.com/song/357771/",
+    "youtube": ""
    },
    {
     "title": "New Rise",
     "date": "2024-03-06",
     "year": "2024",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/350146/"
+    "utanet": "https://www.uta-net.com/song/350146/",
+    "youtube": ""
    },
    {
     "title": "Reach the sky",
     "date": "2023-06-28",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/339791/"
+    "utanet": "https://www.uta-net.com/song/339791/",
+    "youtube": ""
    },
    {
     "title": "mirror",
     "date": "2023-03-01",
     "year": "2023",
     "kind": "アルバム",
-    "utanet": ""
+    "utanet": "",
+    "youtube": ""
    },
    {
     "title": "Hey, girl",
     "date": "2022-12-14",
     "year": "2022",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/329666/"
+    "utanet": "https://www.uta-net.com/song/329666/",
+    "youtube": ""
    },
    {
     "title": "Pendulum Beat!",
     "date": "2016-11-16",
     "year": "2016",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/218844/"
+    "utanet": "https://www.uta-net.com/song/218844/",
+    "youtube": ""
    }
   ],
   "members": [
@@ -828,140 +908,160 @@ const GROUPS = [
     "date": "2026-06-29",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/395484/"
+    "utanet": "https://www.uta-net.com/song/395484/",
+    "youtube": ""
    },
    {
     "title": "WARAiNA",
     "date": "2026-04-29",
     "year": "2026",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/391049/"
+    "utanet": "https://www.uta-net.com/song/391049/",
+    "youtube": ""
    },
    {
     "title": "RIDE",
     "date": "2025-11-26",
     "year": "2025",
     "kind": "アルバム",
-    "utanet": "https://www.uta-net.com/song/384131/"
+    "utanet": "https://www.uta-net.com/song/384131/",
+    "youtube": ""
    },
    {
     "title": "Gooey",
     "date": "2025-10-20",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/381892/"
+    "utanet": "https://www.uta-net.com/song/381892/",
+    "youtube": ""
    },
    {
     "title": "BLAST",
     "date": "2025-06-18",
     "year": "2025",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/375137/"
+    "utanet": "https://www.uta-net.com/song/375137/",
+    "youtube": ""
    },
    {
     "title": "BOOM BASH",
     "date": "2025-04-18",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/371934/"
+    "utanet": "https://www.uta-net.com/song/371934/",
+    "youtube": ""
    },
    {
     "title": "Map of The Mind",
     "date": "2025-02-12",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/368463/"
+    "utanet": "https://www.uta-net.com/song/368463/",
+    "youtube": ""
    },
    {
     "title": "Ring The Bells",
     "date": "2024-12-13",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/365593/"
+    "utanet": "https://www.uta-net.com/song/365593/",
+    "youtube": ""
    },
    {
     "title": "SAVIOR",
     "date": "2024-11-04",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/362941/"
+    "utanet": "https://www.uta-net.com/song/362941/",
+    "youtube": ""
    },
    {
     "title": "Fiesta",
     "date": "2024-10-02",
     "year": "2024",
     "kind": "EP",
-    "utanet": "https://www.uta-net.com/song/361201/"
+    "utanet": "https://www.uta-net.com/song/361201/",
+    "youtube": ""
    },
    {
     "title": "Fight or Die",
     "date": "2024-09-06",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/360212/"
+    "utanet": "https://www.uta-net.com/song/360212/",
+    "youtube": ""
    },
    {
     "title": "Cross the Line",
     "date": "2024-06-21",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": ""
+    "utanet": "",
+    "youtube": ""
    },
    {
     "title": "DOMINO",
     "date": "2024-04-10",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/352765/"
+    "utanet": "https://www.uta-net.com/song/352765/",
+    "youtube": ""
    },
    {
     "title": "TALKIN'",
     "date": "2024-03-01",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/351096/"
+    "utanet": "https://www.uta-net.com/song/351096/",
+    "youtube": ""
    },
    {
     "title": "You are",
     "date": "2023-12-06",
     "year": "2023",
     "kind": "EP",
-    "utanet": "https://www.uta-net.com/song/347037/"
+    "utanet": "https://www.uta-net.com/song/347037/",
+    "youtube": ""
    },
    {
     "title": "Freaking Happy",
     "date": "2023-11-14",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/346301/"
+    "utanet": "https://www.uta-net.com/song/346301/",
+    "youtube": ""
    },
    {
     "title": "EVOL",
     "date": "2023-08-16",
     "year": "2023",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/342013/"
+    "utanet": "https://www.uta-net.com/song/342013/",
+    "youtube": ""
    },
    {
     "title": "OPEN",
     "date": "2023-05-07",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/337028/"
+    "utanet": "https://www.uta-net.com/song/337028/",
+    "youtube": ""
    },
    {
     "title": "We'll rise again",
     "date": "2023-03-08",
     "year": "2023",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/333760/"
+    "utanet": "https://www.uta-net.com/song/333760/",
+    "youtube": ""
    },
    {
     "title": "L.O.C.A",
     "date": "2021-01-20",
     "year": "2021",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/296875/"
+    "utanet": "https://www.uta-net.com/song/296875/",
+    "youtube": ""
    }
   ],
   "members": [
@@ -1068,84 +1168,96 @@ const GROUPS = [
     "date": "2026-07-06",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/395811/"
+    "utanet": "https://www.uta-net.com/song/395811/",
+    "youtube": ""
    },
    {
     "title": "ニヒリズムプリズム",
     "date": "2026-03-11",
     "year": "2026",
     "kind": "EP",
-    "utanet": "https://www.uta-net.com/song/388869/"
+    "utanet": "https://www.uta-net.com/song/388869/",
+    "youtube": ""
    },
    {
     "title": "疾走",
     "date": "2026-03-11",
     "year": "2026",
     "kind": "EP",
-    "utanet": "https://www.uta-net.com/song/389367/"
+    "utanet": "https://www.uta-net.com/song/389367/",
+    "youtube": ""
    },
    {
     "title": "NOW",
     "date": "2026-01-19",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/386543/"
+    "utanet": "https://www.uta-net.com/song/386543/",
+    "youtube": ""
    },
    {
     "title": "トレモロ",
     "date": "2025-11-08",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/383003/"
+    "utanet": "https://www.uta-net.com/song/383003/",
+    "youtube": ""
    },
    {
     "title": "パラノイドランデブー",
     "date": "2025-10-15",
     "year": "2025",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/381177/"
+    "utanet": "https://www.uta-net.com/song/381177/",
+    "youtube": ""
    },
    {
     "title": "LLL",
     "date": "2025-03-10",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/369645/"
+    "utanet": "https://www.uta-net.com/song/369645/",
+    "youtube": ""
    },
    {
     "title": "Operation Ego",
     "date": "2024-12-04",
     "year": "2024",
     "kind": "EP",
-    "utanet": "https://www.uta-net.com/song/364907/"
+    "utanet": "https://www.uta-net.com/song/364907/",
+    "youtube": ""
    },
    {
     "title": "マルチバース・アドベンチャー",
     "date": "2024-03-13",
     "year": "2024",
     "kind": "EP",
-    "utanet": "https://www.uta-net.com/song/350098/"
+    "utanet": "https://www.uta-net.com/song/350098/",
+    "youtube": ""
    },
    {
     "title": "Foxy Grape",
     "date": "2023-06-07",
     "year": "2023",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/338626/"
+    "utanet": "https://www.uta-net.com/song/338626/",
+    "youtube": ""
    },
    {
     "title": "嗜好に関する世論調査",
     "date": "2020-01-22",
     "year": "2020",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/279966/"
+    "utanet": "https://www.uta-net.com/song/279966/",
+    "youtube": ""
    },
    {
     "title": "原因は自分にある。",
     "date": "2019-10-09",
     "year": "2019",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/275325/"
+    "utanet": "https://www.uta-net.com/song/275325/",
+    "youtube": ""
    }
   ],
   "members": [
@@ -1272,133 +1384,160 @@ const GROUPS = [
     "date": "2026-07-08",
     "year": "2026",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/395177/"
+    "utanet": "https://www.uta-net.com/song/395177/",
+    "youtube": "https://www.youtube.com/watch?v=7tJFignm00o"
    },
    {
     "title": "クラッシュパラダイス",
     "date": "2026-07-08",
     "year": "2026",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/395661/"
+    "utanet": "https://www.uta-net.com/song/395661/",
+    "youtube": ""
    },
    {
     "title": "#KISSYOU",
     "date": "2026-02-11",
     "year": "2026",
     "kind": "アルバム",
-    "utanet": "https://www.uta-net.com/song/387250/"
+    "utanet": "https://www.uta-net.com/song/387250/",
+    "youtube": "https://www.youtube.com/watch?v=KSvuOBAWyjs"
+   },
+   {
+    "title": "LIGHTS",
+    "date": "2026-02-11",
+    "year": "2026",
+    "kind": "アルバム",
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=qGvurxHAbH8"
    },
    {
     "title": "Dear",
     "date": "2025-09-16",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/380115/"
+    "utanet": "https://www.uta-net.com/song/380115/",
+    "youtube": "https://www.youtube.com/watch?v=nDy4-sYh2sM"
    },
    {
     "title": "BLUE SODA",
     "date": "2025-07-30",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/377623/"
+    "utanet": "https://www.uta-net.com/song/377623/",
+    "youtube": "https://www.youtube.com/watch?v=ZYDgTEYS-Yg"
    },
    {
     "title": "LÖVE ME",
     "date": "2025-05-26",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/373671/"
+    "utanet": "https://www.uta-net.com/song/373671/",
+    "youtube": "https://www.youtube.com/watch?v=qSIuDIB-kqs"
    },
    {
     "title": "Iris",
     "date": "2025-01-20",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/367740/"
+    "utanet": "https://www.uta-net.com/song/367740/",
+    "youtube": "https://www.youtube.com/watch?v=d4VyNjl-N0A"
    },
    {
     "title": "Ütopia",
     "date": "2024-09-18",
     "year": "2024",
     "kind": "EP",
-    "utanet": "https://www.uta-net.com/song/360269/"
+    "utanet": "https://www.uta-net.com/song/360269/",
+    "youtube": "https://www.youtube.com/watch?v=wnKC--Gg_tY"
    },
    {
     "title": "LOUD",
     "date": "2024-07-03",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/356810/"
+    "utanet": "https://www.uta-net.com/song/356810/",
+    "youtube": "https://www.youtube.com/watch?v=2RYzsCx5XKs"
    },
    {
     "title": "HONEY",
     "date": "2024-05-19",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/354691/"
+    "utanet": "https://www.uta-net.com/song/354691/",
+    "youtube": "https://www.youtube.com/watch?v=vM2lz-zEbM0"
    },
    {
     "title": "JUBiiLEE",
     "date": "2024-03-04",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/351467/"
+    "utanet": "https://www.uta-net.com/song/351467/",
+    "youtube": "https://www.youtube.com/watch?v=cHelxN9b7uE"
    },
    {
     "title": "Brightness",
     "date": "2023-10-11",
     "year": "2023",
     "kind": "アルバム",
-    "utanet": "https://www.uta-net.com/song/344618/"
+    "utanet": "https://www.uta-net.com/song/344618/",
+    "youtube": "https://www.youtube.com/watch?v=1aHqEIiF1Tg"
    },
    {
     "title": "Koi to me",
     "date": "2023-09-16",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/343700/"
+    "utanet": "https://www.uta-net.com/song/343700/",
+    "youtube": "https://www.youtube.com/watch?v=JB7ZqBk3rBQ"
    },
    {
     "title": "Glow Gold",
     "date": "2023-07-28",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/341246/"
+    "utanet": "https://www.uta-net.com/song/341246/",
+    "youtube": "https://www.youtube.com/watch?v=CeoP1Np01as"
    },
    {
     "title": "Magic",
     "date": "2023-05-10",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/337335/"
+    "utanet": "https://www.uta-net.com/song/337335/",
+    "youtube": "https://www.youtube.com/watch?v=NjPaWUq-U7M"
    },
    {
     "title": "her+art",
     "date": "2022-12-05",
     "year": "2022",
     "kind": "配信シングル",
-    "utanet": ""
+    "utanet": "",
+    "youtube": "https://www.youtube.com/watch?v=WvLKA2KJNU0"
    },
    {
     "title": "SM:)LE",
     "date": "2022-08-24",
     "year": "2022",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/322856/"
+    "utanet": "https://www.uta-net.com/song/322856/",
+    "youtube": "https://www.youtube.com/watch?v=PkVywbdBgdw"
    },
    {
     "title": "R4U",
     "date": "2022-03-09",
     "year": "2022",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/319898/"
+    "utanet": "https://www.uta-net.com/song/319898/",
+    "youtube": "https://www.youtube.com/watch?v=teStoSdNXTg"
    },
    {
     "title": "CLICK ME",
     "date": "2021-05-19",
     "year": "2021",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/302417/"
+    "utanet": "https://www.uta-net.com/song/302417/",
+    "youtube": "https://www.youtube.com/watch?v=X0kOwwJSvg4"
    }
   ],
   "members": [
@@ -1545,105 +1684,120 @@ const GROUPS = [
     "date": "2026-07-01",
     "year": "2026",
     "kind": "アルバム",
-    "utanet": ""
+    "utanet": "",
+    "youtube": ""
    },
    {
     "title": "プン☆ジェラ",
     "date": "2026-06-10",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/394076/"
+    "utanet": "https://www.uta-net.com/song/394076/",
+    "youtube": ""
    },
    {
     "title": "Glory Days",
     "date": "2026-03-14",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/389324/"
+    "utanet": "https://www.uta-net.com/song/389324/",
+    "youtube": ""
    },
    {
     "title": "Our Story",
     "date": "2026-02-14",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/387994/"
+    "utanet": "https://www.uta-net.com/song/387994/",
+    "youtube": ""
    },
    {
     "title": "Give Me!",
     "date": "2026-02-14",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/387993/"
+    "utanet": "https://www.uta-net.com/song/387993/",
+    "youtube": ""
    },
    {
     "title": "Da-Da-Da",
     "date": "2025-12-10",
     "year": "2025",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/382041/"
+    "utanet": "https://www.uta-net.com/song/382041/",
+    "youtube": ""
    },
    {
     "title": "インストール",
     "date": "2025-07-23",
     "year": "2025",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/376875/"
+    "utanet": "https://www.uta-net.com/song/376875/",
+    "youtube": ""
    },
    {
     "title": "青と白",
     "date": "2025-05-14",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/372868/"
+    "utanet": "https://www.uta-net.com/song/372868/",
+    "youtube": ""
    },
    {
     "title": "8COUNT",
     "date": "2025-04-01",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/370611/"
+    "utanet": "https://www.uta-net.com/song/370611/",
+    "youtube": ""
    },
    {
     "title": "理想郷",
     "date": "2025-02-26",
     "year": "2025",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/366936/"
+    "utanet": "https://www.uta-net.com/song/366936/",
+    "youtube": ""
    },
    {
     "title": "GIFT",
     "date": "2024-12-25",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/365884/"
+    "utanet": "https://www.uta-net.com/song/365884/",
+    "youtube": ""
    },
    {
     "title": "Hollywood",
     "date": "2024-09-25",
     "year": "2024",
     "kind": "アルバム",
-    "utanet": "https://www.uta-net.com/song/360824/"
+    "utanet": "https://www.uta-net.com/song/360824/",
+    "youtube": ""
    },
    {
     "title": "ビリミ",
     "date": "2024-05-08",
     "year": "2024",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/353724/"
+    "utanet": "https://www.uta-net.com/song/353724/",
+    "youtube": ""
    },
    {
     "title": "シブヤ 午後6時",
     "date": "2023-12-13",
     "year": "2023",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/347410/"
+    "utanet": "https://www.uta-net.com/song/347410/",
+    "youtube": ""
    },
    {
     "title": "CANDY",
     "date": "2023-08-16",
     "year": "2023",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/342017/"
+    "utanet": "https://www.uta-net.com/song/342017/",
+    "youtube": ""
    }
   ],
   "members": [
@@ -1780,91 +1934,104 @@ const GROUPS = [
     "date": "2026-06-03",
     "year": "2026",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/394043/"
+    "utanet": "https://www.uta-net.com/song/394043/",
+    "youtube": ""
    },
    {
     "title": "羅武が如く～恋の風林火山～",
     "date": "2026-03-18",
     "year": "2026",
     "kind": "EP",
-    "utanet": "https://www.uta-net.com/song/389763/"
+    "utanet": "https://www.uta-net.com/song/389763/",
+    "youtube": ""
    },
    {
     "title": "ままならない愛",
     "date": "2026-02-27",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/388755/"
+    "utanet": "https://www.uta-net.com/song/388755/",
+    "youtube": ""
    },
    {
     "title": "きみいろメモリー",
     "date": "2025-12-25",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/385908/"
+    "utanet": "https://www.uta-net.com/song/385908/",
+    "youtube": ""
    },
    {
     "title": "Daisy",
     "date": "2025-10-14",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/381705/"
+    "utanet": "https://www.uta-net.com/song/381705/",
+    "youtube": ""
    },
    {
     "title": "超絶SUMMERでバカになれ",
     "date": "2025-08-20",
     "year": "2025",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/376075/"
+    "utanet": "https://www.uta-net.com/song/376075/",
+    "youtube": ""
    },
    {
     "title": "罪と罰",
     "date": "2025-04-02",
     "year": "2025",
     "kind": "アルバム",
-    "utanet": "https://www.uta-net.com/song/369408/"
+    "utanet": "https://www.uta-net.com/song/369408/",
+    "youtube": ""
    },
    {
     "title": "Go Around The World",
     "date": "2025-01-08",
     "year": "2025",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/366874/"
+    "utanet": "https://www.uta-net.com/song/366874/",
+    "youtube": ""
    },
    {
     "title": "Curry on love",
     "date": "2024-08-21",
     "year": "2024",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/356886/"
+    "utanet": "https://www.uta-net.com/song/356886/",
+    "youtube": ""
    },
    {
     "title": "Melty flowers",
     "date": "2024-04-24",
     "year": "2024",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/353516/"
+    "utanet": "https://www.uta-net.com/song/353516/",
+    "youtube": ""
    },
    {
     "title": "kimito",
     "date": "2023-11-01",
     "year": "2023",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/345549/"
+    "utanet": "https://www.uta-net.com/song/345549/",
+    "youtube": ""
    },
    {
     "title": "Love Me Madly",
     "date": "2023-07-26",
     "year": "2023",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/341125/"
+    "utanet": "https://www.uta-net.com/song/341125/",
+    "youtube": ""
    },
    {
     "title": "LOVE Communication",
     "date": "2023-04-30",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/336816/"
+    "utanet": "https://www.uta-net.com/song/336816/",
+    "youtube": ""
    }
   ],
   "members": [
@@ -1981,112 +2148,128 @@ const GROUPS = [
     "date": "2026-07-17",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": ""
+    "utanet": "",
+    "youtube": ""
    },
    {
     "title": "ハウリング",
     "date": "2026-04-03",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": ""
+    "utanet": "",
+    "youtube": ""
    },
    {
     "title": "恋春日和",
     "date": "2026-01-07",
     "year": "2026",
     "kind": "配信シングル",
-    "utanet": ""
+    "utanet": "",
+    "youtube": ""
    },
    {
     "title": "ガラクタ",
     "date": "2025-10-03",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/381256/"
+    "utanet": "https://www.uta-net.com/song/381256/",
+    "youtube": ""
    },
    {
     "title": "春が鳴った",
     "date": "2025-04-18",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": ""
+    "utanet": "",
+    "youtube": ""
    },
    {
     "title": "ランドリー",
     "date": "2025-03-21",
     "year": "2025",
     "kind": "配信シングル",
-    "utanet": ""
+    "utanet": "",
+    "youtube": ""
    },
    {
     "title": "いつかサヨナラ",
     "date": "2024-11-28",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/364454/"
+    "utanet": "https://www.uta-net.com/song/364454/",
+    "youtube": ""
    },
    {
     "title": "明日を",
     "date": "2024-08-23",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/359010/"
+    "utanet": "https://www.uta-net.com/song/359010/",
+    "youtube": ""
    },
    {
     "title": "大好きだったあの子を嫌いになって",
     "date": "2024-05-15",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/354340/"
+    "utanet": "https://www.uta-net.com/song/354340/",
+    "youtube": ""
    },
    {
     "title": "生きるよ",
     "date": "2024-04-26",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/353654/"
+    "utanet": "https://www.uta-net.com/song/353654/",
+    "youtube": ""
    },
    {
     "title": "ただ君が",
     "date": "2024-02-16",
     "year": "2024",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/350373/"
+    "utanet": "https://www.uta-net.com/song/350373/",
+    "youtube": ""
    },
    {
     "title": "エンディング",
     "date": "2023-09-22",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": "https://www.uta-net.com/song/343702/"
+    "utanet": "https://www.uta-net.com/song/343702/",
+    "youtube": ""
    },
    {
     "title": "なるため",
     "date": "2023-05-08",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": ""
+    "utanet": "",
+    "youtube": ""
    },
    {
     "title": "花びら、始まりを告げて",
     "date": "2023-02-17",
     "year": "2023",
     "kind": "配信シングル",
-    "utanet": ""
+    "utanet": "",
+    "youtube": ""
    },
    {
     "title": "あやまリズム",
     "date": "2017-08-23",
     "year": "2017",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/234830/"
+    "utanet": "https://www.uta-net.com/song/234830/",
+    "youtube": ""
    },
    {
     "title": "ひだりむね",
     "date": "2016-08-17",
     "year": "2016",
     "kind": "シングル",
-    "utanet": "https://www.uta-net.com/song/212996/"
+    "utanet": "https://www.uta-net.com/song/212996/",
+    "youtube": ""
    }
   ],
   "members": [

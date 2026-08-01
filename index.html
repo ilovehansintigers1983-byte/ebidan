@@ -287,7 +287,7 @@
   歌詞は権利者の許諾のもと運営されている歌詞サイトへリンクしています。<span id="updated"></span>
 </footer>
 
-<script src="data.js?v=20260727c"></script>
+<script src="data.js?v=20260727d"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 
@@ -338,12 +338,22 @@ function songDate(d) {
 
 const SONGS_SHOWN = 10;   // 最初に見せる曲数。残りはボタンで開く
 
+/* MVは必ずその曲の動画へ飛ばす。
+   公式MVのURLが分かっている曲はその動画へ、
+   分からない曲は「グループ名＋曲名」でYouTubeを検索した結果へ送る。
+   （グループのチャンネルトップに飛ばすと目的の曲にたどり着けないため） */
+function mvLink(s, g) {
+  if (s.youtube) return { url: s.youtube, label: "MV" };
+  const q = encodeURIComponent(`${g.name} ${s.title}`);
+  return { url: `https://www.youtube.com/results?search_query=${q}`, label: "MV検索" };
+}
+
 function songRow(s, g, i) {
   const lyr = s.utanet || g.utanet;
   const links = [];
   if (lyr) links.push(`<a href="${esc(lyr)}" target="_blank" rel="noopener">歌詞</a>`);
-  const yt = s.youtube || g.youtube;
-  if (yt) links.push(`<a href="${esc(yt)}" target="_blank" rel="noopener">MV</a>`);
+  const mv = mvLink(s, g);
+  links.push(`<a href="${esc(mv.url)}" target="_blank" rel="noopener">${mv.label}</a>`);
   return `<li${i >= SONGS_SHOWN ? ' class="s-hidden"' : ""}>
     <span class="s-year">${esc(songDate(s.date) || s.year || "")}</span>
     <span class="s-title">${i === 0 ? `<span class="s-new">NEW</span>` : ""}${esc(s.title)}</span>
