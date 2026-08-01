@@ -713,23 +713,34 @@ function autoSong(s, g) {
 }
 
 async function refreshSongs() {
+  const missed = [];
   for (let i = 0; i < GROUPS.length; i++) {
-    const g = GROUPS[i];
-    let fetched = null;
-    try { fetched = await fetchItunesSongs(g.key); } catch (e) { /* この回は諦める */ }
-    const note = $("songsnote-" + g.key);
-    if (!fetched || !fetched.length) {
-      if (note) note.textContent = `楽曲データは${EBIDAN.updated}時点の調査による`;
-    } else {
-      const have = new Set(g.songs.map(s => songKey(s.title)));
-      const added = fetched.filter(s => !have.has(songKey(s.title))).map(s => autoSong(s, g));
-      g.songs = [...g.songs, ...added].sort((a, b) =>
-        String(b.date).localeCompare(String(a.date)));
-      $("songswrap-" + g.key).innerHTML = songsHTML(g);
-      if (note) note.textContent = `Apple Musicの配信情報より自動更新（${todayLabel()} 更新）`;
-    }
+    if (!(await updateGroupSongs(GROUPS[i]))) missed.push(GROUPS[i]);
     if (i < GROUPS.length - 1) await sleep(800);   // 呼び出し制限に配慮
   }
+  // 取りこぼしたグループは、間を置いてもう一度だけ試す
+  for (const g of missed) {
+    await sleep(2500);
+    await updateGroupSongs(g);
+  }
+}
+
+/* 1グループ分を更新する。取得できたら true、駄目なら false を返す。 */
+async function updateGroupSongs(g) {
+  const note = $("songsnote-" + g.key);
+  let fetched = null;
+  try { fetched = await fetchItunesSongs(g.key); } catch (e) { /* 下で同梱データに戻す */ }
+
+  if (!fetched || !fetched.length) {
+    if (note) note.textContent = `楽曲データは${EBIDAN.updated}時点の調査による`;
+    return false;
+  }
+  const have = new Set(g.songs.map(s => songKey(s.title)));
+  const added = fetched.filter(s => !have.has(songKey(s.title))).map(s => autoSong(s, g));
+  g.songs = [...g.songs, ...added].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  $("songswrap-" + g.key).innerHTML = songsHTML(g);
+  if (note) note.textContent = `Apple Musicの配信情報より自動更新（${todayLabel()} 更新）`;
+  return true;
 }
 
 renderHero();
