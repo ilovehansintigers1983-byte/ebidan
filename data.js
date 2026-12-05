@@ -1,61 +1,61 @@
 /* EBiDAN 特設サイト データ
    メンバー基本情報・写真: STARDUST RECORDS 公式サイト
-   経歴・ニュース・楽曲: 各種公式発表および報道より（2026年7月27日時点） */
+   経歴・ニュース・楽曲: 各種公式発表および報道より（2026年12月5日時点） */
 const EBIDAN = {
- "about": "EBiDAN（エビダン）は、スターダストプロモーションに所属する若手男性アーティスト・俳優によるグループの総称で、正式名称は「恵比寿学園男子部」。事務所の所在地である東京・恵比寿にちなみ、2010年にオーディションを経て発足しました。「学園」をコンセプトに、歌・ダンス・演技のすべてに挑戦する“男子部員”たちが所属し、2026年現在は超特急、M!LK、SUPER★DRAGON、ONE N' ONLY、原因は自分にある。、BUDDiiS、ICEx、Lienel、Sakurashimejiの9グループ・総勢60名が在籍しています。下部組織として全国に研究生組織「EBiDAN NEXT」を擁し、新グループを輩出し続けています。年に一度の合同ライブ「EBiDAN THE LIVE（通称エビライ）」は全グループが一堂に会する最大の祭典で、2026年は15周年を記念して8月13日から16日までの4日間、国立代々木競技場第一体育館で開催されます。",
+ "about": "EBiDAN（エビダン）は、スターダストプロモーションに所属する若手男性アーティスト・俳優によるグループの総称で、正式名称は「恵比寿学園男子部」。事務所の所在地である東京・恵比寿にちなみ、2010年にオーディションを経て発足しました。「学園」をコンセプトに、歌・ダンス・演技のすべてに挑戦する“男子部員”たちが所属し、2026年12月現在は超特急、M!LK、SUPER★DRAGON、ONE N' ONLY、原因は自分にある。、BUDDiiS、ICEx、Lienel、Sakurashimeji、そして15周年記念オーディションから誕生したiiONDOの10グループ・総勢68名が在籍しています。年に一度の合同ライブ「EBiDAN THE LIVE（通称エビライ）」は全グループが一堂に会する最大の祭典で、15周年の2026年は8月13日から16日までの4日間、国立代々木競技場第一体育館で開催され、iiONDOがステージデビューを果たしました。そして2026年12月31日の第77回NHK紅白歌合戦には、EBiDANとして白組で初出場します。",
  "founded": "2010年",
  "official": "https://ebidan.jp/",
  "x": "https://x.com/EBiDAN_official",
  "youtube": "https://www.youtube.com/@ebidan_ch",
- "updated": "2026年7月27日",
+ "updated": "2026年12月5日",
  "news": [
   {
-   "date": "2026-07-16",
-   "title": "“幻のエビパン”も食べられる!? EBiDAN購買部モチーフのコラボカフェ、東阪にオープン",
-   "source": "音楽ナタリー",
-   "url": "https://natalie.mu/music/news/681138"
+   "date": "2026-12-04",
+   "title": "【ヤフコメで話題】「EBiDANやM!LKなどニューフェイスの紅白出場に期待」「個性や佇まいの魅力にも注目」 - 新世代アーティストの存在感が話題に",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5na05oY09sUE9GVklRMnVnSlJLbzNncTQ0QUtXdnZfMHlKZTRSakE0bkZvUlFhQkJ6Q01RaWpLaTNhZzBYdjFQNk1aMjdBRGJfYjB1YnNYUFJlWGZ1eWc3alJCejJvdXBaZTJUZmZvdWtTbWtCT3hzeENYM1hhSjg?oc=5"
   },
   {
-   "date": "2026-07-02",
-   "title": "「Yes! 東京」MVは何回見ても味がする─舞台は学園、60人が特殊能力で“エビパン”の奪い合い",
-   "source": "音楽ナタリー",
-   "url": "https://natalie.mu/music/news/678899"
+   "date": "2026-12-04",
+   "title": "M!LKの母体で紅白出場のEBiDAN。佐野勇斗らの他に俳優として活躍中のメンバーは？ #エキスパートトピ",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR01TSHJ5X050VVFPRlJwaFpGZDdNWW9UZ1oyWC1HM0NKNXoxM1VlMjlsamp6MFhGQWRHU3QySmlmb05CM2R6OGV3dTZTamRXbkpoUTZMZWk5YThwOUZSXzdZa2d1ZENnMEVHN1BGQTZvSFJwcFJQVXdmN2w1VHJGcmpVbTNCaktH?oc=5"
   },
   {
-   "date": "2026-06-17",
-   "title": "EBiDANの新キャラ「えびっぺ委員長」誕生、キャラデザはサンエックス",
-   "source": "音楽ナタリー",
-   "url": "https://natalie.mu/music/news/676434"
+   "date": "2026-12-03",
+   "title": "ドラマスター決定戦前編",
+   "source": "TVer",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nMFlzSGh0cDVmQVhGWldXdXBqRGgxY2xYS1B1NUpma0NLMmlyQ2UxSENuc1E4OFhBZC1IdGVZQjVPVXhhdFJ3TnpJRQ?oc=5"
   },
   {
-   "date": "2026-06-05",
-   "title": "「Yes! 東京」ヒャダインらがリミックスに参加！エビライシャッフルユニット名も発表",
-   "source": "音楽ナタリー",
-   "url": "https://natalie.mu/music/news/674922"
+   "date": "2026-12-03",
+   "title": "「DAN! DAN! EBiDAN!」2度目の公開収録が決定！ ICEx・Lienel軍とiiONDO軍が激突する（TVガイドWeb）",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZQUluR3gxdjU5c0RrbDVvdzZCNU41eHZGb0dUWkk1UnNXUkpyRkZ4Z0t6WHRPaldKZ1VKLWhaTFVOUU5XZU9pUVN1VllzYnlUdTYyU3JfLXdYR1VmXzU2TWJiRFRjVFdOSGFzMG9Id04yX0ExM2t4MTRMT1ZOZVE?oc=5"
   },
   {
-   "date": "2026-05-22",
-   "title": "「Yes! 東京」ジャケ写の並びはスタダ入所順！あなたの推しは何番目？",
-   "source": "音楽ナタリー",
-   "url": "https://natalie.mu/music/news/673061"
+   "date": "2026-12-02",
+   "title": "番組初！年末忘年会1時間SP",
+   "source": "TVer",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94SnQ1VW9WQU9zMDA5dHpSSkkzU0EzMEpfNzRRTlNyTWN2S1FBWXhBdmJZSmpod0hqMG13TWUzMGtDNThXUTR5NkJ1dw?oc=5"
   },
   {
-   "date": "2026-04-09",
-   "title": "EBiDAN15周年！新たな代表曲「Yes! 東京」＆エビライ4DAYSを発表、“原点回帰”学園テーマのビジュアルも",
-   "source": "音楽ナタリー",
-   "url": "https://natalie.mu/music/news/667628"
+   "date": "2026-12-02",
+   "title": "ＤＡＮ！ＤＡＮ！ＥＢｉＤＡＮ！【ドラマスター決定戦前編】",
+   "source": "テレビ東京",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTVo1VDlzWm01b3dId09VNDdZeTRZTmMtSmdLclFZV1lFbjJSUVNraE93YkloYUpQTlF4UGhpcjIzLU1YRGZTWG5Takhuc1pvX0hGc3RSTzltS2dEaDJ4SlNjRld6QXNOVUlCMTlVQUVPa3dPSGlKclk4cFFmalMtemQtRGJyZE9TU2RyLU02TQ?oc=5"
   },
   {
-   "date": "2025-12-28",
-   "title": "スタダから新ボーイズグループVOKSY DAYS誕生、お披露目は「ももいろ歌合戦」で",
-   "source": "音楽ナタリー",
-   "url": "https://natalie.mu/music/news/654382"
+   "date": "2026-12-02",
+   "title": "【ビルボード】EBiDAN「Yes! 東京」が通算4度目の総合首位、ENHYPEN「I Want You」が初登場",
+   "source": "Billboard JAPAN",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ieDljYlZRWVFHaG9tdXVoMHFqVERrTHVocmYxTVlDZ2JmQWJBaFE4OGdBb3VTeld4Y25JRzI3NWV0WG1hVjdzSmJRMkQya1hIcXdQX3F2dFBLclJYRXJvd3NB?oc=5"
   },
   {
-   "date": "2025-08-17",
-   "title": "EBiDAN誕生15周年を記念して新グループオーディション決定",
-   "source": "音楽ナタリー",
-   "url": "https://natalie.mu/music/news/636513"
+   "date": "2026-12-02",
+   "title": "【ビルボード】EBiDAN「Yes! 東京」ストリーミング・ソング首位返り咲き 来日ツアー中のBIGBANG＆SixTONESの宇多田ヒカル提供曲が当週初登場",
+   "source": "Billboard JAPAN",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UMGRkQUZTVjhYMi0wRWFwUWE5U3hxcENScTJMTENzMXprVEdpRmNGRG1vSWU1V2ZaZTJNSXZqQ1labXBYQURzRnFYNzlCMm5wdVE4c1IxcHhwRWJFX09Ib0t3?oc=5"
   }
  ]
 };
@@ -76,34 +76,34 @@ const GROUPS = [
   "hasPhoto": true,
   "news": [
    {
-    "date": "2026-07-17",
-    "title": "リョウガが一定期間の活動休止、体調回復を最優先に「超特急で戻ってくるから待っとけよ」",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/681244"
+    "date": "2026-12-05",
+    "title": "EBiDAN、Mステ初出演 超特急・ユーキの口上＆番組恒例「階段降り」に感激の声",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcVRWbGVPQUxRWm9jWVFkRy00ajNNX3RNQVZSOWNMY2lRRzFvY2RDZ2RSSjBYNWR6c0VLN1M5N0lxZHk2dDZ6Z1NyOWJFNmtmRnRkazRkc0dDRWd3dDdNS3FobkZ2Rm9uenhNeTY1cUxNdUQ1MVBSYkstZEw1TXZXdUJ1NGlBUW1hT0RUTnZFbEl0QXRIRVEwZnNxRlF4SEdEaVVEU0t5T1NoaE5saFZEZFZVVk5PaEJtUkxEdElFUy1YNkR0SUF6clV5RjZJSmtHM1JSOVpSR2RfeGZyQTAybWYzYWY?oc=5"
    },
    {
-    "date": "2026-05-11",
-    "title": "“夢の東京ドーム”の追加公演決定！歓喜の2days公演に、「ガチ夢中！」MVも公開",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/671591"
+    "date": "2026-12-04",
+    "title": "超特急が「mini」1月号＆増刊号の表紙に登場！34ページの大特集（コメントあり）",
+    "source": "ナタリー",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wcGRTb1FTZjl1SGNBXzQ2Qlg4bjlWMmtUa1BYYWhjOGdYNnVhNTRqMVl6dFE0NW96Q3ZOOFkwYUp1cmtRWlFVbHBxSFE?oc=5"
    },
    {
-    "date": "2026-02-22",
-    "title": "東京ドーム決定にそれぞれの思い「待たせてしまった」「約束を叶えられる」",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/661110"
+    "date": "2026-12-02",
+    "title": "超特急・リョウガ、初単独表紙 モードな美しさと圧倒的ボス感",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WeUQ4QkRrVmNfaFpTUFdNQldwNmJoaW1leXNiM2RGM1VMeEpXTVJUcHowUGhETzg4T1BaVkh4cHl6YzZ6TkxMM2c3RWg4cmNlcUJNLUNVVkJaazJPNVg2RDVZN1BzLWs?oc=5"
    },
    {
-    "date": "2025-10-17",
-    "title": "超特急ついに「Mステ」初出演！",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/644713"
+    "date": "2026-12-02",
+    "title": "番組初！年末忘年会1時間SP",
+    "source": "TVer",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94SnQ1VW9WQU9zMDA5dHpSSkkzU0EzMEpfNzRRTlNyTWN2S1FBWXhBdmJZSmpod0hqMG13TWUzMGtDNThXUTR5NkJ1dw?oc=5"
    },
    {
-    "date": "2025-09-24",
-    "title": "「NINE LIVES」リリイベは“新聖地”高輪ゲートウェイ駅で！",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/641584"
+    "date": "2026-11-30",
+    "title": "【今夜19時～】「超巡！超条先輩」OPテーマのM!LKやEBiDAN、ILLIT、HANAら出演！ TBS「CDTVライブ！ライブ！」2時間生放送（アニメ！アニメ！）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNYUVMTTI2WHc1MkJGMFp3SzdSNjJINzJrS3FiVzctbmZQd2FIOWhaVm1SU0pBQXZ1Y2N1YnBLSnBWcUUzcF9kY3g0dnZSVGY1UVZaWnhjVjBHNUNBRmpOWmhoS25WX2c0bjJDRTN4Q2NLV0cwdU9YNHhsMjRzS1U?oc=5"
    }
   ],
   "songs": [
@@ -311,7 +311,7 @@ const GROUPS = [
     "role": "3号車/MAIN DANCER/ガリガリ担当",
     "birth": "1994-10-23",
     "from": "神奈川県",
-    "bio": "本名・船津稜雅、神奈川県出身。親が知らないうちに履歴書を送り、小学6年生で事務所と契約したという経歴の持ち主で、結成時から3号車・メインダンサーを務める。2013年8月に2代目リーダーへ就任し、自らを「リーダーらしくないリーダー」と評して後ろから見守るスタイルを貫く。担当は「ガリガリ担当」、イメージカラーは紫。アニメ・ゲーム好きとしても知られ2018年にYouTube「ガリゲーch」を開設、EBiDAN内でも「最古参」として語られる存在。2026年7月17日、疲労の蓄積とかねてより抱えるヘルニアの症状悪化のため、一定期間の活動休止を発表した。"
+    "bio": "本名・船津稜雅、神奈川県出身。親が知らないうちに履歴書を送り、小学6年生で事務所と契約したという経歴の持ち主で、結成時から3号車・メインダンサーを務める。2013年8月に2代目リーダーへ就任し、自らを「リーダーらしくないリーダー」と評して後ろから見守るスタイルを貫く。担当は「ガリガリ担当」、イメージカラーは紫。アニメ・ゲーム好きとしても知られ2018年にYouTube「ガリゲーch」を開設、EBiDAN内でも「最古参」として語られる存在。2026年7月17日、疲労の蓄積とかねてより抱えるヘルニアの症状悪化のため、一定期間の活動休止を発表したが、医師との協議を経て順調に回復し、同年9月7日に活動再開が発表された。"
    },
    {
     "id": "takuya",
@@ -400,37 +400,53 @@ const GROUPS = [
   "hasPhoto": true,
   "news": [
    {
-    "date": "2026-07-10",
-    "title": "ミニアルバムのタイトルは「LOVE ENG!NE」、ジャケにチャリに乗ったM!LK（9月16日発売）",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/680259"
+    "date": "2026-12-05",
+    "title": "吉田仁人(M!LK)主演！新金曜ドラマ『溺愛 ～ 実は、最強ヒーロー ～』第7話 場面写真・あらすじを公開",
+    "source": "USENの音楽情報サイト",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zcnNoLWd6VEw1V0tvX1UzSFFNRUEtYmxEaGpnV2xPYjVidzBQSjBSWWdHb1VqVkdEMTNEcHVwOVZId1QyZDNOMDhXR1BYS2VqQklLUzE0OTFNNmc?oc=5"
    },
    {
-    "date": "2026-04-27",
-    "title": "新曲は「アイドルパワー」、アイドルを応援する全ての人へリスペクト込めた1曲",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/669865"
+    "date": "2026-12-05",
+    "title": "M!LK 吉田仁人主演ドラマ『溺愛 ～ 実は、最強ヒーロー ～』皐月（桃月なしこ）を守ろうと手を尽くす真白（吉田仁人）――第7話あらすじ＆場面写真",
+    "source": "CINEMA Life! シネマライフ",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WGN6MklFeHBMVllvZzFieXA5WFc1VFhQM0s3R3NVQW95eXBjanlfVlYzZmNMamFoS1BfSTBST2dodXZYQlhlR0lzSlVHUnRLZzlR?oc=5"
    },
    {
-    "date": "2026-02-11",
-    "title": "史上最大規模のアリーナツアー開催、16万人を動員「シャカリキレボリューション」",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/659735"
+    "date": "2026-12-05",
+    "title": "佐野勇斗主演『ディアマミー』新たな家族キャスト発表 宮内ひとみ、水瀬木乃夏、山崎雄大出演【コメント全文】（オリコン）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01WnQ0a0huOWhDelRibUw1aGVFcWtFNEhsMW9DVEhpYnRLX2V4Tkk0c2ljSF9FOXNXa0l1N0NvR2l0bzlrbXExcFN4Yks3b2dBRlE0RTBfOFZnY05iYklrRVFoNjZ2N1hMdTlOeU95NHVpOUVnU2JyS21qMXlPa2M?oc=5"
    },
    {
-    "date": "2026-01-16",
-    "title": "「イイじゃん」がセンバツ入場行進曲に決定！佐野勇斗「“So good”なプレーの後押しができれば」",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/656437"
+    "date": "2026-12-05",
+    "title": "M!LK吉田仁人主演ドラマ『溺愛』第7話で真白（吉田）が皐月（桃月なしこ）を守ろうと手を尽くす！あらすじ＆場面写真12点公開 - 画像一覧（3/12）",
+    "source": "THE FIRST TIMES",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkRzYUhpakxNaHJFeGdSVzREdngyTjlwLVRmMVdxbTFjMGZuM0ZubzRfQlJQR3hrWVRmZzdCZXJkVDJXZEw0ZEcxc0drUkZwS01KTDBWRVlMTEVMXzl1SFRJT1dyb1ZHRGtHTzVabWZxUEV5dW5ERUdMa09fS0Q4TDJoYw?oc=5"
    },
    {
-    "date": "2025-11-14",
-    "title": "「NHK紅白歌合戦」にM!LKが初出場",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/648074"
+    "date": "2026-12-05",
+    "title": "吉田仁人（M!LK）主演！金曜ドラマ『溺愛 ～ 実は、最強ヒーロー ～』第7話",
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rNWFxMC16azk1aDB4ZjFET3Y3Tk1qMDFweHp0b2llMi1yZTR2NU5VZWxBeXd0Mm9rektnMFNFSG5RSEZGSGRFcjlDY0diNGRwclBURVRFWUR3QXF0QnJvMGxTNDI5eTlERE8xNzBVcElQQzFSVjhFMg?oc=5"
    }
   ],
   "songs": [
+   {
+    "title": "ザッツ!超常",
+    "date": "2026-10-26",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=%E3%82%B6%E3%83%83%E3%83%84!%E8%B6%85%E5%B8%B8",
+    "youtube": "https://www.youtube.com/watch?v=F8YyP5wtvVw"
+   },
+   {
+    "title": "時空超えてユニバース",
+    "date": "2026-09-07",
+    "year": "2026",
+    "kind": "シングル・アルバム収録",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=%E6%99%82%E7%A9%BA%E8%B6%85%E3%81%88%E3%81%A6%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B9",
+    "youtube": "https://www.youtube.com/watch?v=JpIw7rSLRqc"
+   },
    {
     "title": "You!Joy!Parade!",
     "date": "2026-07-17",
@@ -660,37 +676,45 @@ const GROUPS = [
   "hasPhoto": true,
   "news": [
    {
-    "date": "2026-06-28",
-    "title": "DXTEEN平本健とSUPER★DRAGON飯島颯が新ドラマ「セキスキ」に出演",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/678163"
+    "date": "2026-12-05",
+    "title": "フジテレビ「スパドラ★クエスト」会見に出席したSUPER★DRAGONの（前列左から）柴崎楽、伊藤壮吾、田中洸希、松村和哉、志村玲於、（後列同）飯島颯、池田彪馬、古川毅、ジャン海渡",
+    "source": "スポニチ Sponichi Annex",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLUtZNEtyQnBwZHRDTjZDV1BLZkhaYXl0ZjdyV1ZTSU96WjYxc0JObU9SZ2l5UVRadmVUWGZhNGd6SUtrZWNpako2amJvYnZzbmRHQVhaYnZqQTZPa0twNVZVdWpWbUY2eWxOcDJmR0tuSF9LeGVQNW9rWnpkLVE2QzI1YVoxNXJDYjhKRUdMcThYbXBzNEE?oc=5"
    },
    {
-    "date": "2026-06-19",
-    "title": "フジ地上波で冠バラエティ！男磨きに全力で取り組む「スパドラ★クエスト」",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/676875"
+    "date": "2026-12-04",
+    "title": "12/4（金）ゲスト：SUPER★DRAGON（古川毅、ジャン海渡）",
+    "source": "InterFM",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDc1NYWk01RlRzSTlnYVRHcDBMTzhkazdCTDdvcFF4MjkxLVRRRUVUekt1by1wbDd0VGtqbFoyVTFLclpQWVhySDNrQ2dHa3BZajVOWkFKelBzdUR5WkRwX2NtQ2xnakRsZ3o3aw?oc=5"
    },
    {
-    "date": "2026-04-19",
-    "title": "両A面シングル「Call Me Asap / NUMBER」リリース決定",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/668931"
+    "date": "2026-12-03",
+    "title": "〈プレミアMelodix!〉12/7出演者発表",
+    "source": "OTOTOY",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9yeEtCaUVSVXJwTzV0OXBMV2VpSTd6ajJqSlV2QnRYUk1YbFROTjBST1FjZVE5WkxXNjBkT2FLZDJFTFE?oc=5"
    },
    {
-    "date": "2026-02-13",
-    "title": "「Break off」MVは古川毅が構想、研究所舞台に被支配への不満表現",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/660080"
+    "date": "2026-12-03",
+    "title": "BE:FIRST、SUPER★DRAGONほか、「週間ストリーミング」初登場の作品【オリコンランキング】",
+    "source": "福井新聞社",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GSThQaXRrZUJMeEZKMlpBV0hpOHI4WmY4T2tlbnUzVVRpZjNwNE1jWEdZQk9vbVdlRDlXd0tFUm5uUXZyeUR6WThsT3FVSmtPeERDN3JEX2lyVFVIai1zX2NmNTY3MlZkaGVjZg?oc=5"
    },
    {
-    "date": "2025-11-03",
-    "title": "モノクロで描かれる「Concealer」MV、監督は木村太一",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/646740"
+    "date": "2026-12-01",
+    "title": "SUPER★DRAGON・ジャン海渡、腰を負傷 11月30日『CDTVライブ！』「EBiDAN Fes.は総勢65名での出演」に",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOSmJYaGlEbTlmVzFnYnp5VHNpY1BsT2FUbEdXRU40SlVTWW9mdWtoX0NxUVdJWjBnY2lDZXN0VVJvN1IxdFBmSVRxOVN1bFJPR0ZSazlrRGJfT25rRzdyRFBHYURBQldhVTB1ak9JRnVkUTNaNElCU19iUEdkNW14cS04OFduNzBxNWc4aFB3MTM4bVczUHFESUZTWEVTXzBkbEJWT0ZISS1MSk9nQm1nOThQbWlDUTRBLVJqb0FaTTZfRjlmWndNWkFjWFV5SmZ0VG5reGs0eDliMVB5UkJiS1hxZVBwem1ZNW1GcG83dTBnbmdtRUgtams2Y1hBbDkyR0tUek83SjFkalVQc0pMUmswd3BEcV91SllKV1hoQ3dQWmYwT0tUQkxaZUU1RU5jdDVhV1dCQVZzcF9OSDRabHRPWDhBRWtiUzFtaUJWWWxOeFgtOGU3TA?oc=5"
    }
   ],
   "songs": [
+   {
+    "title": "本能",
+    "date": "2026-10-30",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=%E6%9C%AC%E8%83%BD",
+    "youtube": "https://www.youtube.com/watch?v=-jmXuAjq4zg"
+   },
    {
     "title": "Call Me Asap",
     "date": "2026-07-15",
@@ -973,40 +997,64 @@ const GROUPS = [
   "instagram": "https://www.instagram.com/onenonly_tokyo/",
   "youtube": "https://www.youtube.com/@ONENONLYTVOfficial",
   "utanet": "https://www.uta-net.com/artist/25696/",
-  "hasPhoto": false,
+  "hasPhoto": true,
   "news": [
    {
-    "date": "2026-06-14",
-    "title": "初アリーナツアーのテーマ曲「INFERNO」をリリース",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/676161"
+    "date": "2026-12-04",
+    "title": "EBiDAN所属ONE N' ONLY特番の放送が決定！ 『ONE N' ONLYのGIRAGIRA MEGA RADIO 〜ゴールデン ナイトフィーバー クラッシュ ドリップ トランス ワライナ ノーバディ フリーズ スカーズ インフェルノ バーニン 魂〜』12/4（金）午後7時から生放送",
+    "source": "文化放送",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YckQtT2ZGc0ZhTDFJVFh3bkg2T05qLVlNSjF3eGhPZ2htVElVZVJHMWo4MU01SDIzWW96VWNnZU5JR04zTUdnZG11cXlxcnVnSUVFV2F3?oc=5"
    },
    {
-    "date": "2026-02-22",
-    "title": "結成日8周年記念日にシングルリリース、タイトルは「WARAiNA」",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/661214"
+    "date": "2026-12-03",
+    "title": "ONE N' ONLY・関哲汰＆山下永玖W主演ドラマ、母親役のくわばたりえが「本当に息子になってもらいたいくらい」",
+    "source": "推し楽",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoYldDODlmTjJrWnBGc1pyRTF6UEoxU21MdkZsMmNPeDhleG9kbG1vSjZhUjBTa0VRQVRpdUZFT1Vra0ljbXlSbHRNaTJLTDI1UURQZHAxdl9pMzdzcXFwckZJa0FwTnVKSFZ2MW12ekJBRjg?oc=5"
    },
    {
-    "date": "2025-12-04",
-    "title": "光の中で誓った永遠の愛「生涯SWAGを大切にしたい」初のアリーナ公演大団円",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/650204"
+    "date": "2026-12-03",
+    "title": "ONE N' ONLYのフルアウトTV★サバイバルでフルアウト前編",
+    "source": "TBSテレビ",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YRG9OM0tRN1duSVJfQVViaWVlMTR0N0tTMzNPSi0wOVJDQkp4RmxscDJ4WXJZT1N5azNVTFNOSlZCa2RfT2FLRGpseFl3THJiZHlJQ3Fn?oc=5"
    },
    {
-    "date": "2025-11-30",
-    "title": "初アリーナツアー開催！舞台はワールド記念ホール＆代々木第一体育館",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/650220"
+    "date": "2026-12-03",
+    "title": "KEY TO LIT・KO1KEYZ・ONE N’ ONLYら、12月17日放送音楽番組「STAR」2時間SP出演アーティスト発表",
+    "source": "モデルプレス",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzdk9kOTNKc3BERXhpX1ZvMHpSVWhic0FzYnlDWTVueUhKbGtkMldSaGVnWUxYYW0zci1VdGpIRHRPeUVsckplQmFOM3HSAUhBVV95cUxPNXlnckliTWRCaFlCQWtBc1lnd0h5alBFeUV5b0xxeURiVTUyUTVSdEV3a21FeWpGWWpyRm90UkRlLW9QaEZzUU4?oc=5"
    },
    {
-    "date": "2025-08-15",
-    "title": "メジャー1stアルバム『AMAZONIA』発売決定、多数アプローチでアイデンティティ示す",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/636278"
+    "date": "2026-12-03",
+    "title": "青山テルマ feat. SoulJa、KEY TO LIT、KO1KEYZ、中島美嘉、Hearts2Hearts、BoA、ONE N' ONLYが出演！『STAR』",
+    "source": "めざましmedia",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wMVE5WGNpVW54THQwdUlRMUg4Rmx5N1dqZHFFQWZHRFVqbU9haC1HMmx2R2FKMG5Yd1A2Z2FQV2FrU3BpRVlLeFVUNzU4UjNhRlZF?oc=5"
    }
   ],
   "songs": [
+   {
+    "title": "Samba de Night Fever",
+    "date": "2026-11-16",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=Samba%20de%20Night%20Fever",
+    "youtube": "https://www.youtube.com/watch?v=dKfRwHimEmo"
+   },
+   {
+    "title": "Golden Sun",
+    "date": "2026-11-16",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=Golden%20Sun",
+    "youtube": "https://www.youtube.com/watch?v=IuaNJzi21a0"
+   },
+   {
+    "title": "CRUSH ON YOU",
+    "date": "2026-11-16",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=CRUSH%20ON%20YOU",
+    "youtube": "https://www.youtube.com/watch?v=7W21WYwlNAE"
+   },
    {
     "title": "INFERNO",
     "date": "2026-06-29",
@@ -1214,7 +1262,7 @@ const GROUPS = [
     "name": "TETTA",
     "en": "",
     "kana": "",
-    "role": "Vocalists",
+    "role": "Vocal",
     "birth": "1997-11-24",
     "from": "神奈川県",
     "bio": "本名は関哲汰、神奈川県出身のボーカル担当。高校2年生のときにフードコートでスカウトされてEBiDAN研修生となり、2016年4月にEBiSSHを結成、2018年4月のONE N' ONLY発足に参加した。明るく天真爛漫な性格で、持ち前のサービス精神で周囲を盛り上げるムードメーカー。特技は絵を描くこと、ヘアスタイリング、ものまね、ゲーム『太鼓の達人』などで、カラオケ好きが高じてDAMのVIP会員にもなっている。俳優としては映画『バトルキング!!』でメンバーとともに主演を務めたほか、2024年9月公開の『100秒の拳王 -ケンカバトルロワイアル-』で映画単独初主演を果たした。"
@@ -1224,7 +1272,7 @@ const GROUPS = [
     "name": "REI",
     "en": "",
     "kana": "",
-    "role": "Vocalists",
+    "role": "Vocal",
     "birth": "1997-01-02",
     "from": "静岡県",
     "bio": "本名は沢村玲、静岡県出身のボーカル担当で、グループ最年長。高校時代にSNSで見たダンス動画に感化されて地元のダンススクールへ通い始め、上京後に東京のダンススクールへ向かう途中でスカウトされた。2016年4月にEBiSSHを結成し、2018年からONE N' ONLYとして活動。俳優としては2024年のフジテレビ『ハッピー・オブ・ジ・エンド』でドラマ初主演を務め、TBS日曜劇場『アンチヒーロー』や『御上先生』などにも出演している。無類の車好きとして知られ、知識量はマニアックで専門家級。マツダのファンイベントで同社デザイン本部長と対談したこともある。"
@@ -1234,7 +1282,7 @@ const GROUPS = [
     "name": "EIKU",
     "en": "",
     "kana": "",
-    "role": "Vocalists",
+    "role": "Vocal",
     "birth": "1999-12-19",
     "from": "山梨県",
     "bio": "本名は山下永玖、山梨県出身のボーカル担当。2015年にスターダストプロモーションへ所属し、同年7月に「さとり少年団」を結成、2018年からONE N' ONLYで活動している。ハスキーで伸びやかな歌声が武器で、ドラム・ギター・ベースなど楽器演奏全般をこなし、即興での弾き語りも可能。小学生の頃から作詞作曲にも取り組んでいる。俳優としては映画『バトルキング!! -We'll rise again-』や『山田くんとLv999の恋をする』、ドラマ『FAKE MOTION』などに出演。明るく“天然”と評される一方、音楽に向き合う姿勢は真摯でプロ意識が高い。"
@@ -1276,37 +1324,45 @@ const GROUPS = [
   "hasPhoto": true,
   "news": [
    {
-    "date": "2026-07-10",
-    "title": "アリーナツアー「ARENA TOUR 2026 仮ノ現」完走!! 12月には5都市を廻るFCツアーも開催",
-    "source": "awesome",
-    "url": "https://awesomemagazine.jp/2026/07/10/gnjblive/"
+    "date": "2026-12-03",
+    "title": "げんじぶ小泉光咲「特別な作品」 初主演の連ドラのファンミに感激（デイリースポーツ）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwQnFHMW5jcWRiblRDa0lqb3VLVy11eXpsN2JXNEtBQWtuWW9rMm0tTTMtako0U1VzMEpxUDF5M2I3M1FBUTJLTlNseHhSV1c0cVR6ZUtMRVp0d3U0a0Y4WEtNc21fZERkLVd2UWJlNThnY0pHeVVibXRrVU1qY2s?oc=5"
    },
    {
-    "date": "2026-05-15",
-    "title": "「火宴」がTVアニメ『鉄鍋のジャン！』オープニング主題歌に決定",
-    "source": "公式サイト",
-    "url": "https://genjibu.jp/news/detail/2348"
+    "date": "2026-12-03",
+    "title": "げんじぶ・小泉光咲 個人で連ドラ初主演作のファンミに感激「こんな大きな規模でできることが、愛してくれてるんだって」",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIWGRUQnRvd0hyX3V3UDBKbUQ5Z1FMNWVuVm1XbG1ZSXRUVnJnMWZidTBpSjA0ZTNuWFJkWThmdU91TUw5YU1KaEs4TXNFZDVvSEpXR0JEOExIWGl5LUtESTlHVW5LaExKdkdQS092LTNRVDhsNkVid0ZyWGJ2WEU?oc=5"
    },
    {
-    "date": "2026-03-17",
-    "title": "今年夏に初のアリーナ・ツアー「ARENA TOUR 2026 仮ノ現」開催決定",
-    "source": "Skream!",
-    "url": "https://skream.jp/news/2026/03/test-genjibu_arena_tour_2026_karinoutsutsu.php"
+    "date": "2026-12-03",
+    "title": "【オリコン】原因は自分にある。「ラブリーズン」2週連続1位 Vaundy「しわあわせ」最高2位、M!LK新曲初登場4位【ストリーミング上位動向】：山陽新聞デジタル｜さんデジ",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxUXRQOVhqaVQzQzFUa2VSczNTY1haLWNsbHhpY2I5UmVHelRhel9ESmk5MmJPRTY1V2ZyOU9wSGgyZ1gtTnhUaWtPakdTU0lTVTN1Q25NdDdmd0JlMEVBZDhWNHZmOVk?oc=5"
    },
    {
-    "date": "2026-01-21",
-    "title": "EP「文藝解体新書」リリース決定（“文学”をコンセプトに全4曲収録）",
-    "source": "ユニバーサル ミュージック",
-    "url": "https://www.universal-music.co.jp/genjibu/news/2026-01-21-2/"
+    "date": "2026-12-02",
+    "title": "ゲンジブ杢代和人が新ドラマ「この世は戦う価値がある」に出演、無気力な若手社員役（コメントあり）",
+    "source": "ナタリー",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wUzIyRGdjbmx5djJ3cFk3WERlVjJxTnN5S1dmcG1oU3EzWlZxemM3c0NvdGRrZTVEdzhGV0FzUzJMRnJGT3BnM0FZSkI?oc=5"
    },
    {
-    "date": "2025-10-15",
-    "title": "4th CDシングル「パラノイドランデブー」リリース（川谷絵音書き下ろし）",
-    "source": "公式サイト",
-    "url": "https://genjibu.jp/news/detail/2049"
+    "date": "2026-11-27",
+    "title": "『Venue101』にKis-My-Ft2、キタニタツヤ、原因は自分にある。、MAZZELが登場（CDJournal）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uSS1MYTR6dGZiYWRvMTBrVDBsaE5NMWdVbEtPSkRDaVlvWTlFZldmQW5fWDZmLUZrcXdzNDBkdlVrZ0FmVXVJd2EzR3U5UFIxVUV3akxCUzFTNlRsa1NVTnZPSVRTVjVMOUh6ZUs1bWZpVC0zU1NxQThZaEZ6S00?oc=5"
    }
   ],
   "songs": [
+   {
+    "title": "ラブリーズン",
+    "date": "2026-10-19",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=%E3%83%A9%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%B3",
+    "youtube": "https://www.youtube.com/watch?v=tLZfhSgyMBs"
+   },
    {
     "title": "火宴",
     "date": "2026-07-06",
@@ -1628,37 +1684,45 @@ const GROUPS = [
   "hasPhoto": true,
   "news": [
    {
-    "date": "2026-07-17",
-    "title": "幕張イベントホールが華やいだ「キミは都市伝説」ライブ映像公開",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/681433"
+    "date": "2026-12-02",
+    "title": "BUDDiiS・FUMINORI、「THE FIRST TAKE」”HIGHLIGHT”コラボ企画出演「あふれる思いをフリースタイルにぶつけました!!」【コメント全文】",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OSHZER3hOQ1M0TE4tcjRvZDVQdkxEQS02Q1lIemQxNk16SkpKNF9TSWJrNDVLSWM3Y00tS3BUdWZlUlpGZmQ2cTQ5bU9HbTMyUkZINzdvNGc0TDlBWkhOYlRoZw?oc=5"
    },
    {
-    "date": "2026-06-07",
-    "title": "東名阪ツアー発表、メジャー1stシングルより「キミは都市伝説」先行配信",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/675181"
+    "date": "2026-11-30",
+    "title": "エビダンからBUDDiiS登場★ラーメンSASUKEワンエン…各々の無限大LOVEとは？",
+    "source": "テレビ東京",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUlCZ09CQVlYRzJwMkZwT3hIaGI5dXFZdWc4SjQya2pvYW14dmVjLXZlM0RsYUgxZkluQWtLeE5ENkRnZGpIRUNqa0x5aU9VeWdOYVFRZWwyY3BKTjVyWEdJMFpER1N3RU5fbWVxeTdyS1FUdWNnZ1NxamdZTDl5M2VFMENTWEQ1MDJxejhKWQ?oc=5"
    },
    {
-    "date": "2026-02-11",
-    "title": "メジャーデビュー日はキスの嵐！FUMINORI、MORRIE、SHOOTが“伝統芸”に唇捧げいざ出航",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/659698"
+    "date": "2026-11-30",
+    "title": "【TGC】BUDDiiS高尾楓弥、森愁斗のピンチヒッターで緊急出演 小川史記と堂々ランウェイ",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LcHM1TnFPOEJ5YTQwZ09kdUFrY2dsZVRpSHRFN00wQnlMZXN2US1VNGs0OWIyVGdndmF4STRiRU91UmMxVDkwLWJuTGdMcWwtQkl5RHoyQ2xWRGRCU09hU08yU1RIcnp3d1VpTnJ5QQ?oc=5"
    },
    {
-    "date": "2025-12-25",
-    "title": "メジャー1stアルバム「THIS IS BUDDiiS」全収録曲＆ジャケ写公開",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/653898"
+    "date": "2026-11-28",
+    "title": "ONE N’ ONLY・HAYATO＆BUDDiiS・FUMIYAの“高尾兄弟”に注目！ダンス番組でも話題の実力派兄弟、キレキレダンスとほのぼの素顔のギャップが魅力（THE FIRST TIMES）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NUFY1NXNJZ1FCVGttX0xWdmota1FVa1RJejREQTlyTDc1MTB3c0xhUllZUXBzM1JCSEZwaXZFY2lXRkxzQ2V2ckgtSDRHdnFIaXR2S1o2eENpU0pQaTNvYzNPcGJOVi1NUldXRlMzZEs2QjdjOXdnWUlPRFVzYWc?oc=5"
    },
    {
-    "date": "2025-09-21",
-    "title": "BUDDiiSがソニーミュージックと契約、2026年にホールツアー",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/641200"
+    "date": "2026-11-21",
+    "title": "BUDDiiS小川史記バースデー、サプライズゲストが祝福に駆けつける 32歳の抱負語る「超特急先輩、M!LK先輩のおかげで」【TGC富山2026】 (モデルプレス)",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWVN1ZEtPVUR4aGh6SExjcEJBd1ptYlg3U0J6SUhQcS1VcXRnTUc5T09qaTJrWVpiRnlaOU9CY29ISkJHcVl1NllCWG5sOWhRZmZSeHdsQXF6Rnl3MFRYOV9nUVVyWFUtYzY0TUt3TlNvZG1nMTBYQUt6RV9NUkJMUnFNUHlhbWJrQ0loQjVn?oc=5"
    }
   ],
   "songs": [
+   {
+    "title": "無限大LOVE!!!",
+    "date": "2026-10-23",
+    "year": "2026",
+    "kind": "EP",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=%E7%84%A1%E9%99%90%E5%A4%A7LOVE!!!",
+    "youtube": "https://www.youtube.com/watch?v=SlaxYQ7pe-Q"
+   },
    {
     "title": "キミは都市伝説",
     "date": "2026-07-08",
@@ -1928,37 +1992,45 @@ const GROUPS = [
   "hasPhoto": true,
   "news": [
    {
-    "date": "2026-07-02",
-    "title": "3年前は想像できなかった景色、2ndアルバム「FRESH!!」リリイベでしみじみ",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/678993"
+    "date": "2026-12-04",
+    "title": "M!LK・山中柔太朗、アロハシャツ姿で魅了 ICEx・志賀李玖も登場",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QdWw5SGxFa1BBVE00WEhmZmcwenI3ZS05blJVZk85b0o1ekZJX1RfSTJua3FqYXNyVnhBdVE1RU54MVp0eWxCb3M4RmVFQkRDU1pXNUFTbHJvYnF2djRRS05kSFRRbEZENDhGbW5DYw?oc=5"
    },
    {
-    "date": "2026-06-26",
-    "title": "「プン☆ジェラ」MVの舞台は学校、芽生える初恋のときめきと嫉妬",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/678023"
+    "date": "2026-12-03",
+    "title": "「DAN! DAN! EBiDAN!」2度目の公開収録が決定！ ICEx・Lienel軍とiiONDO軍が激突する（TVガイドWeb）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZQUluR3gxdjU5c0RrbDVvdzZCNU41eHZGb0dUWkk1UnNXUkpyRkZ4Z0t6WHRPaldKZ1VKLWhaTFVOUU5XZU9pUVN1VllzYnlUdTYyU3JfLXdYR1VmXzU2TWJiRFRjVFdOSGFzMG9Id04yX0ExM2t4MTRMT1ZOZVE?oc=5"
    },
    {
-    "date": "2026-06-05",
-    "title": "ICEx山本龍人、「世界まる見え」にソロで出演",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/674993"
+    "date": "2026-12-02",
+    "title": "ＤＡＮ！ＤＡＮ！ＥＢｉＤＡＮ！【ドラマスター決定戦前編】(テレ東、2026/12/3 25:10 OA)の番組情報ページ",
+    "source": "テレビ東京",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTVo1VDlzWm01b3dId09VNDdZeTRZTmMtSmdLclFZV1lFbjJSUVNraE93YkloYUpQTlF4UGhpcjIzLU1YRGZTWG5Takhuc1pvX0hGc3RSTzltS2dEaDJ4SlNjRld6QXNOVUlCMTlVQUVPa3dPSGlKclk4cFFmalMtemQtRGJyZE9TU2RyLU02TQ?oc=5"
    },
    {
-    "date": "2026-03-22",
-    "title": "2ndアルバム「FRESH!!」リリース、ライブツアーも開催",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/665017"
+    "date": "2026-12-02",
+    "title": "「EBiDAN」ICEx中村旺太郎、初舞台・初主演 杉本琢弥とのW主演で東野圭吾さん『手紙』を舞台化【コメント全文】",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBic3FtMmp0eXVQTEZxQUV4ZGVCQ3E5QVhPVm53M0Z4ZlFlRHBFSDJMWU5aUHBnZTQyYUd3OW5xQkM4Uk5QSWx1RTBnbFF3TUEtd09fZnBJaVZLaGZEdFo2T2E4Q0dnVlBZMnBSUXlBaw?oc=5"
    },
    {
-    "date": "2025-11-21",
-    "title": "「Da-Da-Da」MVはダークな世界観、“ツノビジュアル”のメンバー登場",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/649141"
+    "date": "2026-11-14",
+    "title": "ICEx・筒井俊旭、志賀李玖“翔太”の友人役として声の出演が決定＜ハイド＆シーク＞",
+    "source": "WEBザテレビジョン",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwNkNqNXg5N01xRXN2SkxSQmx3SnZJZFRnUDNMWlBFWXU2eXJvSG5nd002VmNNV292TENkN01ReFVUeHNTd3BnNWRPbnlVZw?oc=5"
    }
   ],
   "songs": [
+   {
+    "title": "LOVEだね",
+    "date": "2026-09-25",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=LOVE%E3%81%A0%E3%81%AD",
+    "youtube": "https://www.youtube.com/watch?v=8BXZ8vtrz1A"
+   },
    {
     "title": "FRESH!!",
     "date": "2026-07-01",
@@ -2178,37 +2250,45 @@ const GROUPS = [
   "hasPhoto": true,
   "news": [
    {
-    "date": "2026-05-18",
-    "title": "メジャーデビューシングル「メロ・コレクション」リリースイベント開催決定",
-    "source": "公式サイト",
-    "url": "https://lienel.jp/contents/1058817"
+    "date": "2026-12-03",
+    "title": "「DAN! DAN! EBiDAN!」2度目の公開収録が決定！ ICEx・Lienel軍とiiONDO軍が激突する（TVガイドWeb）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZQUluR3gxdjU5c0RrbDVvdzZCNU41eHZGb0dUWkk1UnNXUkpyRkZ4Z0t6WHRPaldKZ1VKLWhaTFVOUU5XZU9pUVN1VllzYnlUdTYyU3JfLXdYR1VmXzU2TWJiRFRjVFdOSGFzMG9Id04yX0ExM2t4MTRMT1ZOZVE?oc=5"
    },
    {
-    "date": "2026-03-23",
-    "title": "メジャーデビューシングル『メロ・コレクション』2026年6月3日発売",
-    "source": "TOWER RECORDS ONLINE",
-    "url": "https://tower.jp/article/feature_item/2026/03/23/0708"
+    "date": "2026-12-02",
+    "title": "ＤＡＮ！ＤＡＮ！ＥＢｉＤＡＮ！【ドラマスター決定戦前編】",
+    "source": "テレビ東京",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTVo1VDlzWm01b3dId09VNDdZeTRZTmMtSmdLclFZV1lFbjJSUVNraE93YkloYUpQTlF4UGhpcjIzLU1YRGZTWG5Takhuc1pvX0hGc3RSTzltS2dEaDJ4SlNjRld6QXNOVUlCMTlVQUVPa3dPSGlKclk4cFFmalMtemQtRGJyZE9TU2RyLU02TQ?oc=5"
    },
    {
-    "date": "2026-03-05",
-    "title": "1st EP『Osyan』リリース決定（リード曲は綾小路翔プロデュース）",
-    "source": "公式サイト",
-    "url": "https://lienel.jp/contents/1022195"
+    "date": "2026-11-13",
+    "title": "Lienel・芳賀柊斗が新人警官猫役で登場！ 朗読劇「ネコたん！」公演初日レポート到着",
+    "source": "au Webポータル",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWWmx5RElqMFlMWlYzTWQ1TXNHa0pMVXQzVzk1aUhJdTFEdlBQRTV2WFVaTldTeVd4dzFISkQ4cHNVWHVzQlF4TmUzX0NrbDNUQ3FmdkZIVEdBNnJsZnplMFhKYklSWHBDZ2FTZjhn?oc=5"
    },
    {
-    "date": "2025-12-25",
-    "title": "新曲「きみいろメモリー」配信リリース",
-    "source": "公式サイト",
-    "url": "https://lienel.jp/musics/20330"
+    "date": "2026-10-31",
+    "title": "Lienel近藤駿太(EBiDAN)ら出演 近藤が恋に悩む大学生熱演！累計500万回再生超えのショートドラマ最新話公開！",
+    "source": "USENの音楽情報サイト",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5seDV1ZWlNMFlpeEFlWnVvY0tKakg1aG1qTkJSZlR5anE0YXlTTm1mVUh4Q0dpR2NNcnN4cWZqdmE0NVV6S2xuMTlZY3hVQ21hY1Yxd08zZE5JNUkwdnd0Zjk5ZVdWdw?oc=5"
    },
    {
-    "date": "2025-10-13",
-    "title": "新曲「Daisy」がドラマ『できても、できなくても』OPテーマに　グループ初のタイアップ",
-    "source": "Real Sound",
-    "url": "https://realsound.jp/2025/10/post-2185750.html"
+    "date": "2026-10-23",
+    "title": "Lienelから芳賀柊斗さん、高岡ミロさんが登場❗️",
+    "source": "TOKYO FM",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtSFFLWmlNejNUNGJTMjVJYS0xNGMxb0gxMjFoRUdvQ3ZIcHZLMUsyeEFHNmJhX3VESnhrMXJLZ1JvVWNFaDc3cjV2VkJJOEN5Uk1Dbm9pMA?oc=5"
    }
   ],
   "songs": [
+   {
+    "title": "愛のダバダ",
+    "date": "2026-10-03",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=%E6%84%9B%E3%81%AE%E3%83%80%E3%83%90%E3%83%80",
+    "youtube": "https://www.youtube.com/watch?v=Bps8y7mAVjM"
+   },
    {
     "title": "メロ・コレクション",
     "date": "2026-06-03",
@@ -2408,37 +2488,45 @@ const GROUPS = [
   "hasPhoto": true,
   "news": [
    {
-    "date": "2026-07-17",
-    "title": "新曲「スタンプ」で理想と現実のギャップに悶える人に寄り添う、11月には東名阪ツアーも",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/681427"
+    "date": "2026-12-04",
+    "title": "“対照的なふたりの12年の絆”はラジオで輝く。石井玄Pと語るSakurashimejiの強み【『話盛りSakurashimejiの花修行』収録レポート】",
+    "source": "QJWeb クイック・ジャパン ウェブ",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE85XzNhdGRSLWxjSGJud05aeWNCZGZFN3JXMlRDbWVacmRRU19Ba1lQSi1RVWtseVlHM0ZLV0RoaDE2aXp0emc?oc=5"
    },
    {
-    "date": "2026-02-15",
-    "title": "渋公リベンジ、完遂！「みんなとただただ音楽がやりたい」満員の観客と全身全霊刻んだ“今”",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/660253"
+    "date": "2026-12-02",
+    "title": "【後編】ラジオでも活躍の場を広げるギターデュオ・Sakurashimejiがふたりで紡ぎだす、まっすぐな「声」と2026年の「現在地」",
+    "source": "anan",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBySmU3aW1GZlJQeUFVWVV5bWw0dF82SXBDb0FxS3JkTnM0TWJWZU5EdG8yNnFnSk1ZMTFvN1ltYzRhU0ZYTk0yOXZ1VlpnM3lidHpxMXB3?oc=5"
    },
    {
-    "date": "2026-01-31",
-    "title": "“渋公リベンジワンマン”に合わせ渋谷でポップアップストア開催",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/658366"
+    "date": "2026-11-22",
+    "title": "【web限定質問も！】ギターデュオ・Sakurashimejiの2人が芸術品のようなグリーンメイクで登場！",
+    "source": "anan",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QQTdWUmh5a3MwT2RsLUlONzY5eFNXU05zY1pncXlNeURqOWJDS3BPWGMxWVNnZzFJbFExeFZOVnFMQ0tOaXJWZTFnS2FZeE1GZkpDQkpn?oc=5"
    },
    {
-    "date": "2025-12-23",
-    "title": "豊嶋花×M!LK山中のドラマ「黒崎さんの一途な愛がとまらない」主題歌はSakurashimejiの書き下ろし",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/653586"
+    "date": "2026-11-16",
+    "title": "EBiDAN所属Sakurashimeji登場！「Yes! 東京」収録時の赤裸々裏話",
+    "source": "テレビ東京",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEhPMXhCLXZWUS03WnVlcHFOTHJhUUZTNi1saEJUWW9icS1wblUtWXlqd3NhUW9aWmxjbVo0X2JSeHNmaDB5clJQTTlMNUg0RnpJcTk1RkVJZzFpdmtERzdDR3lYNExKTDNfTjNzZFFJbTYzVmV1dkszTmVXSTdYQWxtYUUyQmtTUWdfZHhLVQ?oc=5"
    },
    {
-    "date": "2025-11-01",
-    "title": "弾き語りツアー開催、全国9会場をめぐる「Sakurashimeji 桜TOUR 2026」",
-    "source": "音楽ナタリー",
-    "url": "https://natalie.mu/music/news/646638"
+    "date": "2026-11-12",
+    "title": "〈プレミアMelodix!〉11/16出演者発表",
+    "source": "OTOTOY",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1haGEzd2VzVnN3ei03VzU1eFExT3ZLeEZfNWdHRXhtUzBBb3NZc21qTkR3YUxRQVhsaWJWLUQtWWxSWXM?oc=5"
    }
   ],
   "songs": [
+   {
+    "title": "あなたの声になれたら",
+    "date": "2026-10-02",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E5%A3%B0%E3%81%AB%E3%81%AA%E3%82%8C%E3%81%9F%E3%82%89",
+    "youtube": "https://www.youtube.com/watch?v=IwI0h9SWNrk"
+   },
    {
     "title": "スタンプ",
     "date": "2026-07-17",
@@ -2588,6 +2676,168 @@ const GROUPS = [
     "birth": "2001-10-23",
     "from": "東京都",
     "bio": "東京都出身。2014年に田中雅功とデュオを結成し、グループではリーダーを務める。歌とギターに加え、タンバリン、エッグシェイカー、アコーディオンなども担当し、ギターは小学6年生から始めた。2015年のフジテレビ月9ドラマ『5→9〜私に恋したお坊さん〜』に“女装男子”里中由希役で出演して話題となり、2021年にはNHK連続テレビ小説『おかえりモネ』で早坂悠人役を演じた。卵かけご飯好きが高じて「てぃーけーじー」という楽曲が生まれており、2026年の配信シングル「スタンプ」では作詞作曲も手がけている。"
+   }
+  ]
+ },
+ {
+  "key": "iiondo",
+  "name": "iiONDO",
+  "tagline": "EBiDAN10組目／15周年オーディションから誕生",
+  "concept": "EBiDAN発足15周年を記念したオーディション『EBiDAN THE AUDITION 2026』で、応募総数約500人の中から選ばれた8人組ボーカルダンスグループ。オーディションの模様はテレビ東京『DAN!DAN!EBiDAN』で放送された。グループ名には、みんなの心を良い温度（ONDO）にし、音頭（ONDO）を取って日本中をリードしていく存在を目指すという意味が込められている。2026年8月にデビュー曲「はつ恋ONDO」を配信し、同月の『EBiDAN THE LIVE 2026 15th Anniversary』でステージデビュー、10月に1stシングル『はつ恋ONDO』でCDデビューした。グループカラーはオレンジ。",
+  "formed": "2026年7月",
+  "fanName": "",
+  "official": "https://iiondo.com/",
+  "x": "https://x.com/iiondo_official",
+  "instagram": "https://www.instagram.com/iiondo_official",
+  "youtube": "https://www.youtube.com/@iiONDO_official",
+  "utanet": "",
+  "hasPhoto": false,
+  "news": [
+   {
+    "date": "2026-11-07",
+    "title": "はじめまして、iiＯＮＤＯです【初冠特番！iiONDOが動物園をイイ温度に！】(テレ東、2026/11/7 13:45 OA)の番組情報ページ",
+    "source": "テレビ東京",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSDN2Ql9VLTUxQkEzcW5uTkxMTVI0WHlfUHFDMGFDSmhiNVRmdUViWWViT2g3NVFMM3JiTkZyM1dhd1hJRGJCSG8wbXZ2Zk1zREl2U0VvMDJCYzJwNEFQZGJfeGxJdEFlUzRLNDd0V0hhTi1wV0x3NGV2N0hPWEJNZzNLM3Etdk9sQzRfLWNXZw?oc=5"
+   },
+   {
+    "date": "2026-11-06",
+    "title": "はじめまして、iiONDOです｜バラエティ｜見逃し無料配信はTVer！人気の動画見放題",
+    "source": "TVer",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9DQl9ocHoyajRJRmU4SmhHV3ZxSS10U2FsVU9VYm1iV1kwem00RlhMWDZHc3dRMWczWDNTZ3EtS3k0bzdxZ3pEdg?oc=5"
+   },
+   {
+    "date": "2026-10-30",
+    "title": "EBiDAN新グループ「iiONDO」初冠特番が11.7放送！ 三村航輝「メンバーの新たな一面や仲の良さも見ていただけたら」",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVkyeGhBZ3BIY2RiY0dnandPYWQ4cmIteUJaYWlnOHNoazZ1UzR0MlJvaXRKQlVuZTNWd0ZwLS1UN3EtZGk5ZnlwaXJSMDN4bmZUMWlMTElZYngxdnVTLVFLdnV5LWFnNEJ0Q280YmVBY19penk1Z1p4eEdfZURwcUNqdWtWWGVGMS1YaHdB?oc=5"
+   },
+   {
+    "date": "2026-10-29",
+    "title": "EBiDAN新グループ・iiONDO、初の冠番組放送決定 三村航輝「メンバー全員で大喜びしました！」",
+    "source": "オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OOHdvVFFoY05QQUJYVlFLNmZjY2dtSk13R0NMVGx0dGN4R0NuQWd0RXpEVjRsSHYxQmNxMHN6YUpOSXd0UGpGNHhlZUhnQk12SlI0XzZ3?oc=5"
+   },
+   {
+    "date": "2026-10-29",
+    "title": "iiONDOの初冠特番「はじめまして、iiONDOです」が放送決定！東武動物公園でミッションに挑戦",
+    "source": "ナタリー",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0WmJYUWJGamdubzI0RE1aa0xFUDZybVVpVmduNDk0Z093YWhGLUhnc3ZJS0FpUHpGSVM2Wll0ZTBkRmwwN3J0ZjQ1WTI?oc=5"
+   }
+  ],
+  "songs": [
+   {
+    "title": "転生したらチート級の顔面でアイドルになり世界を制覇する",
+    "date": "2026-10-14",
+    "year": "2026",
+    "kind": "EP",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%9F%E3%82%89%E3%83%81%E3%83%BC%E3%83%88%E7%B4%9A%E3%81%AE%E9%A1%94%E9%9D%A2%E3%81%A7%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%81%AB%E3%81%AA%E3%82%8A%E4%B8%96%E7%95%8C%E3%82%92%E5%88%B6%E8%A6%87%E3%81%99%E3%82%8B",
+    "youtube": "https://www.youtube.com/watch?v=pYN61gLCGBQ"
+   },
+   {
+    "title": "未完成ラブソング",
+    "date": "2026-10-14",
+    "year": "2026",
+    "kind": "EP",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=%E6%9C%AA%E5%AE%8C%E6%88%90%E3%83%A9%E3%83%96%E3%82%BD%E3%83%B3%E3%82%B0",
+    "youtube": "https://www.youtube.com/watch?v=N04NfhntR9c"
+   },
+   {
+    "title": "夢の途中で",
+    "date": "2026-10-14",
+    "year": "2026",
+    "kind": "EP",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=%E5%A4%A2%E3%81%AE%E9%80%94%E4%B8%AD%E3%81%A7",
+    "youtube": "https://www.youtube.com/watch?v=yvac1hYkPok"
+   },
+   {
+    "title": "はつ恋ONDO",
+    "date": "2026-08-07",
+    "year": "2026",
+    "kind": "配信シングル",
+    "utanet": "https://www.uta-net.com/search/?Aselect=2&Keyword=%E3%81%AF%E3%81%A4%E6%81%8BONDO",
+    "youtube": "https://www.youtube.com/watch?v=tH0adwJNNRc"
+   }
+  ],
+  "members": [
+   {
+    "id": "mimura_koki",
+    "name": "三村航輝",
+    "en": "",
+    "kana": "",
+    "role": "",
+    "birth": "2008-04-12",
+    "from": "千葉県",
+    "bio": "千葉県出身・東京育ちで、メンバーカラーは青。グループ最年長。EBiDAN発足15周年記念の『EBiDAN THE AUDITION 2026』を勝ち抜いてiiONDOのメンバーに選ばれた。デビューにあたっては、オーディションからの1年を「とても濃い時間」だったと振り返り、たくさんの人に愛されるグループを目指して全力で頑張ると語っている。"
+   },
+   {
+    "id": "hata_shunpei",
+    "name": "畑駿平",
+    "en": "",
+    "kana": "",
+    "role": "",
+    "birth": "2009-05-25",
+    "from": "兵庫県",
+    "bio": "兵庫県出身で、メンバーカラーは緑。『EBiDAN THE AUDITION 2026』を経てデビュー。合格後に指導の先生からかけられた「ここからが本当のオーディション」という言葉で決意を新たにしたと明かし、10年後、20年後、50年後も8人でデビュー曲を歌い続けたいと語っている。"
+   },
+   {
+    "id": "morimoto_katsutomo",
+    "name": "守本勝倶",
+    "en": "",
+    "kana": "",
+    "role": "",
+    "birth": "2010-01-20",
+    "from": "東京都",
+    "bio": "東京都出身・沖縄育ちで、メンバーカラーは紫。スターダストプロモーションの研究生プロジェクト『EBiDAN NEXT』で活動していた頃からEBiDANに憧れ、オーディションを経てデビューを果たした。グループの目標として、紅白歌合戦への出場と東京ドーム公演を掲げている。"
+   },
+   {
+    "id": "takahashi_yumeto",
+    "name": "髙橋夢人",
+    "en": "",
+    "kana": "",
+    "role": "",
+    "birth": "2010-03-23",
+    "from": "大阪府",
+    "bio": "大阪府出身で、メンバーカラーはピンク。子どもの頃からスタッフやダンスの先生、両親に支えられて芸能活動を続け、オーディションを勝ち抜いた。デビューを「やっとスタートラインに立った」と表現し、見るたびに成長している姿を見せたいと意気込む。"
+   },
+   {
+    "id": "miyamoto_ryusei",
+    "name": "宮本琉成",
+    "en": "",
+    "kana": "",
+    "role": "",
+    "birth": "2010-12-02",
+    "from": "千葉県",
+    "bio": "千葉県出身で、メンバーカラーは黄。約8年間の努力の末にEBiDANの一員となり、気を緩めず先輩たちを超える勢いで成長していきたいと語る。目標は紅白歌合戦出場と東京ドーム公演。"
+   },
+   {
+    "id": "ohno_haruto",
+    "name": "大野遥斗",
+    "en": "",
+    "kana": "",
+    "role": "",
+    "birth": "2011-01-15",
+    "from": "埼玉県",
+    "bio": "埼玉県出身で、メンバーカラーは水色。ずっと憧れていたEBiDANの一員になれた喜びを語り、メンバーやファンと一緒に「キラキラ輝く世界」を見ていきたいと話している。"
+   },
+   {
+    "id": "hori_soju",
+    "name": "堀蒼寿",
+    "en": "",
+    "kana": "",
+    "role": "",
+    "birth": "2011-10-03",
+    "from": "兵庫県",
+    "bio": "兵庫県出身で、メンバーカラーは白。8人の中で唯一、一般応募から選ばれたメンバー。それまではミュージカルを中心に活動していたが、変声期を迎えたのを機に活動の幅を広げたいと考えてオーディションに挑戦した。歌い方も踊り方も初めてのことばかりだったという。今後は舞台にとどまらず、ライブやテレビ、CMなど幅広い分野での活躍を目指している。"
+   },
+   {
+    "id": "sando_rinto",
+    "name": "三戸琳仁",
+    "en": "",
+    "kana": "",
+    "role": "",
+    "birth": "2011-11-23",
+    "from": "東京都",
+    "bio": "東京都出身で、メンバーカラーは赤。グループ最年少。デビューにあたり、誰にも負けない気持ちで日々限界を超えて成長していく姿を見せると約束し、ファンになったことを後悔させない、世界中から愛されるグループになりたいと語っている。"
    }
   ]
  }
